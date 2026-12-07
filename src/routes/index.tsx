@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ConnectionCards } from "@/components/connections";
+import { Marquee, SectionHeading, StatsGrid, Timeline } from "@/components/igreen-sections";
 import { recordEvent } from "@/lib/metrics.functions";
 import { pageHead } from "@/lib/metadata";
 import { whatsappUrl } from "@/lib/contact";
@@ -77,6 +78,18 @@ function Index() {
           </div>
         </div>
       </section>
+      <Marquee
+        items={[
+          "Energia por assinatura",
+          "Solar",
+          "Placas",
+          "Mercado Livre de Energia",
+          "Mobilidade",
+          "Seguros",
+          "Telecom",
+          "Informação para decidir",
+        ]}
+      />
       <div className="trust-band">
         <div className="page-width trust-inner">
           <div className="trust-item">
@@ -121,6 +134,48 @@ function Index() {
         </div>
         <ConnectionCards />
       </section>
+      <section className="section page-width">
+        <SectionHeading
+          eyebrow="Em resumo"
+          before="Números que ajudam a "
+          highlight="decidir"
+          intro="Referências das Conexões, explicadas com clareza. A sua proposta é o que vale."
+        />
+        <StatsGrid
+          stats={[
+            { value: "7", label: "Conexões iGreen", note: "Energia, mobilidade, seguros e telecom." },
+            {
+              prefix: "até",
+              value: "14",
+              suffix: "%",
+              label: "de desconto de referência na Green",
+              note: "Acima de 1.000 kWh. Vale o percentual da sua proposta.",
+            },
+            {
+              prefix: "até",
+              value: "120",
+              suffix: "dias",
+              label: "para os créditos da Green começarem",
+              note: "Conforme a distribuidora.",
+            },
+            { value: "0", label: "placas para instalar na Green", note: "Sem obras no imóvel." },
+            {
+              prefix: "até",
+              value: "3.500",
+              suffix: "kWh",
+              label: "de geração na Conexão Solar",
+              note: "A partir de 300 kWh.",
+            },
+            {
+              prefix: "até",
+              value: "12",
+              suffix: "anos",
+              label: "de contrato na Conexão Solar",
+              note: "Contratos de 6, 8, 10 ou 12 anos.",
+            },
+          ]}
+        />
+      </section>
       <section className="help-section">
         <div className="page-width help-inner">
           <div>
@@ -152,27 +207,26 @@ function Index() {
             <Check size={14} /> Simples do começo ao fim
           </div>
           <h2 className="section-title">Seu próximo passo é mais fácil.</h2>
-          <div className="steps">
-            <div>
-              <div className="step-num">01 / DESCUBRA</div>
-              <h3>Encontre sua Conexão</h3>
-              <p>
-                Conheça as soluções e escolha a que combina com sua casa, sua rotina ou seu negócio.
-              </p>
-            </div>
-            <div>
-              <div className="step-num">02 / ENTENDA</div>
-              <h3>Decida com informação</h3>
-              <p>Confira como funciona, as condições e o que você precisa para contratar.</p>
-            </div>
-            <div>
-              <div className="step-num">03 / CONECTE-SE</div>
-              <h3>Comece pelo canal oficial</h3>
-              <p>
-                Na Green, o cadastro segue pelo link oficial do licenciado. As outras Conexões têm
-                processos próprios.
-              </p>
-            </div>
+          <div className="ig-timeline-wrap">
+            <Timeline
+              items={[
+                {
+                  year: "01",
+                  title: "Descubra: encontre sua Conexão",
+                  text: "Conheça as soluções e escolha a que combina com sua casa, sua rotina ou seu negócio.",
+                },
+                {
+                  year: "02",
+                  title: "Entenda: decida com informação",
+                  text: "Confira como funciona, as condições e o que você precisa para contratar.",
+                },
+                {
+                  year: "03",
+                  title: "Conecte-se: comece pelo canal oficial",
+                  text: "Na Green, o cadastro segue pelo link oficial do licenciado. As outras Conexões têm processos próprios.",
+                },
+              ]}
+            />
           </div>
           <Button variant="link" asChild className="mt-7 px-0">
             <Link to="/como-funciona">
