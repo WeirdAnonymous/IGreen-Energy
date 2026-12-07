@@ -2474,7 +2474,9 @@ body {
 
 /* ---------- Botões ---------- */
 button[class*="bg-primary"],
-a[class*="bg-primary"] {
+a[class*="bg-primary"],
+button[class*="bg-citrus"],
+a[class*="bg-citrus"] {
   border-radius: 999px;
   background: var(--ig-green);
   color: #021200;
@@ -2482,7 +2484,13 @@ a[class*="bg-primary"] {
   box-shadow: var(--ig-glow);
 }
 button[class*="bg-primary"]:hover,
-a[class*="bg-primary"]:hover { filter: brightness(1.06); }
+a[class*="bg-primary"]:hover,
+button[class*="bg-citrus"]:hover,
+a[class*="bg-citrus"]:hover { filter: brightness(1.06); }
+a[class*="border-hero-ink"],
+button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255, 255, 255, 0.28); }
+.ig-timeline-wrap { max-width: 980px; margin: 44px auto 0; }
+.connection-card .ig-tag { margin-bottom: 16px; font-size: 10px; }
 [data-variant="outline"]:not(.ig-pill) {
   border-radius: 999px;
   border-color: var(--ig-line-soft);
