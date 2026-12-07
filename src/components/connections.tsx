@@ -35,6 +35,7 @@ export function ConnectionCards({ ids, quiz = true }: { ids?: ConnectionId[]; qu
               params={{ connection: c.id }}
               className={`connection-card ${c.id === "green" ? "featured" : ""}`}
             >
+              <p className="ig-tag">[ {c.category} ]</p>
               <div className={`connection-icon ${c.id}`}>
                 <Icon size={23} />
               </div>
