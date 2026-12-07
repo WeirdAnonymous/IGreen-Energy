@@ -17,7 +17,6 @@ import { ConnectionCards } from "@/components/connections";
 import { recordEvent } from "@/lib/metrics.functions";
 import { pageHead } from "@/lib/metadata";
 import { whatsappUrl } from "@/lib/contact";
-import farm from "@/assets/solar-farm.png.asset.json";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
@@ -43,7 +42,7 @@ function Index() {
       <section className="hero">
         <img
           className="hero-image"
-          src={farm.url}
+          src="/images/solar-farm.svg"
           alt="Painéis de uma fazenda solar entre colinas verdes"
         />
         <div className="hero-content page-width">
