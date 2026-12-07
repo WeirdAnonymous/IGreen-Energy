@@ -7,12 +7,12 @@ import { disclaimer } from "@/lib/connections";
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="border-b border-border bg-background">
+    <header className="igreen-floating-header">
       <div className="site-header page-width">
         <Link to="/" className="brand" aria-label="iGreen Energy início">
           <img className="official-logo" src="/images/igreen-wordmark.png" alt="iGreen Energy" />
         </Link>
-        <nav className="desktop-nav flex items-center gap-8" aria-label="Navegação principal">
+        <nav className="desktop-nav flex items-center" aria-label="Navegação principal">
           <Link className="nav-link" to="/conexoes">
             Nossas Conexões
           </Link>
