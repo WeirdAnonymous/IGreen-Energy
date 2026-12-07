@@ -1,0 +1,1747 @@
+{
+  "green": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Green"
+    },
+    {
+      "kind": "text",
+      "text": "A Conexão Green é a solução de energia por assinatura da iGreen Energy, presente em quase todo o Brasil. Ela funciona assim: a iGreen administra fazendas solares que produzem energia. Essa energia vira créditos que são enviados para a sua unidade consumidora, e os créditos reduzem o valor que você paga pela energia que consome. Em uma frase A energia continua chegando na sua casa ou empresa pela mesma rede e pela mesma distribuidora de sempre. O que muda é que parte do que você consome passa a ser coberta por créditos de energia solar, com desconto. Você não compra e não instala equipamentos."
+    },
+    {
+      "kind": "heading",
+      "text": "Para quem serve"
+    },
+    {
+      "kind": "text",
+      "text": "• Contas de luz residenciais, comerciais e industriais;"
+    },
+    {
+      "kind": "text",
+      "text": "• Em geral, consumo a partir de cerca de 100 kWh por mês. O mínimo exato muda conforme a distribuidora e o tipo de ligação (monofásica, bifásica ou trifásica);"
+    },
+    {
+      "kind": "text",
+      "text": "• Quem tem média ou alta tensão (Grupo A) deve olhar a Conexão Livre, que é o caminho para esse perfil."
+    },
+    {
+      "kind": "heading",
+      "text": "Como é o desconto"
+    },
+    {
+      "kind": "text",
+      "text": "O desconto depende da média do seu consumo mensal (em kWh), da sua distribuidora e da condição escolhida na sua proposta. Como referência de regras gerais:"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Consumo médio mensal", "Descontos possíveis"],
+        ["De 100 kWh a 999 kWh", "8% ou 10%"],
+        ["Acima de 1.000 kWh", "8%, 10%, 12% ou 14%"]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Atenção Esses percentuais são uma referência. O percentual exato aparece na sua proposta e pode variar por estado e distribuidora. Algumas distribuidoras têm regras próprias (por exemplo, perfil rural com desconto único)."
+    },
+    {
+      "kind": "heading",
+      "text": "Uma parte você sempre paga à distribuidora"
+    },
+    {
+      "kind": "text",
+      "text": "Mesmo com os créditos, existe um valor mínimo que toda unidade consumidora paga à distribuidora, chamado custo de disponibilidade. Ele equivale a 30 kWh (ligação monofásica), 50 kWh (bifásica) ou 100 kWh (trifásica). Por isso o consumo considerado na Conexão Green é o que passa desse mínimo."
+    },
+    {
+      "kind": "heading",
+      "text": "Passo a passo"
+    },
+    {
+      "kind": "step",
+      "q": "Cadastro",
+      "a": "Você envia uma fatura recente de energia (em geral, de até 3 meses atrás) e os dados pessoais, que precisam estar iguais aos da fatura."
+    },
+    {
+      "kind": "step",
+      "q": "Validação",
+      "a": "A equipe confere os dados e verifica se a sua unidade consumidora se encaixa nas regras da sua região."
+    },
+    {
+      "kind": "step",
+      "q": "Contrato digital",
+      "a": "O contrato é assinado de forma digital. Todo o processo é digital e acompanhado pela iGreen."
+    },
+    {
+      "kind": "step",
+      "q": "Espera pela injeção de créditos",
+      "a": "Os créditos começam a ser enviados para a sua conta. O prazo varia por distribuidora; em algumas regiões pode chegar a 120 dias."
+    },
+    {
+      "kind": "step",
+      "q": "O desconto aparece",
+      "a": "A partir da injeção, você passa a receber o desconto, seguindo o formato de cobrança da sua região (veja abaixo)."
+    },
+    {
+      "kind": "heading",
+      "text": "Como você paga"
+    },
+    {
+      "kind": "text",
+      "text": "O formato muda conforme a região:"
+    },
+    {
+      "kind": "text",
+      "text": "• Dois boletos (mais comum): um da distribuidora, com o custo mínimo, impostos e eventual consumo excedente, e outro da fornecedora, com os créditos de energia;"
+    },
+    {
+      "kind": "text",
+      "text": "• Boleto único: em algumas situações há troca de titularidade da conta, e a cobrança vem em um só boleto;"
+    },
+    {
+      "kind": "text",
+      "text": "• Os boletos também ficam disponíveis no aplicativo iGreen Club. Cuidado com golpes Só considere boletos enviados pelos canais oficiais das fornecedoras. Boleto recebido de outro remetente ou de outro número de WhatsApp deve ser desconsiderado. Em caso de dúvida, fale com o atendimento da iGreen."
+    },
+    {
+      "kind": "heading",
+      "text": "Situações especiais"
+    },
+    {
+      "kind": "heading",
+      "text": "Quem já tem placas solares em casa"
+    },
+    {
+      "kind": "text",
+      "text": "Nem sempre é possível, mas há exceções, em distribuidoras específicas e no formato de dois boletos. Em geral, entra quando, depois de descontar o que as suas placas geram e o custo de disponibilidade, sobram mais de 1.000 kWh para consumir com a iGreen, ou quando mais da metade do consumo restante vem da iGreen."
+    },
+    {
+      "kind": "heading",
+      "text": "Quem tem Desconto Social na conta"
+    },
+    {
+      "kind": "text",
+      "text": "Clientes com a subclasse “Residencial Desconto Social” na fatura podem participar em algumas distribuidoras, com troca de titularidade e consumo mínimo maior (a partir de 250 kWh, sem contar o custo de disponibilidade). O desconto total passa a ser de pelo menos 10%, e não soma com o desconto social que você já tem. Exemplo: quem tinha cerca de 5% de desconto social passa a ter ao menos 10% no total, e não 15%."
+    },
+    {
+      "kind": "heading",
+      "text": "Tarifa “Baixa Renda”"
+    },
+    {
+      "kind": "text",
+      "text": "Contas na categoria “Residencial Baixa Renda” não são aceitas."
+    },
+    {
+      "kind": "heading",
+      "text": "Cancelamento: o que é o saldo de cancelamento"
+    },
+    {
+      "kind": "text",
+      "text": "Se você pedir o cancelamento e ainda tiver créditos de energia gerados para você que não foram consumidos, esses créditos precisam ser pagos. Isso é o chamado saldo de cancelamento. Pela lei, os créditos podem ser usados em até cinco anos, e o valor cobrado por esses kWh é sempre menor do que o praticado pela distribuidora."
+    },
+    {
+      "kind": "heading",
+      "text": "Vantagens extras"
+    },
+    {
+      "kind": "text",
+      "text": "• iGreen Club: aplicativo do cliente, com ofertas e descontos em estabelecimentos parceiros;"
+    },
+    {
+      "kind": "text",
+      "text": "• Cashback Sustentável: ao indicar novas pessoas pelo seu link, você acumula cashback que pode zerar o custo da energia injetada pela iGreen. Todo cliente ativo pode participar e acompanhar o saldo no app. O cashback não acumula se houver mudança de endereço ou de titular da conta; nesse caso, procure o suporte para atualizar o cadastro."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso instalar placas ou fazer obra?",
+      "a": "Não. A energia vem de fazendas solares da iGreen, e os créditos são enviados para a sua unidade consumidora."
+    },
+    {
+      "kind": "faq",
+      "q": "Deixo de pagar a distribuidora?",
+      "a": "Não. Você continua pagando o custo mínimo (disponibilidade), impostos e eventual consumo que passar dos créditos."
+    },
+    {
+      "kind": "faq",
+      "q": "Quando o desconto começa a aparecer?",
+      "a": "Depois da injeção dos créditos. O prazo muda por distribuidora e, em algumas, pode chegar a 120 dias."
+    },
+    {
+      "kind": "faq",
+      "q": "O desconto é igual para todo mundo?",
+      "a": "Não. Ele depende do consumo médio, do estado, da distribuidora e da condição da sua proposta."
+    },
+    {
+      "kind": "faq",
+      "q": "Vou receber dois boletos?",
+      "a": "Na maioria das regiões, sim: um da distribuidora e outro da fornecedora. Em alguns casos, o boleto é único."
+    },
+    {
+      "kind": "faq",
+      "q": "E se eu quiser cancelar?",
+      "a": "Você pode pedir o cancelamento. Se ainda houver créditos gerados para você, será cobrado o saldo de cancelamento, a um valor menor que o da distribuidora."
+    }
+  ],
+  "mob": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Mob"
+    },
+    {
+      "kind": "text",
+      "text": "A Conexão Mob é a rede de eletropostos da iGreen (iGreen MOB). Ela atende dois públicos: motoristas que querem recarregar o carro elétrico e empresários e investidores que querem ter um eletroposto próprio."
+    },
+    {
+      "kind": "heading",
+      "text": "Para quem tem carro elétrico"
+    },
+    {
+      "kind": "text",
+      "text": "• Você recarrega e paga pelo kWh usando o aplicativo iGreen Club;"
+    },
+    {
+      "kind": "text",
+      "text": "• O preço do kWh é padronizado por cidade;"
+    },
+    {
+      "kind": "text",
+      "text": "• Carros híbridos plug-in compatíveis também são atendidos. A Conexão Mob não recomenda adaptadores sem homologação;"
+    },
+    {
+      "kind": "text",
+      "text": "• A potência da recarga depende do carro, e não só do carregador. O veículo, o cabo, a temperatura e o nível da bateria podem limitar a velocidade. Bom saber Um carregador de 40 kW não carrega todo carro a 40 kW. A potência indicada é o máximo do equipamento, e o carro pode receber menos."
+    },
+    {
+      "kind": "heading",
+      "text": "Para quem quer ter um eletroposto"
+    },
+    {
+      "kind": "text",
+      "text": "Quem compra a Licença Mob recebe um negócio de recarga pronto para operar: equipamento, instalação, pintura, sistema, monitoramento e a Licença iGreen. O carregador está dentro da licença, e não o contrário. Quem compra é sempre pessoa jurídica (CNPJ) e fica com 100% de participação no eletroposto."
+    },
+    {
+      "kind": "heading",
+      "text": "Os três modelos"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["", "Mob (carga lenta)", "Mob Fast (carga rápida)", "Mob Ultra Fast"],
+        ["Potência", "1 conector de 7 kW", "2 conectores: 7 kW e 40 kW", "80 kW no total"],
+        [
+          "Capacidade (limite do equipamento)",
+          "Até 5 carros por dia",
+          "Até 30 carros por dia",
+          "Até 43 carros por dia"
+        ],
+        [
+          "Rede elétrica",
+          "Monofásico (funciona em rede mono, bi ou trifásica)",
+          "Trifásico, em geral mínimo de 120 A",
+          "Trifásico, em geral mínimo de 120 A"
+        ],
+        [
+          "Onde faz sentido",
+          "Hotéis, pousadas, condomínios, clubes, locais de trabalho, frente de comércios",
+          "Locais onde a pessoa fica até cerca de 2 horas, como supermercados",
+          "Locais de giro rápido, onde a pessoa só carrega e sai"
+        ],
+        ["Preço", "R$ 9.997,00", "R$ 89.997,00", "R$ 149.997,00"]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "A capacidade considera 24 horas por dia, 80% da potência e 10 minutos entre um carro e outro. Ela é o limite do equipamento, não a procura esperada. Quantos carros vão realmente recarregar depende do local. Todo eletroposto sai com um chip de internet da iGreen, para não depender do Wi-Fi do local."
+    },
+    {
+      "kind": "heading",
+      "text": "Como o dinheiro das recargas é dividido"
+    },
+    {
+      "kind": "text",
+      "text": "Do faturamento bruto das recargas:"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Parte", "Percentual", "Para que serve"],
+        [
+          "Investidor (dono do eletroposto)",
+          "82%",
+          "Recebido na hora, na conta iGreen Pay, a cada recarga paga. Com ele o investidor paga os custos do negócio, como energia e impostos."
+        ],
+        ["Software", "10%", "Plataforma, aplicativo e monitoramento 24 horas."],
+        ["Comercial", "8%", "Estrutura comercial da rede."]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Importante O retorno não é garantido. O simulador mostra uma projeção, e o resultado depende do movimento e dos custos do local. Simule em igreenmob.com.br/investir antes de decidir. Além das recargas, os motoristas cadastrados no eletroposto podem contratar outras soluções iGreen, como energia, seguros e telecom, o que pode gerar outras fontes de receita."
+    },
+    {
+      "kind": "heading",
+      "text": "Passo a passo para ter um eletroposto"
+    },
+    {
+      "kind": "step",
+      "q": "Pré-cadastro e simulação",
+      "a": "Você faz o pré-cadastro como investidor, escolhe o modelo, simula o retorno e gera a proposta."
+    },
+    {
+      "kind": "step",
+      "q": "Escolha e análise do local",
+      "a": "Todo local passa por análise. Nenhum ponto é aprovado de antemão."
+    },
+    {
+      "kind": "step",
+      "q": "Pagamento e contrato",
+      "a": "A entrada exige contrato assinado, reserva a unidade e libera a vistoria técnica."
+    },
+    {
+      "kind": "step",
+      "q": "Vistoria técnica",
+      "a": "A equipe avalia o local. Locais abandonados ou isolados costumam ser recusados, pelo risco de furto."
+    },
+    {
+      "kind": "step",
+      "q": "Instalação, testes e ativação",
+      "a": "A instalação precisa de responsável técnico habilitado (ART)."
+    },
+    {
+      "kind": "step",
+      "q": "Operação",
+      "a": "O eletroposto passa a operar com monitoramento da iGreen."
+    },
+    {
+      "kind": "heading",
+      "text": "O que a análise do local verifica"
+    },
+    {
+      "kind": "text",
+      "text": "• Elétrica: há potência e espaço no quadro?"
+    },
+    {
+      "kind": "text",
+      "text": "• Civil: há caminho para o cabo, piso e proteção contra batidas?"
+    },
+    {
+      "kind": "text",
+      "text": "• Comercial: há fluxo de carros, tempo de permanência e visibilidade?"
+    },
+    {
+      "kind": "text",
+      "text": "• Operacional: há acesso, segurança e um responsável no local?"
+    },
+    {
+      "kind": "heading",
+      "text": "Pagamento"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Modelo", "Como pagar"],
+        ["Mob", "R$ 9.997,00 em 1 vez, no ato da compra."],
+        [
+          "Mob Fast",
+          "Entrada de R$ 9.997,00 + 4 parcelas de R$ 20.000,00, ao longo das etapas (validação técnica, nota fiscal de envio, entrega do equipamento e depois da primeira recarga)."
+        ],
+        [
+          "Mob Ultra Fast",
+          "Entrada de R$ 9.997,00 + 4 parcelas de R$ 35.000,00, nas mesmas etapas."
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "• Meios de pagamento: Pix, cartão de crédito ou financiamento;"
+    },
+    {
+      "kind": "text",
+      "text": "• Você não precisa ter o local definido para pagar a entrada, só para a vistoria;"
+    },
+    {
+      "kind": "text",
+      "text": "• A última parcela só é paga com o eletroposto funcionando;"
+    },
+    {
+      "kind": "text",
+      "text": "• A licença tem renovação anual de R$ 1.997,00;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não há limite de licenças: cada empresa pode ter quantas quiser."
+    },
+    {
+      "kind": "heading",
+      "text": "O que você precisa saber antes de assinar"
+    },
+    {
+      "kind": "text",
+      "text": "• Confira CNPJ e representante, endereço do ponto, modelo, escopo da instalação, quem paga cada adequação, preço, garantia, suporte e regras de rescisão;"
+    },
+    {
+      "kind": "text",
+      "text": "• O valor de cada modelo inclui material de instalação até um limite definido. Se precisar de mais material (por exemplo, mais cabo), a diferença é cobrada como custo adicional;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não existe cancelamento automático sem custo. Depende da fase do projeto e das cláusulas do contrato;"
+    },
+    {
+      "kind": "text",
+      "text": "• A iGreen não cobre furto de cabos. Por isso a vistoria recusa locais de risco;"
+    },
+    {
+      "kind": "text",
+      "text": "• Em caso de problema, o suporte faz a triagem, abre garantia, agenda visita técnica e acompanha a disponibilidade do carregador. Não mexa no quadro elétrico: qualquer manobra deve ser feita por profissional habilitado."
+    },
+    {
+      "kind": "heading",
+      "text": "Já tem um eletroposto de outra marca?"
+    },
+    {
+      "kind": "text",
+      "text": "Existe a troca de bandeira: o dono troca a identidade visual seguindo o manual da iGreen e passa a operar no aplicativo iGreen Club, ganhando a estrutura e a rede da iGreen."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Qual aplicativo o motorista usa?",
+      "a": "O iGreen Club, o aplicativo do cliente iGreen."
+    },
+    {
+      "kind": "faq",
+      "q": "Quem define o preço da recarga?",
+      "a": "A iGreen padroniza o preço do kWh por cidade."
+    },
+    {
+      "kind": "faq",
+      "q": "Qualquer local serve?",
+      "a": "Não. Todo local passa por análise e vistoria."
+    },
+    {
+      "kind": "faq",
+      "q": "Pessoa física pode comprar?",
+      "a": "Não. A Licença Mob é sempre para pessoa jurídica (CNPJ)."
+    },
+    {
+      "kind": "faq",
+      "q": "Quem paga a energia do eletroposto?",
+      "a": "O investidor, com a parte dele (os 82%), como custo do próprio negócio."
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso de responsável técnico na instalação?",
+      "a": "Sim. A instalação precisa de ART, com responsável técnico habilitado."
+    }
+  ],
+  "seguros": [
+    {
+      "kind": "heading",
+      "text": "O que é o iGreen Auto Mensal"
+    },
+    {
+      "kind": "text",
+      "text": "O iGreen Auto Mensal é um seguro de veículo por assinatura: você paga uma mensalidade, a renovação é mensal e não há fidelidade. Ele é vendido pela iGreen Seguros, que atua como representante da BP Seguradora S.A.. A BP é a seguradora que garante as coberturas e analisa os sinistros e as indenizações. O produto é regulamentado pela SUSEP. Atenção Sem fidelidade não significa cancelamento automático. O seguro se renova todo mês enquanto estiver ativo e pago. Para encerrar, é preciso pedir o cancelamento (veja as regras abaixo)."
+    },
+    {
+      "kind": "heading",
+      "text": "Os três planos"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["", "Basic", "Parcial", "Premium"],
+        ["Foco", "Roubo e furto total", "Danos materiais ao veículo", "Cobertura mais completa"],
+        ["Roubo e furto", "Total", "Não cobre", "Total e parcial"],
+        ["Colisão, incêndio e fenômenos da natureza", "Não cobre", "Cobre", "Cobre"],
+        ["Perda total e parcial", "Não cobre", "Cobre danos materiais", "Cobre"],
+        ["Assistência 24h", "Não inclui", "Conforme os opcionais contratados", "Inclui"],
+        [
+          "Outros",
+          "Seguro de Vida (morte natural ou acidental) de R$ 10.000",
+          "Conforme as condições do plano",
+          "APP de R$ 10.000 e RCF até R$ 100.000"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "• Basic: a cobertura de roubo e furto vale quando o veículo não é localizado até a data do pagamento da indenização;"
+    },
+    {
+      "kind": "text",
+      "text": "• Parcial: não tem cobertura para roubo e furto, nem do veículo inteiro, nem de peças e acessórios;"
+    },
+    {
+      "kind": "text",
+      "text": "• Premium: inclui, entre outras, colisão, abalroamento, capotagem, incêndio, queda de raio, explosão, enchente, granizo, furacão e terremoto. Dica Escolha o plano pelo que você quer proteger, e não só pelo preço. As coberturas seguem sempre as Condições Gerais da apólice."
+    },
+    {
+      "kind": "heading",
+      "text": "Coberturas e serviços opcionais (conforme disponibilidade)"
+    },
+    {
+      "kind": "text",
+      "text": "• Assistência 24h com reboque de até 1.000 km;"
+    },
+    {
+      "kind": "text",
+      "text": "• RCF (Responsabilidade Civil Facultativa) até R$ 150.000, que cobre danos materiais e corporais causados a terceiros;"
+    },
+    {
+      "kind": "text",
+      "text": "• Carro reserva por 15 ou 30 dias (não é obrigatório);"
+    },
+    {
+      "kind": "text",
+      "text": "• Vidros, faróis e retrovisores, mediante contratação adicional."
+    },
+    {
+      "kind": "heading",
+      "text": "Termos importantes"
+    },
+    {
+      "kind": "text",
+      "text": "• Perda total: quando os danos chegam a 75% ou mais do valor do veículo. A indenização usa a Tabela FIPE vigente na data do sinistro (e não a da contratação);"
+    },
+    {
+      "kind": "text",
+      "text": "• Perda parcial: o veículo é reparado. Há franquia, uma participação sua no valor do sinistro, aplicada por evento. Não há franquia na indenização integral nem na RCF;"
+    },
+    {
+      "kind": "text",
+      "text": "• APP: indenização de R$ 10.000 por morte ou invalidez permanente de passageiros e motorista, decorrente de acidente de trânsito do veículo segurado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Veículo de leilão: pode ter depreciação sobre a FIPE no cálculo da indenização. Isso não altera o valor da mensalidade."
+    },
+    {
+      "kind": "heading",
+      "text": "Como contratar, passo a passo"
+    },
+    {
+      "kind": "step",
+      "q": "Cotação",
+      "a": "Você informa os dados verdadeiros do veículo e do uso, e escolhe o plano. A proposta vale por 15 dias."
+    },
+    {
+      "kind": "step",
+      "q": "Pagamento da primeira mensalidade",
+      "a": "A contratação só é confirmada depois do primeiro pagamento. Boleto pode levar de 1 a 3 dias úteis para compensar."
+    },
+    {
+      "kind": "step",
+      "q": "Vistoria",
+      "a": "O veículo passa por vistoria. Se houver pendência, você é avisado do que corrigir."
+    },
+    {
+      "kind": "step",
+      "q": "Aprovação e status Ativo",
+      "a": "Com a vistoria aprovada e a placa com status Ativo, as coberturas valem a partir das 00h00. Muito importante Pagamento não significa ativação. Você só está segurado depois da vistoria aprovada e do status Ativo. Veículos 0 km que ainda estão na concessionária não precisam de vistoria. Se a proposta for recusada na vistoria por causa das condições do veículo, você pode pedir reembolso pelo e-mail financeiro@igreenseguros.com.br, informando nome completo, CPF e motivo. Já a desistência de proposta paga tem estas regras: até 7 dias, estorno integral; depois de 7 dias, você recebe 70% do valor pago."
+    },
+    {
+      "kind": "heading",
+      "text": "Pagamento, atraso e cancelamento"
+    },
+    {
+      "kind": "text",
+      "text": "• Cartão de crédito: as mensalidades seguintes são cobradas de forma recorrente;"
+    },
+    {
+      "kind": "text",
+      "text": "• Boleto: pode levar de 1 a 3 dias úteis para constar no sistema. A 2ª via fica em bpseguradora.com.br/boletos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Com boleto em aberto, você não está coberto. Atrasos podem suspender a cobertura e gerar cobrança, com possível negativação em SPC/Serasa e/ou protesto. Existe prazo de até 10 dias após o vencimento para reativação;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não deixe boletos em aberto para tentar cancelar. Isso não é cancelamento."
+    },
+    {
+      "kind": "heading",
+      "text": "Como cancelar"
+    },
+    {
+      "kind": "text",
+      "text": "• Depois de cada pagamento, você tem 7 dias corridos para pedir o cancelamento sem que o próximo ciclo seja cobrado;"
+    },
+    {
+      "kind": "text",
+      "text": "• A cobertura termina na data do pedido. Pagar o mês não significa continuar coberto até o próximo vencimento;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não há estorno proporcional dos dias não usados;"
+    },
+    {
+      "kind": "text",
+      "text": "• A referência da janela é a data de vencimento. Exemplo: vencimento em 10/06, pagamento em 13/06. A janela vai até 17/06. Se pedir em 17/06, a cobertura encerra em 17/06."
+    },
+    {
+      "kind": "heading",
+      "text": "Se acontecer um sinistro"
+    },
+    {
+      "kind": "text",
+      "text": "Comunique à BP Use o canal oficial: bpseguradora.com.br/comunicar-sinistro. Boletim de ocorrência Quando aplicável, como em roubo, furto e acidentes com vítimas. Envie os documentos A análise só começa depois do recebimento completo dos documentos solicitados. Análise e decisão Quem analisa é a BP Seguradora. Ela pode aprovar, pedir documentos extras ou negar. Reparo ou indenização Nos reparos, espere a aprovação do orçamento antes de começar. Depois de aprovado o orçamento e comprada a peça, não dá para trocar a oficina."
+    },
+    {
+      "kind": "text",
+      "text": "• Prazo de reparo (perda parcial): em média, até 30 dias, podendo ser maior por falta de peças ou análise complementar;"
+    },
+    {
+      "kind": "text",
+      "text": "• Indenização integral (perda total, roubo ou furto sem recuperação): até 30 dias após a documentação completa e a aprovação;"
+    },
+    {
+      "kind": "text",
+      "text": "• Oficina: indicada pela BP, de preferência da rede referenciada. Você pode escolher uma oficina não credenciada, assinando um termo de responsabilidade;"
+    },
+    {
+      "kind": "text",
+      "text": "• Peças: podem ser novas compatíveis, de mercado alternativo ou seminovas."
+    },
+    {
+      "kind": "heading",
+      "text": "Assistência 24h"
+    },
+    {
+      "kind": "text",
+      "text": "Ela ajuda em emergências do dia a dia, conforme o plano e os opcionais contratados. Não substitui as coberturas do seguro."
+    },
+    {
+      "kind": "text",
+      "text": "• Guincho: quando o carro não consegue se locomover (pane mecânica, elétrica, acidente). No Premium, o reboque é de até 1.000 km;"
+    },
+    {
+      "kind": "text",
+      "text": "• Pane seca: o guincho leva o carro ao posto mais próximo. O combustível não está incluso;"
+    },
+    {
+      "kind": "text",
+      "text": "• Troca de pneu: um profissional troca usando o estepe do seu veículo;"
+    },
+    {
+      "kind": "text",
+      "text": "• Chaveiro: para situações como chave esquecida dentro do carro ou portas travadas. O tempo médio estimado de atendimento é de cerca de 60 minutos, mas é uma estimativa e pode variar por feriados, clima e locais de difícil acesso. A assistência não é ilimitada e segue as regras da apólice."
+    },
+    {
+      "kind": "heading",
+      "text": "Canais de atendimento"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Para quê", "Canal"],
+        [
+          "Pagamento, vencimento, 2ª via, alterações de cadastro ou plano",
+          "WhatsApp (31) 2157-0403"
+        ],
+        ["2ª via de boleto", "bpseguradora.com.br/boletos"],
+        ["Assistência 24h (guincho, pane seca, pneu, chaveiro)", "0800 042 1022, opção 1"],
+        ["Comunicar sinistro", "bpseguradora.com.br/comunicar-sinistro"],
+        ["Oficinas credenciadas", "sinistro.bpseguradora.com.br/oficinas-credencia das"],
+        ["Seu certificado do seguro", "bpseguradora.com.br/certificado"]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "O que não é coberto e o que exige cuidado"
+    },
+    {
+      "kind": "text",
+      "text": "• Estelionato: quando o veículo é entregue voluntariamente por fraude ou golpe;"
+    },
+    {
+      "kind": "text",
+      "text": "• Apropriação indébita: quando alguém autorizado a usar o carro (familiar, funcionário, amigo) não o devolve;"
+    },
+    {
+      "kind": "text",
+      "text": "• Fraude ou simulação, inclusive com participação do segurado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Informações falsas ou omitidas na cotação (como uso para aplicativo, falta de garagem ou região de circulação) podem levar a cancelamento ou negativa de indenização."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Quais veículos são aceitos?",
+      "a": "Carros, motos, elétricos (conforme análise), veículos de leilão legalizados e aprovados em vistoria, carros de locadora, táxi e aplicativo. Ônibus e máquinas agrícolas não têm cobertura. Veículos antigos dependem de modelo e ano."
+    },
+    {
+      "kind": "faq",
+      "q": "Precisa ser o dono do carro?",
+      "a": "Não necessariamente. O veículo não precisa estar no nome do segurado."
+    },
+    {
+      "kind": "faq",
+      "q": "Quem pode dirigir?",
+      "a": "Qualquer pessoa habilitada, respeitando as condições da contratação."
+    },
+    {
+      "kind": "faq",
+      "q": "Existe plano anual?",
+      "a": "Não. Atualmente, apenas mensal."
+    },
+    {
+      "kind": "faq",
+      "q": "Tem bônus por não bater?",
+      "a": "O produto não trabalha com bônus tradicional."
+    },
+    {
+      "kind": "faq",
+      "q": "A cobertura vale em todo o Brasil?",
+      "a": "Sim, em todo o território nacional."
+    },
+    {
+      "kind": "faq",
+      "q": "O rastreador é obrigatório?",
+      "a": "Depende do perfil do veículo."
+    }
+  ],
+  "telecom": [
+    {
+      "kind": "heading",
+      "text": "O que é a iGreen Telecom"
+    },
+    {
+      "kind": "text",
+      "text": "A iGreen Telecom é a operadora de celular do grupo iGreen Energy. Ela é uma MVNO (operadora móvel virtual): usa a infraestrutura das principais operadoras do país para oferecer cobertura e qualidade de sinal em praticamente todo o território nacional. Há também planos para uso nos Estados Unidos e roaming em mais de 150 países."
+    },
+    {
+      "kind": "heading",
+      "text": "Planos de internet"
+    },
+    {
+      "kind": "text",
+      "text": "Quem traz o número de outra operadora (portabilidade) recebe mais internet no mesmo plano:"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Plano", "Com portabilidade", "Sem portabilidade (número novo)"],
+        ["Start", "11 GB", "6 GB"],
+        ["Mega", "15 GB", "10 GB"],
+        ["Giga", "20 GB", "15 GB"],
+        ["Ultra", "28 GB", "23 GB"],
+        ["Infinity", "50 GB", "45 GB"]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Valores Os valores mensais dos planos mudam com campanhas. Confira o preço atualizado no aplicativo ou no site da iGreen Telecom antes de contratar."
+    },
+    {
+      "kind": "heading",
+      "text": "Como contratar"
+    },
+    {
+      "kind": "step",
+      "q": "Escolha o plano",
+      "a": "Veja qual quantidade de internet combina com o seu uso."
+    },
+    {
+      "kind": "step",
+      "q": "Cadastro e ativação",
+      "a": "A ativação é digital. Você pode usar chip físico ou eSIM."
+    },
+    {
+      "kind": "step",
+      "q": "Portabilidade (se quiser manter o número)",
+      "a": "A troca de operadora é acompanhada pelo atendimento. Se der algum problema, o motivo é explicado."
+    },
+    {
+      "kind": "step",
+      "q": "Use e acompanhe no app",
+      "a": "No aplicativo iGreen Club você acompanha o plano, gerencia recargas e renovações e acessa o suporte."
+    },
+    {
+      "kind": "heading",
+      "text": "Como saber se o meu celular aceita eSIM"
+    },
+    {
+      "kind": "text",
+      "text": "• Abra o aplicativo de telefone, como se fosse ligar;"
+    },
+    {
+      "kind": "text",
+      "text": "• Digite *#06# (não precisa apertar para ligar);"
+    },
+    {
+      "kind": "text",
+      "text": "• Se aparecer a informação EID na tela, o aparelho tem tecnologia compatível com eSIM. Se não aparecer, confirme nas configurações ou com o fabricante. Ao ativar o eSIM com código, copie e cole o código. Digitar à mão pode trocar o número zero pela letra O e travar a ativação. No iPhone, o aparelho deve estar conectado ao Wi-Fi."
+    },
+    {
+      "kind": "heading",
+      "text": "Biometria facial em alguns DDDs"
+    },
+    {
+      "kind": "text",
+      "text": "Para novas ativações nos DDDs 65, 66, 69 e 97, existe uma etapa extra de segurança. A linha é ativada normalmente, você recebe um SMS com link e a linha fica com status “ativo restrito” até você fazer a biometria facial e enviar um documento. Depois da aprovação, a linha é liberada para uso normal. O prazo é de até 30 dias a partir do primeiro SMS. Linhas já ativas não são afetadas."
+    },
+    {
+      "kind": "heading",
+      "text": "Plano Família: R$ 10,00 de desconto por linha"
+    },
+    {
+      "kind": "text",
+      "text": "O cliente ativo pode trazer outros números por portabilidade e ligá-los ao seu número principal. A partir da segunda linha vinculada, cada número do grupo recebe R$ 10,00 de desconto por mês."
+    },
+    {
+      "kind": "text",
+      "text": "• Todas as linhas precisam estar no mesmo CPF ou CNPJ;"
+    },
+    {
+      "kind": "text",
+      "text": "• A oferta vale para portabilidades concluídas e validadas a partir de 11/05/2026;"
+    },
+    {
+      "kind": "text",
+      "text": "• Todas as linhas devem ser portabilidade. Linha nova com número novo não entra no benefício;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não há limite de linhas, desde que sejam do mesmo titular;"
+    },
+    {
+      "kind": "text",
+      "text": "• Se uma linha sair do grupo ou for cancelada, só ela perde o desconto. Se o número principal for cancelado ou removido, todas as linhas perdem o desconto;"
+    },
+    {
+      "kind": "text",
+      "text": "• Pague as linhas no mesmo período de faturamento. Atrasos ou cancelamentos podem fazer você perder o benefício."
+    },
+    {
+      "kind": "heading",
+      "text": "Indicação com cashback"
+    },
+    {
+      "kind": "text",
+      "text": "Ao indicar um amigo ou familiar que contrate um plano, o cliente indicador recebe 5% de cashback recorrente sobre o valor do plano do indicado, enquanto a linha dele estiver ativa e a mensalidade paga. Mensalidade em atraso, cancelada, estornada ou não confirmada não gera cashback. Confira no app o regulamento e o período de vigência da campanha."
+    },
+    {
+      "kind": "heading",
+      "text": "Telecom internacional (iGreen Mobile)"
+    },
+    {
+      "kind": "text",
+      "text": "Para viagens, há planos com eSIM, sem chip físico, ativados de forma totalmente digital. A iGreen Mobile, com plano em dólar, é voltada a clientes residentes nos Estados Unidos; a iGreen Telecom no Brasil é para clientes estabelecidos no Brasil."
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Plano", "Valor", "Cobertura", "Perfil"],
+        [
+          "Start",
+          "US$ 44,00",
+          "Estados Unidos, Canadá e México",
+          "Quem viaja para a América do Norte"
+        ],
+        [
+          "Global",
+          "US$ 70,00",
+          "Mais de 150 países, em todos os continentes",
+          "Quem viaja com frequência ou passa por vários países"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "• Entre os benefícios listados estão dados ilimitados, roaming de 6 GB e mais de 200 minutos de voz. Confira o detalhe de cada plano na hora da compra;"
+    },
+    {
+      "kind": "text",
+      "text": "• Como contratar: acesse o portal ou aplicativo, escolha o plano, compre, receba o QR Code, configure o eSIM no aparelho compatível e use no destino;"
+    },
+    {
+      "kind": "text",
+      "text": "• A proposta é ser uma alternativa ao roaming convencional, que costuma ter cobranças elevadas."
+    },
+    {
+      "kind": "heading",
+      "text": "Suspensão e cancelamento"
+    },
+    {
+      "kind": "text",
+      "text": "A iGreen Telecom pode suspender o serviço por falta de pagamento ou de recarga, respeitando os prazos da regulamentação. Em linhas pré-pagas, o prazo de validade dos créditos varia de acordo com a recarga, de 30 a 180 dias. Depois do vencimento, a linha pode passar por suspensão parcial e total até o cancelamento definitivo."
+    },
+    {
+      "kind": "heading",
+      "text": "Atendimento"
+    },
+    {
+      "kind": "text",
+      "text": "• Atendimento ao cliente 24 horas por dia, 7 dias por semana, para dúvidas sobre linha, plano, portabilidade, internet, ligações, SMS, pagamentos e configuração do chip;"
+    },
+    {
+      "kind": "text",
+      "text": "• Tratativas de alteração de dados, cancelamento, estorno e reativação."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Posso manter o meu número?",
+      "a": "Sim, pela portabilidade. Além de manter o número, você ganha mais internet no mesmo plano."
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso de chip físico?",
+      "a": "Não necessariamente. Se o seu celular for compatível, você pode usar eSIM."
+    },
+    {
+      "kind": "faq",
+      "q": "A iGreen Telecom tem sinal onde eu moro?",
+      "a": "Ela usa a rede das principais operadoras do país. O atendimento pode verificar se há sinal na sua região."
+    },
+    {
+      "kind": "faq",
+      "q": "Posso usar a iGreen Telecom fora do Brasil?",
+      "a": "Sim, com os planos internacionais (Start e Global) e a expansão para os Estados Unidos."
+    }
+  ],
+  "livre": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Livre"
+    },
+    {
+      "kind": "text",
+      "text": "A Conexão Livre é o caminho da iGreen para empresas que querem migrar para o Mercado Livre de Energia. No mercado livre, quem tem direito escolhe de quem comprar a energia, em vez de comprar apenas da distribuidora local."
+    },
+    {
+      "kind": "heading",
+      "text": "Quem pode participar"
+    },
+    {
+      "kind": "text",
+      "text": "• Clientes do Grupo A: empresas com transformador próprio e demanda contratada junto à distribuidora, ou seja, de média ou alta tensão;"
+    },
+    {
+      "kind": "text",
+      "text": "• Clientes de baixa tensão ainda não podem ir para o mercado livre. Para eles, a solução é a Conexão Green."
+    },
+    {
+      "kind": "heading",
+      "text": "E o cliente “B Optante”?"
+    },
+    {
+      "kind": "text",
+      "text": "É o cliente que comprou o próprio transformador (até 112 kVA), mas escolheu não ser cobrado como Grupo A, geralmente para não pagar demanda contratada. Ele fica num meio-termo: não consegue usar a energia por assinatura e também não consegue ir ao mercado livre. Para migrar, precisa passar para o Grupo A, o que significa passar a pagar demanda. Nesse caso, ele escolhe entre duas modalidades:"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Modalidade", "Como funciona"],
+        [
+          "Verde",
+          "O valor do kWh é diferente na hora de ponta e fora de ponta, mas a demanda contratada tem valor único."
+        ],
+        [
+          "Azul",
+          "O valor do kWh na ponta e fora da ponta é muito parecido, mas a demanda é cobrada de forma diferente na ponta e fora da ponta."
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Como começa a análise"
+    },
+    {
+      "kind": "text",
+      "text": "O ponto de partida é a sua fatura de energia do Grupo A. Ela mostra consumo, demanda e cobranças, e é a base para entender se existe oportunidade de economia no mercado livre."
+    },
+    {
+      "kind": "step",
+      "q": "Envio da fatura",
+      "a": "Você envia uma fatura recente da empresa."
+    },
+    {
+      "kind": "step",
+      "q": "Análise",
+      "a": "A equipe interpreta os campos da fatura, como consumo, demanda e tarifas, para identificar oportunidades."
+    },
+    {
+      "kind": "step",
+      "q": "Cadastro",
+      "a": "O cadastro do cliente é feito com apoio da equipe iGreen. Importante A economia no mercado livre depende do perfil de consumo e da análise da fatura. Não existe percentual padrão. Qualquer número só deve ser considerado depois da análise do seu caso."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Minha casa ou meu comércio pequeno pode ir para o mercado livre?",
+      "a": "Por enquanto, não. Só média e alta tensão. Para baixa tensão, existe a Conexão Green."
+    },
+    {
+      "kind": "faq",
+      "q": "O que é cliente do Grupo A?",
+      "a": "É quem tem transformador próprio e demanda contratada com a distribuidora (média ou alta tensão)."
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso trocar a distribuidora?",
+      "a": "Você continua ligado à rede da distribuidora, que entrega a energia. No mercado livre, o que muda é de quem você compra a energia."
+    }
+  ],
+  "placas": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Placas"
+    },
+    {
+      "kind": "text",
+      "text": "Na Conexão Placas, você compra uma usina de energia solar completa (módulos, inversor, estrutura e instalação) para gerar a sua própria energia. Você é o dono do sistema desde o primeiro dia e pode pagar à vista, no cartão ou financiado. O que ela não faz A Conexão Placas vende apenas usina completa. Não vende módulos, inversor ou bateria avulsos, não instala equipamentos comprados de terceiros e não amplia usina instalada por outra empresa. Para ampliar uma usina instalada pela própria Conexão Placas, é possível se o inversor existente suportar os novos módulos."
+    },
+    {
+      "kind": "heading",
+      "text": "Vantagens"
+    },
+    {
+      "kind": "text",
+      "text": "• Redução da conta de energia;"
+    },
+    {
+      "kind": "text",
+      "text": "• Valorização do imóvel ou do estabelecimento;"
+    },
+    {
+      "kind": "text",
+      "text": "• Retorno do investimento estimado em cerca de 2 anos e 3 meses à vista, ou de 4 a 5 anos financiado (estimativa comercial, que varia por caso);"
+    },
+    {
+      "kind": "text",
+      "text": "• Energia limpa, com baixa manutenção e sistema que opera por mais de 30 anos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Possibilidade de compensar créditos em outras unidades da mesma titularidade;"
+    },
+    {
+      "kind": "text",
+      "text": "• Seguro de instalação de 12 meses incluso e pós-venda dedicado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Instalações em todo o território nacional, com técnicos e instaladores especializados."
+    },
+    {
+      "kind": "heading",
+      "text": "Como o sistema funciona"
+    },
+    {
+      "kind": "text",
+      "text": "O padrão é o sistema on-grid, conectado à rede da distribuidora e sem bateria:"
+    },
+    {
+      "kind": "text",
+      "text": "• De dia, os módulos geram energia. O que você não usa é injetado na rede e vira créditos;"
+    },
+    {
+      "kind": "text",
+      "text": "• À noite ou em dias de pouca geração, você consome esses créditos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Os painéis não geram à noite e geram menos em dia nublado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Nos meses em que você consumir mais do que gerar, os créditos acumulados abatem o consumo. Não é possível vender o excedente;"
+    },
+    {
+      "kind": "text",
+      "text": "• A melhor orientação dos módulos é para o Norte. Voltados para o Sul, há perda significativa, e pode ser preciso mais módulos para compensar."
+    },
+    {
+      "kind": "heading",
+      "text": "Quem faz o quê no sistema"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Peça", "Função"],
+        [
+          "Módulo",
+          "Feito de células de silício, capta a luz do sol e a transforma em energia elétrica."
+        ],
+        [
+          "Inversor",
+          "Converte a corrente contínua dos módulos em corrente alternada, que é a usada nos equipamentos, e monitora o desempenho."
+        ],
+        ["String", "Conjunto de módulos ligados em série, que conduz a geração até o inversor."]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "O que você continua pagando"
+    },
+    {
+      "kind": "text",
+      "text": "Mesmo com a usina, a distribuidora continua cobrando:"
+    },
+    {
+      "kind": "text",
+      "text": "• Custo de disponibilidade (taxa mínima), para manter a unidade conectada;"
+    },
+    {
+      "kind": "text",
+      "text": "• CIP, a Contribuição para Iluminação Pública;"
+    },
+    {
+      "kind": "text",
+      "text": "• Fio B (Lei 14.300), um encargo de uso da rede sobre a energia injetada;"
+    },
+    {
+      "kind": "text",
+      "text": "• Consumo que passar do que a usina gera;"
+    },
+    {
+      "kind": "text",
+      "text": "• Impostos aplicáveis. Não existe percentual fixo de imposto nem valor único de kWh. Cada distribuidora tem a sua tarifa, definida e reajustada pela ANEEL. Confirme tarifas e taxas diretamente com a sua distribuidora."
+    },
+    {
+      "kind": "heading",
+      "text": "Passo a passo"
+    },
+    {
+      "kind": "step",
+      "q": "Proposta",
+      "a": "Ela é dimensionada de acordo com o seu consumo. Dados básicos: endereço de instalação com CEP, tipo de estrutura (solo ou telhado), padrão (220 ou 380), distribuidora e média de consumo em kWh por mês."
+    },
+    {
+      "kind": "step",
+      "q": "Forma de pagamento",
+      "a": "Você define se vai pagar à vista, no cartão ou financiado. No financiamento, o crédito passa por simulação e aprovação."
+    },
+    {
+      "kind": "step",
+      "q": "Pré-vistoria",
+      "a": "Você envia fotos e um checklist do imóvel, que seguem para a engenharia."
+    },
+    {
+      "kind": "step",
+      "q": "Análise da engenharia",
+      "a": "Avalia se o projeto é viável. Se for aprovado, segue para o contrato; se houver pendência, volta com a adequação necessária."
+    },
+    {
+      "kind": "step",
+      "q": "Contrato",
+      "a": "Enviado ao seu e-mail. Quando há financiamento, também há o contrato do banco."
+    },
+    {
+      "kind": "step",
+      "q": "Entrega e instalação",
+      "a": "O prazo começa a contar depois da assinatura do contrato."
+    },
+    {
+      "kind": "step",
+      "q": "Homologação e troca de medidor",
+      "a": "Feitas junto à distribuidora, para o sistema poder operar e injetar energia."
+    },
+    {
+      "kind": "heading",
+      "text": "Formas de pagamento"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Forma", "Como funciona"],
+        [
+          "Financiamento com bancos parceiros",
+          "Você envia os documentos para simulação. O retorno da aprovação leva até 5 dias úteis. Há carência de até 90 dias em bancos parceiros, o que coincide com a entrega e instalação, e você começa a pagar quando o projeto já está instalado. A efetivação só ocorre depois da checagem técnica."
+        ],
+        [
+          "À vista",
+          "Você paga um sinal de R$ 250, que é descontado do total da compra, e depois o saldo conforme as orientações do contrato."
+        ],
+        ["Cartão de crédito", "Parcelamento em até 21 vezes, com juros."],
+        [
+          "Outras condições",
+          "Se você quiser algo diferente, o pedido é analisado pelo setor financeiro. Não há garantia de aprovação."
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Documentos para financiar"
+    },
+    {
+      "kind": "text",
+      "text": "• Pessoa física: foto do RG ou CNH, fatura de energia atualizada, e-mail e telefone, e em quantas parcelas deseja financiar;"
+    },
+    {
+      "kind": "text",
+      "text": "• Pessoa jurídica: foto do RG ou CNH do avalista, cartão CNPJ e contrato social, fatura de energia atualizada, e-mail e telefone, e número de parcelas desejado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Informe a renda real. Alguns bancos podem pedir comprovação."
+    },
+    {
+      "kind": "heading",
+      "text": "Se o crédito for negado"
+    },
+    {
+      "kind": "text",
+      "text": "O banco não informa o motivo exato. As causas possíveis incluem restrição no CPF ou CNPJ, score abaixo da política do banco, comprometimento alto da renda, renda insuficiente, histórico de atrasos ou documentação pendente. Alternativas: nova análise com o CPF ou CNPJ de um familiar, cônjuge ou sócio (a parcela pode mudar, porque a análise é feita sobre outro perfil), financiamento no banco onde você é correntista ou, quando aplicável, imóvel em garantia. Também existe linha FINAME/BNDES, com custo mais elevado, porque exige equipamentos e fabricantes credenciados."
+    },
+    {
+      "kind": "heading",
+      "text": "A vistoria técnica"
+    },
+    {
+      "kind": "text",
+      "text": "A vistoria avalia se o seu imóvel está pronto para receber o sistema:"
+    },
+    {
+      "kind": "text",
+      "text": "• Se o padrão de entrada está conforme a norma da distribuidora e suporta o sistema;"
+    },
+    {
+      "kind": "text",
+      "text": "• Se o telhado é adequado: estrutura, estado, inclinação, orientação e capacidade de suportar o peso;"
+    },
+    {
+      "kind": "text",
+      "text": "• Sombreamento no local;"
+    },
+    {
+      "kind": "text",
+      "text": "• Local do inversor: coberto, arejado e acessível;"
+    },
+    {
+      "kind": "text",
+      "text": "• Necessidade de adequação elétrica ou estrutural;"
+    },
+    {
+      "kind": "text",
+      "text": "• Viabilidade de injeção de créditos. Atenção Se a engenharia indicar adequações, elas são de responsabilidade do cliente, que deve contratar um profissional habilitado para fazer as correções do relatório técnico. Antes da vistoria, não dá para garantir se haverá adequação ou se o telhado suporta a instalação."
+    },
+    {
+      "kind": "heading",
+      "text": "Prazos (estimativas)"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Etapa", "Prazo"],
+        [
+          "Primeiro retorno da engenharia",
+          "Até 3 dias úteis, a partir do envio completo das informações"
+        ],
+        ["Aprovação da vistoria (casos normais)", "3 a 5 dias úteis"],
+        ["Entrega do kit", "Até 45 dias corridos (Região Norte: até 65 dias)"],
+        ["Instalação", "Até 25 dias depois da entrega"],
+        [
+          "Total estimado",
+          "45 a 70 dias (Região Norte: 65 a 90 dias), contados da assinatura do contrato"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Os prazos dependem de fornecedor, logística, da sua rapidez em enviar informações e da complexidade do caso. Enviar fotos ou dados novos reinicia o prazo da análise."
+    },
+    {
+      "kind": "heading",
+      "text": "Casos especiais"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Situação", "Como funciona"],
+        [
+          "Instalação no solo",
+          "A proposta inclui a parte solar e a estrutura para solo. Não inclui a parte civil (furação, concretagem, alambrado, brita, cercas e casinha do inversor). Você pode pedir, na vistoria, que a equipe avalie incluir essa parte."
+        ],
+        [
+          "Carport",
+          "É feito, mas custa mais que telhado ou solo, porque a estrutura precisa sustentar os módulos e resistir a vento e chuva. A cotação leva cerca de 3 dias úteis."
+        ],
+        [
+          "Condomínio",
+          "A geração é dimensionada para as áreas comuns (lazer, salão, piscina, portaria, elevadores, bombas). É possível compensar créditos nas unidades, mas não gerar para elas. Infraestrutura extra é orçada à parte."
+        ],
+        [
+          "Telha de amianto ou fibrocimento",
+          "Avaliado na vistoria, para ver se a estrutura suporta o peso e a fixação."
+        ],
+        [
+          "Duas unidades, uma usina",
+          "Possível se as faturas estiverem na mesma titularidade, no mesmo estado e na mesma distribuidora. Se a distribuidora reprovar o compartilhamento, a usina pode ser redimensionada para uma só unidade."
+        ],
+        [
+          "Telhado com mais de um dono",
+          "É necessário um termo assinado por todos os proprietários autorizando o uso do telhado."
+        ],
+        [
+          "Mercado Livre de Energia",
+          "A usina precisa ser dimensionada no modelo Zero Grid, sem injeção na rede."
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Bateria: sistema híbrido e off-grid"
+    },
+    {
+      "kind": "text",
+      "text": "• O sistema padrão não vem com bateria. A bateria só é fornecida dentro de um projeto híbrido, orçado à parte. Não é possível comprar bateria isolada;"
+    },
+    {
+      "kind": "text",
+      "text": "• O híbrido usa a rede da distribuidora e recorre às baterias em uma destas situações: falta de energia, período noturno ou horários de consumo e tarifa mais altos;"
+    },
+    {
+      "kind": "text",
+      "text": "• As placas não armazenam energia. Quem armazena é a bateria;"
+    },
+    {
+      "kind": "text",
+      "text": "• É necessário um remanejamento no quadro elétrico, ligando ao inversor só as cargas essenciais. Esse ajuste fica a cargo do cliente;"
+    },
+    {
+      "kind": "text",
+      "text": "• O orçamento exige um levantamento de cargas: equipamentos, quantidades, potência, horas de uso por dia, o que deve funcionar na falta de energia e a autonomia desejada;"
+    },
+    {
+      "kind": "text",
+      "text": "• Sistemas off-grid são avaliados caso a caso e exigem muito mais baterias, o que aumenta custo e complexidade."
+    },
+    {
+      "kind": "heading",
+      "text": "Autonomia aproximada"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Bateria", "Consumo conectado", "Autonomia aproximada"],
+        ["5 kWh", "500 W", "cerca de 10 horas"],
+        ["5 kWh", "1.000 W", "cerca de 5 horas"],
+        ["10 kWh", "500 W", "cerca de 20 horas"],
+        ["10 kWh", "1.000 W", "cerca de 10 horas"],
+        ["10 kWh", "2.000 W", "cerca de 5 horas"]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Não existe tempo fixo de autonomia: ela depende da capacidade da bateria e do que está ligado."
+    },
+    {
+      "kind": "heading",
+      "text": "Garantias e manutenção"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Item", "Prazo", "Cobertura"],
+        [
+          "Módulos, defeito de fabricação",
+          "15 anos",
+          "Dependendo da marca, pode ser de até 12 anos"
+        ],
+        ["Módulos, desempenho linear", "30 anos", "Mantém no mínimo 87% da capacidade"],
+        ["Inversores e microinversores", "10 anos", "Defeito de fabricação"],
+        ["Seguro de instalação", "12 meses", "Incluso na proposta"]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "• Em defeito de fabricação, aciona-se a garantia do fabricante. Se for preciso trocar, um técnico faz a troca no local, e você paga só a mão de obra;"
+    },
+    {
+      "kind": "text",
+      "text": "• A manutenção não está inclusa no orçamento. O básico é a limpeza das placas a cada 6 meses, para manter a eficiência;"
+    },
+    {
+      "kind": "text",
+      "text": "• Depois dos 30 anos de desempenho garantido, os módulos perdem eficiência aos poucos, mas isso não significa que o sistema pare de funcionar."
+    },
+    {
+      "kind": "heading",
+      "text": "O que o pós-venda faz e o que não faz"
+    },
+    {
+      "kind": "text",
+      "text": "• Faz: confirma o recebimento do kit, agenda a instalação, trata avarias e troca de material, garantia, assistência técnica, sistema que não gera e acompanha o projeto depois da venda;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não faz: mudar as placas de lugar, remover e reinstalar a usina (há risco de perder a garantia e de nova homologação), informar tarifas da distribuidora ou intervir em impostos."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Posso comprar só os módulos?",
+      "a": "Não. A Conexão Placas vende apenas usina completa."
+    },
+    {
+      "kind": "faq",
+      "q": "Posso instalar as placas que já comprei?",
+      "a": "Não. Não é feita instalação de equipamento de terceiros."
+    },
+    {
+      "kind": "faq",
+      "q": "Posso vender energia ou alugar a usina?",
+      "a": "Venda de energia, minigeração e locação de usina não se encaixam na Conexão Placas e são encaminhados para análise própria."
+    },
+    {
+      "kind": "faq",
+      "q": "A usina gera para os apartamentos do prédio?",
+      "a": "A geração é para as áreas comuns do condomínio. Os créditos podem ser compensados nas unidades."
+    },
+    {
+      "kind": "faq",
+      "q": "A minha conta vai zerar?",
+      "a": "Não. Você ainda paga custo de disponibilidade, CIP, Fio B, impostos e eventual consumo excedente."
+    },
+    {
+      "kind": "faq",
+      "q": "A Conexão Solar é a mesma coisa?",
+      "a": "Não. Na Conexão Solar não há investimento inicial: um fundo financia a usina e você paga mensalidade. Na Conexão Placas você compra o sistema e é dono desde o primeiro dia."
+    }
+  ],
+  "solar": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Solar"
+    },
+    {
+      "kind": "text",
+      "text": "Na Conexão Solar, você não compra nada. Um fundo de investimento financia a usina, ela é instalada no seu imóvel e você paga uma mensalidade ao fundo durante o contrato. Ao final, a usina passa a ser sua, sem custo adicional pela transferência. Resumindo Sua conta de luz vira a sua própria usina. No lugar da conta de luz cheia, você passa a pagar uma mensalidade calculada com base no seu consumo, que fica menor que o valor da sua fatura atual, e continua pagando à distribuidora apenas as taxas obrigatórias. É comum chamarem esse modelo de “comodato” ou de “aluguel de placas”. Se você usar esses termos, tudo bem. A diferença para um aluguel comum é que, aqui, no fim do contrato a usina é sua."
+    },
+    {
+      "kind": "heading",
+      "text": "Como fica a sua conta"
+    },
+    {
+      "kind": "text",
+      "text": "Durante o contrato, você recebe dois boletos:"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Boleto", "O que traz"],
+        [
+          "Distribuidora",
+          "Taxas obrigatórias, impostos e eventual consumo que passar do que a usina gera."
+        ],
+        [
+          "Fundo de investimento",
+          "A mensalidade prevista em contrato. A mensalidade é paga ao fundo, e não à iGreen."
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "• Antes de a usina funcionar, você paga apenas a fatura da distribuidora, como já faz hoje;"
+    },
+    {
+      "kind": "text",
+      "text": "• A mensalidade só começa depois da troca do medidor e do primeiro ciclo de energização. Esse prazo depende da distribuidora;"
+    },
+    {
+      "kind": "text",
+      "text": "• Se você consumir mais do que a usina gera, paga a diferença à distribuidora."
+    },
+    {
+      "kind": "heading",
+      "text": "Resumo do produto"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Item", "Regra"],
+        [
+          "Duração do contrato",
+          "6, 8, 10 ou 12 anos. O fundo libera o plano conforme o seu perfil, e o prazo exato vem na proposta."
+        ],
+        ["Entrada ou investimento inicial", "Nenhum. Não há pagamento na adesão."],
+        ["Quem financia", "Um fundo de investimento. Não há financiamento bancário."],
+        ["Análise de crédito", "Feita pelo fundo, e não por banco."],
+        ["Reajuste", "Uma vez por ano, pelo IPCA acumulado. Não há percentual fixo."],
+        [
+          "Instalação",
+          "Até 100 dias depois da assinatura do contrato, incluindo entrega, homologação e instalação."
+        ],
+        ["Seguro", "Seguro de instalação por 6 meses."],
+        [
+          "No fim do contrato",
+          "A usina é 100% sua, sem custo de transferência. A mensalidade acaba, e você segue pagando só a distribuidora."
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Para entender direito “Sem investimento inicial” não quer dizer “sem pagar nada”. Você paga a mensalidade ao fundo. O que não existe é o desembolso na entrada. Sem a Conexão Solar, você continuaria pagando a distribuidora de qualquer forma, e por um valor mais alto. A parcela é definida em contrato, mas não é fixa pelo contrato todo: ela passa por reajuste anual pelo IPCA. Em geral o reajuste é baixo, porque acompanha apenas a inflação, mas o índice muda a cada ano."
+    },
+    {
+      "kind": "heading",
+      "text": "Quem pode contratar"
+    },
+    {
+      "kind": "text",
+      "text": "• Imóvel com energia elétrica ativa, ligado à rede da distribuidora;"
+    },
+    {
+      "kind": "text",
+      "text": "• Contratação em pessoa física (CPF). Se a unidade consumidora de um estabelecimento comercial estiver cadastrada em CPF, o caso pode ser avaliado;"
+    },
+    {
+      "kind": "text",
+      "text": "• O titular do contrato deve ser o titular da conta de energia. Se forem pessoas diferentes, é preciso comprovante de vínculo (não precisa trocar a titularidade);"
+    },
+    {
+      "kind": "text",
+      "text": "• Aprovação na análise de crédito do fundo."
+    },
+    {
+      "kind": "heading",
+      "text": "Faixa de atendimento"
+    },
+    {
+      "kind": "text",
+      "text": "• Não há fatura mínima. Mesmo contas com consumo abaixo de 300 kWh podem ser cadastradas;"
+    },
+    {
+      "kind": "text",
+      "text": "• A proposta tem uma geração mínima de 300 kWh, mesmo se o seu consumo for menor;"
+    },
+    {
+      "kind": "text",
+      "text": "• A geração atendida vai de 300 kWh a 3.500 kWh;"
+    },
+    {
+      "kind": "text",
+      "text": "• Uma única unidade consumidora por projeto."
+    },
+    {
+      "kind": "heading",
+      "text": "O que a Conexão Solar não atende"
+    },
+    {
+      "kind": "text",
+      "text": "• Pessoa jurídica (CNPJ), salvo a exceção de unidade cadastrada em CPF;"
+    },
+    {
+      "kind": "text",
+      "text": "• Clientes de Grupo A;"
+    },
+    {
+      "kind": "text",
+      "text": "• Usinas para investimento ou venda de energia;"
+    },
+    {
+      "kind": "text",
+      "text": "• Geração para outras unidades consumidoras;"
+    },
+    {
+      "kind": "text",
+      "text": "• Apartamentos e edifícios;"
+    },
+    {
+      "kind": "text",
+      "text": "• Consumo acima de 3.500 kWh. Para empresas, Grupo A, apartamentos ou geração para mais de uma unidade, o caminho é a Conexão Placas."
+    },
+    {
+      "kind": "heading",
+      "text": "Passo a passo"
+    },
+    {
+      "kind": "step",
+      "q": "Proposta",
+      "a": "É gerada com o CPF do cliente e a fatura de energia. A proposta vale por 15 dias."
+    },
+    {
+      "kind": "step",
+      "q": "Análise de crédito",
+      "a": "O fundo analisa o seu perfil e libera o plano."
+    },
+    {
+      "kind": "step",
+      "q": "Análise do padrão de energia",
+      "a": "Você envia fotos nítidas do relógio e do disjuntor, e a engenharia analisa o padrão em até 72 horas úteis. Enviar novas fotos reinicia o prazo."
+    },
+    {
+      "kind": "step",
+      "q": "Contrato",
+      "a": "Depois do crédito aprovado e do padrão analisado, o contrato chega ao seu e-mail para assinatura digital. O ideal é assinar na mesma semana em que receber."
+    },
+    {
+      "kind": "step",
+      "q": "Compra do kit e homologação",
+      "a": "O fundo compra a usina e a homologação é feita junto à distribuidora."
+    },
+    {
+      "kind": "step",
+      "q": "Instalação",
+      "a": "Equipes de técnicos e instaladores especializados, com cobertura nacional."
+    },
+    {
+      "kind": "step",
+      "q": "Troca do medidor e energização",
+      "a": "É esse marco que libera a operação da usina e inicia a cobrança da mensalidade."
+    },
+    {
+      "kind": "heading",
+      "text": "Documentos"
+    },
+    {
+      "kind": "text",
+      "text": "• Documento de identificação com foto, válido;"
+    },
+    {
+      "kind": "text",
+      "text": "• Fatura de energia;"
+    },
+    {
+      "kind": "text",
+      "text": "• Comprovante de vínculo, quando o titular da conta é outra pessoa."
+    },
+    {
+      "kind": "heading",
+      "text": "Análise do padrão e adequações"
+    },
+    {
+      "kind": "text",
+      "text": "• A engenharia verifica se o seu padrão de entrada comporta a usina e indica, se for o caso, uma adequação;"
+    },
+    {
+      "kind": "text",
+      "text": "• A adequação é de responsabilidade do cliente, que contrata um profissional habilitado para fazer as correções do relatório técnico;"
+    },
+    {
+      "kind": "text",
+      "text": "• O custo depende do que a engenharia indicar e do profissional contratado. Não há valor de referência;"
+    },
+    {
+      "kind": "text",
+      "text": "• O tipo de disjuntor e de cabo é definido pela engenharia, caso a caso."
+    },
+    {
+      "kind": "heading",
+      "text": "Casos especiais"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        ["Situação", "Como funciona"],
+        ["Instalação no telhado", "Atendido normalmente."],
+        ["Instalação no solo", "Atendido, mas as condições precisam ser verificadas antes."],
+        [
+          "Sobrado de 2 andares",
+          "A viabilidade pode ser verificada. Na visita técnica, pode ser exigida uma alteração na parcela para que a obra seja feita."
+        ],
+        [
+          "Duas casas",
+          "Com uma única unidade consumidora (um relógio), um projeto atende as duas. Com duas unidades (dois relógios), é possível uma usina por unidade. A análise é no nome do cliente."
+        ],
+        [
+          "Tarifa Social",
+          "Não há impedimento para instalar, mas você deve verificar com a distribuidora se vai pagar mais caro ou perder o benefício."
+        ],
+        [
+          "Desconto de outro programa na conta",
+          "Depois da aprovação, é preciso cancelar esse desconto junto à empresa responsável. O cancelamento não é automático."
+        ],
+        [
+          "Débitos na distribuidora",
+          "Depende da distribuidora. Algumas impedem a homologação. Confirme diretamente com ela."
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Cancelamento e fim do contrato"
+    },
+    {
+      "kind": "text",
+      "text": "• Não existe cancelamento simples. Ou você antecipa todos os valores previstos no contrato, ou cumpre o prazo contratado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não é possível amortizar parcelas;"
+    },
+    {
+      "kind": "text",
+      "text": "• A retirada das placas antes do fim do contrato só é possível quando a usina já for sua. Antes disso, configura quebra de contrato."
+    },
+    {
+      "kind": "heading",
+      "text": "Quando o kit chegar"
+    },
+    {
+      "kind": "text",
+      "text": "Confira os itens contra a Nota Fiscal. Se houver qualquer avaria, registre no canhoto no momento do recebimento. Sem esse registro, a troca de uma peça quebrada fica comprometida. O pós-venda orienta você em todo o processo."
+    },
+    {
+      "kind": "heading",
+      "text": "Se o crédito não for aprovado"
+    },
+    {
+      "kind": "text",
+      "text": "O fundo não indica um motivo único. Podem pesar: renda incompatível com a parcela, comprometimento alto da renda, histórico de atrasos, documentação pendente ou idade fora da faixa. É possível tentar com outro CPF (de um familiar próximo, com comprovação de vínculo) ou avaliar a Conexão Placas, que é analisada por um banco, e não pelo fundo."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso pagar algo para aderir?",
+      "a": "Não. O pagamento só começa depois que o sistema é instalado e energizado."
+    },
+    {
+      "kind": "faq",
+      "q": "Isso é financiamento de banco?",
+      "a": "Não. O contrato é com o fundo de investimento, sem entrada e sem análise bancária."
+    },
+    {
+      "kind": "faq",
+      "q": "Posso usar a energia em outra casa minha?",
+      "a": "Não. A usina atende uma única unidade consumidora e não há compensação nem compartilhamento de energia."
+    },
+    {
+      "kind": "faq",
+      "q": "A mensalidade é paga para a iGreen?",
+      "a": "Não. É paga ao fundo de investimento que financiou a usina."
+    },
+    {
+      "kind": "faq",
+      "q": "Quando vence o primeiro boleto?",
+      "a": "Depois da troca do medidor e do primeiro ciclo de energização. Esse prazo depende da distribuidora."
+    },
+    {
+      "kind": "faq",
+      "q": "E se a minha conta for baixa?",
+      "a": "Dá para fazer. A proposta é gerada com a usina mínima de 300 kWh."
+    },
+    {
+      "kind": "faq",
+      "q": "Posso fazer só com o print da fatura?",
+      "a": "Não. Para gerar a simulação é preciso o CPF do cliente."
+    }
+  ]
+}
