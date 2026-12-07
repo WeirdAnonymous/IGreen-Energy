@@ -10,7 +10,7 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background">
       <div className="site-header page-width">
         <Link to="/" className="brand" aria-label="iGreen Energy início">
-          <img className="official-logo" src="/images/igreen-wordmark.svg" alt="iGreen Energy" />
+          <img className="official-logo" src="/images/igreen-wordmark.png" alt="iGreen Energy" />
         </Link>
         <nav className="desktop-nav flex items-center gap-8" aria-label="Navegação principal">
           <Link className="nav-link" to="/conexoes">
@@ -79,7 +79,7 @@ export function SiteFooter() {
       <div className="page-width footer-inner">
         <div>
           <Link to="/" className="brand text-xl">
-            <img className="official-logo" src="/images/igreen-wordmark.svg" alt="iGreen Energy" />
+            <img className="official-logo" src="/images/igreen-wordmark.png" alt="iGreen Energy" />
           </Link>
           <p className="fine-print mt-3">Conectando você a novas possibilidades.</p>
         </div>
