@@ -42,7 +42,7 @@ function Index() {
       <section className="hero">
         <img
           className="hero-image"
-          src="/images/solar-farm.svg"
+          src="/images/solar-farm.png"
           alt="Painéis de uma fazenda solar entre colinas verdes"
         />
         <div className="hero-content page-width">
