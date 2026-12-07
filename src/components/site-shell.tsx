@@ -1,101 +1,157 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X, ArrowUpRight, MessageCircle, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { whatsappUrl } from "@/lib/contact";
 import { disclaimer } from "@/lib/connections";
+
+const navItems = [
+  { to: "/conexoes", label: "Nossas Conexões" },
+  { to: "/como-funciona", label: "Como funciona" },
+  { to: "/comparar", label: "Comparar" },
+  { to: "/simulador", label: "Simular" },
+  { to: "/conhecimento", label: "Buscar" },
+  { to: "/sol", label: "Sol" },
+] as const;
+
+const mobileItems = [
+  { to: "/conexoes", label: "Nossas Conexões" },
+  { to: "/como-funciona", label: "Como funciona" },
+  { to: "/duvidas", label: "Dúvidas frequentes" },
+  { to: "/comparar", label: "Comparar Conexões" },
+  { to: "/simulador", label: "Simulador ilustrativo" },
+  { to: "/conhecimento", label: "Buscar nos guias" },
+  { to: "/encontre-sua-conexao", label: "Encontrar minha Conexão" },
+  { to: "/sol", label: "Conversar com a Sol" },
+  { to: "/contato", label: "Contato" },
+] as const;
+
+const footerLinks = [
+  { to: "/conexoes", label: "Nossas Conexões" },
+  { to: "/como-funciona", label: "Como funciona" },
+  { to: "/duvidas", label: "Dúvidas frequentes" },
+  { to: "/comparar", label: "Comparar Conexões" },
+  { to: "/simulador", label: "Simulador ilustrativo" },
+  { to: "/sol", label: "Falar com a Sol" },
+  { to: "/contato", label: "Contato" },
+  { to: "/privacidade", label: "Política de Privacidade" },
+] as const;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const location = useLocation();
+
+  // fecha o menu do celular sempre que a página muda
+  useEffect(() => {
+    setOpen(false);
+  }, [location.pathname]);
+
   return (
-    <header className="igreen-floating-header">
-      <div className="site-header page-width">
-        <Link to="/" className="brand" aria-label="iGreen Energy início">
+    <header className="ig-header">
+      <div className="ig-header__inner page-width">
+        <Link to="/" className="ig-header__brand" aria-label="iGreen Energy início">
           <img className="official-logo" src="/images/igreen-wordmark.png" alt="iGreen Energy" />
         </Link>
-        <nav className="desktop-nav flex items-center" aria-label="Navegação principal">
-          <Link className="nav-link" to="/conexoes">
-            Nossas Conexões
-          </Link>
-          <Link className="nav-link" to="/como-funciona">
-            Como funciona
-          </Link>
-          <Link className="nav-link" to="/comparar">
-            Comparar
-          </Link>
-          <Link className="nav-link" to="/simulador">
-            Simular
-          </Link>
-          <Link className="nav-link" to="/conhecimento">
-            Buscar
-          </Link>
-          <Link className="nav-link" to="/sol">
-            Sol
-          </Link>
+
+        <nav className="ig-nav" aria-label="Navegação principal">
+          {navItems.map((item) => (
+            <Link key={item.to} to={item.to} className="ig-nav__link">
+              {item.label}
+            </Link>
+          ))}
         </nav>
-        <div className="flex items-center gap-2">
-          <Button asChild className="hidden sm:inline-flex" size="lg">
+
+        <div className="ig-header__actions">
+          <Button asChild variant="outline" className="ig-pill">
             <Link to="/conexoes/$connection" params={{ connection: "green" }}>
-              Quero economizar <ArrowUpRight />
+              <span className="hidden sm:inline">Quero economizar</span>
+              <span className="sm:hidden">Economizar</span>
+              <ArrowUpRight />
             </Link>
           </Button>
-          <Button
-            className="mobile-nav"
-            variant="ghost"
-            size="icon"
+          <button
+            type="button"
+            className="ig-burger"
             aria-label={open ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={open}
             onClick={() => setOpen(!open)}
           >
-            {open ? <X /> : <Menu />}
-          </Button>
+            {open ? <X size={22} /> : <Menu size={22} />}
+          </button>
         </div>
       </div>
+
       {open && (
-        <nav
-          className="page-width flex flex-col gap-5 pb-6"
-          aria-label="Menu celular"
-          onClick={() => setOpen(false)}
-        >
-          <Link to="/conexoes">Nossas Conexões</Link>
-          <Link to="/como-funciona">Como funciona</Link>
-          <Link to="/duvidas">Dúvidas frequentes</Link>
-          <Link to="/comparar">Comparar Conexões</Link>
-          <Link to="/simulador">Simulador ilustrativo</Link>
-          <Link to="/conhecimento">Buscar nos guias</Link>
-          <Link to="/encontre-sua-conexao">Encontrar minha Conexão</Link>
-          <Link to="/sol">Conversar com a Sol</Link>
-          <Link to="/contato">Contato</Link>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer">
-            Falar no WhatsApp
-          </a>
-        </nav>
+        <div className="page-width">
+          <nav className="ig-mobile-menu" aria-label="Menu celular">
+            {mobileItems.map((item) => (
+              <Link key={item.to} to={item.to}>
+                {item.label}
+              </Link>
+            ))}
+            <a
+              className="ig-mobile-menu__cta"
+              href={whatsappUrl()}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MessageCircle size={18} /> Falar no WhatsApp
+            </a>
+          </nav>
+        </div>
       )}
     </header>
   );
 }
+
 export function SiteFooter() {
   const location = useLocation();
   return (
-    <footer className="site-footer">
-      <div className="page-width footer-inner">
-        <div>
-          <Link to="/" className="brand text-xl">
+    <footer className="ig-footer">
+      <div className="ig-footer__globe" aria-hidden="true" />
+      <div className="page-width ig-footer__inner">
+        <div className="ig-footer__brand">
+          <Link to="/" aria-label="iGreen Energy início">
             <img className="official-logo" src="/images/igreen-wordmark.png" alt="iGreen Energy" />
           </Link>
-          <p className="fine-print mt-3">Conectando você a novas possibilidades.</p>
+          <p className="ig-footer__lead">Conectando você a novas possibilidades.</p>
+          <p className="ig-footer__text">
+            Fale com um <span className="ig-hl">licenciado autorizado</span> e tire suas dúvidas
+            sobre cada Conexão.
+          </p>
         </div>
-        <p className="fine-print">
+
+        <div className="ig-links">
+          <p className="ig-links__title">Links importantes</p>
+          <ol>
+            {footerLinks.map((item, i) => (
+              <li key={item.to}>
+                <Link to={item.to}>
+                  <span className="ig-links__n">{String(i + 1).padStart(3, "0")}.</span>
+                  <span className="ig-links__t">{item.label}</span>
+                  <ArrowUpRight size={15} />
+                </Link>
+              </li>
+            ))}
+            <li>
+              <a href={whatsappUrl()} target="_blank" rel="noreferrer">
+                <span className="ig-links__n">{String(footerLinks.length + 1).padStart(3, "0")}.</span>
+                <span className="ig-links__t">WhatsApp do licenciado</span>
+                <ArrowUpRight size={15} />
+              </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div className="page-width ig-footer__legal">
+        <p>
           {disclaimer}
           <br />
-          Apresentação independente para atendimento por licenciado.{" "}
-          <Link to="/contato" className="underline">
-            Contato
-          </Link>{" "}
-          ·{" "}
-          <Link to="/privacidade" className="underline">
-            Privacidade
-          </Link>
+          Apresentação independente para atendimento por licenciado.
         </p>
       </div>
+
       {!location.pathname.startsWith("/sol") && (
         <div className="support-dock">
           <Button variant="outline" asChild>
