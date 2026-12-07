@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X, ArrowUpRight, MessageCircle, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/igreen-wordmark.png.asset.json";
 import { whatsappUrl } from "@/lib/contact";
 import { disclaimer } from "@/lib/connections";
 export function SiteHeader() {
@@ -11,7 +10,7 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background">
       <div className="site-header page-width">
         <Link to="/" className="brand" aria-label="iGreen Energy início">
-          <img className="official-logo" src={logo.url} alt="iGreen Energy" />
+          <img className="official-logo" src="/images/igreen-wordmark.svg" alt="iGreen Energy" />
         </Link>
         <nav className="desktop-nav flex items-center gap-8" aria-label="Navegação principal">
           <Link className="nav-link" to="/conexoes">
@@ -80,7 +79,7 @@ export function SiteFooter() {
       <div className="page-width footer-inner">
         <div>
           <Link to="/" className="brand text-xl">
-            <img className="official-logo" src={logo.url} alt="iGreen Energy" />
+            <img className="official-logo" src="/images/igreen-wordmark.svg" alt="iGreen Energy" />
           </Link>
           <p className="fine-print mt-3">Conectando você a novas possibilidades.</p>
         </div>
