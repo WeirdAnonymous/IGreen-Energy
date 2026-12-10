@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "Conexões para o seu dia a dia",
-      "Conheça as sete Conexões iGreen: energia solar, mobilidade, seguros e telecom. Encontre a solução para você.",
+      "Conheça as oito Conexões iGreen: energia solar, água, mobilidade, seguros e telecom. Encontre a solução para você.",
     ),
   component: Index,
 });
@@ -84,6 +84,7 @@ function Index() {
           "Solar",
           "Placas",
           "Mercado Livre de Energia",
+          "Economia de água",
           "Mobilidade",
           "Seguros",
           "Telecom",
@@ -102,7 +103,7 @@ function Index() {
           <div className="trust-item">
             <Zap />
             <div>
-              <strong>7 Conexões, muitas possibilidades</strong>
+              <strong>8 Conexões, muitas possibilidades</strong>
               <small>Soluções para você e seu negócio</small>
             </div>
           </div>
@@ -143,7 +144,7 @@ function Index() {
         />
         <StatsGrid
           stats={[
-            { value: "7", label: "Conexões iGreen", note: "Energia, mobilidade, seguros e telecom." },
+            { value: "8", label: "Conexões iGreen", note: "Energia, água, mobilidade, seguros e telecom." },
             {
               prefix: "até",
               value: "14",
@@ -158,7 +159,13 @@ function Index() {
               label: "para os créditos da Green começarem",
               note: "Conforme a distribuidora.",
             },
-            { value: "0", label: "placas para instalar na Green", note: "Sem obras no imóvel." },
+            {
+              prefix: "até",
+              value: "30",
+              suffix: "%",
+              label: "de economia na conta de água com o Aqua",
+              note: "Sem percentual mínimo garantido; depende da rede e do consumo.",
+            },
             {
               prefix: "até",
               value: "3.500",

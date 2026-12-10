@@ -3,7 +3,7 @@ import { ConnectionCards } from "@/components/connections";
 import { pageHead } from "@/lib/metadata";
 export const Route = createFileRoute("/conexoes/")({
   head: () =>
-    pageHead("Nossas Conexões", "Explore Green, Solar, Placas, Livre, Mob, Seguros e Telecom."),
+    pageHead("Nossas Conexões", "Explore Green, Solar, Placas, Livre, Mob, Seguros, Telecom e Aqua."),
   component: Connections,
 });
 function Connections() {
