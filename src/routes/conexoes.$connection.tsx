@@ -4,7 +4,6 @@ import { useServerFn } from "@tanstack/react-start";
 import { ArrowLeft, ArrowUpRight, MessageCircle, Check } from "lucide-react";
 import {
   connections,
-  connectionVideos,
   disclaimer,
   greenRegistrationUrl,
 } from "@/lib/connections";
@@ -31,7 +30,6 @@ export const Route = createFileRoute("/conexoes/$connection")({
 function Connection() {
   const c = Route.useLoaderData();
   const Icon = icons[c.id];
-  const video = connectionVideos[c.id];
   const record = useServerFn(recordEvent);
   useEffect(() => {
     void record({
@@ -95,29 +93,6 @@ function Connection() {
           </Button>
         </aside>
         <article className="guide-article">
-          {video && (
-            <div className="ig-video-block">
-              <h2 className="guide-main-title">Veja como funciona</h2>
-              <div className="ig-video">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${video}`}
-                  title={`Vídeo de apresentação da Conexão ${c.name}`}
-                  loading="lazy"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                />
-              </div>
-              <a
-                className="ig-video__link"
-                href={`https://youtu.be/${video}`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Assistir no YouTube <ArrowUpRight size={14} />
-              </a>
-            </div>
-          )}
           <div className="summary-facts">
             <h2>Em poucas palavras</h2>
             <ul className="article-list">

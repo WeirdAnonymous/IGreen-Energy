@@ -14,7 +14,14 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ConnectionCards } from "@/components/connections";
-import { Marquee, SectionHeading, StatsGrid, Timeline } from "@/components/igreen-sections";
+import {
+  Marquee,
+  PresentationVideo,
+  SectionHeading,
+  StatsGrid,
+  Timeline,
+} from "@/components/igreen-sections";
+import { presentationVideoId } from "@/lib/connections";
 import { recordEvent } from "@/lib/metrics.functions";
 import { pageHead } from "@/lib/metadata";
 import { whatsappUrl } from "@/lib/contact";
@@ -73,6 +80,7 @@ function Index() {
               </Link>
             </Button>
           </div>
+          <PresentationVideo videoId={presentationVideoId} caption="Assista ao vídeo institucional" />
           <div className="hero-note">
             <ShieldCheck size={15} /> Energia por assinatura sem instalar placas ou fazer obras.
           </div>
