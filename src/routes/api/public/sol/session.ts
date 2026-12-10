@@ -36,6 +36,8 @@ export const Route = createFileRoute("/api/public/sol/session")({
           const conversationId = await createConversation(request);
           return Response.json({ active: true, conversationId }, { headers });
         } catch (error) {
+          // aparece em Vercel > Logs: mostra a causa real (variável faltando, tabela inexistente...)
+          console.error("[sol/session] falha ao criar conversa:", error);
           const limited = error instanceof Error && error.message === "LIMIT_REACHED";
           return Response.json(
             {
