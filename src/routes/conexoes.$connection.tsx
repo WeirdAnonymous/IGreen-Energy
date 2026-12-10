@@ -59,19 +59,17 @@ function Connection() {
           <p>{c.intro}</p>
           <div className="flex flex-wrap gap-3 mt-7">
             <Button size="lg" asChild>
-              <a
-                href={
-                  c.id === "green" && greenRegistrationUrl
-                    ? greenRegistrationUrl
-                    : whatsappUrl(c.name)
-                }
-                onClick={track}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {c.id === "green" ? "Iniciar cadastro oficial" : "Falar sobre esta Conexão"}
-                <ArrowUpRight />
-              </a>
+              {c.id === "green" && greenRegistrationUrl ? (
+                <a href={greenRegistrationUrl} onClick={track} target="_blank" rel="noreferrer">
+                  Iniciar cadastro oficial
+                  <ArrowUpRight />
+                </a>
+              ) : (
+                <Link to="/sol" onClick={track}>
+                  Falar com a Sol
+                  <ArrowUpRight />
+                </Link>
+              )}
             </Button>
             <Button variant="outline" size="lg" asChild>
               <a href={whatsappUrl(c.name)} target="_blank" rel="noreferrer">
