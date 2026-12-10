@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { Check } from "lucide-react";
+import { useState, type ReactNode } from "react";
+import { Check, Play } from "lucide-react";
 
 /* Blocos no estilo do igreenenergy.com.br.
    Todos usam só classes "ig-*" definidas no final do styles.css. */
@@ -124,5 +124,38 @@ export function SolutionCard({
       </ul>
       {action}
     </article>
+  );
+}
+
+/* Vídeo institucional: cartão com botão de play; só carrega o YouTube depois do clique */
+export function PresentationVideo({ videoId, caption }: { videoId: string; caption?: string }) {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <div className="ig-hero-video">
+      {playing ? (
+        <div className="ig-video">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
+            title="Vídeo institucional da iGreen"
+            allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="ig-hero-video__btn"
+          style={{ backgroundImage: `url(https://i.ytimg.com/vi/${videoId}/hqdefault.jpg)` }}
+          onClick={() => setPlaying(true)}
+          aria-label="Assistir ao vídeo institucional da iGreen"
+        >
+          <span className="ig-hero-video__play">
+            <Play size={22} fill="currentColor" />
+          </span>
+        </button>
+      )}
+      {caption && <p className="ig-hero-video__caption">{caption}</p>}
+    </div>
   );
 }
