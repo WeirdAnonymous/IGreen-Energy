@@ -81,13 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "iGreen Energy | Conexões" },
       {
         name: "description",
-        content: "Conheça as sete Conexões iGreen e encontre a solução para você.",
+        content: "Conheça as oito Conexões iGreen e encontre a solução para você.",
       },
       { name: "author", content: "iGreen Energy" },
       { property: "og:title", content: "iGreen Energy | Conexões" },
       {
         property: "og:description",
-        content: "Conheça as sete Conexões iGreen e encontre a solução para você.",
+        content: "Conheça as oito Conexões iGreen e encontre a solução para você.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
