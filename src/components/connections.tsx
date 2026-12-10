@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Smartphone,
   Sparkles,
+  Droplets,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { connections, type ConnectionId } from "@/lib/connections";
@@ -20,6 +21,7 @@ export const icons = {
   mob: PlugZap,
   seguros: ShieldCheck,
   telecom: Smartphone,
+  aqua: Droplets,
 };
 export function ConnectionCards({ ids, quiz = true }: { ids?: ConnectionId[]; quiz?: boolean }) {
   return (
