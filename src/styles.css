@@ -2743,7 +2743,14 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
   .connection-grid .quiz-promo { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
-  .connection-grid { grid-template-columns: 1fr; }
+  /* celular: 2 cards por linha, compactos (o card "Qual é a sua Conexão?" ocupa a linha toda) */
+  .connection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .connection-card { min-height: 0; padding: 14px; }
+  .connection-card h3 { font-size: 18px; }
+  .connection-card p { font-size: 12.5px; line-height: 1.5; }
+  .connection-card .ig-tag { margin-bottom: 12px; min-height: 27px; font-size: 9px; letter-spacing: 0.1em; line-height: 1.5; }
+  .connection-card .connection-icon { width: 40px; height: 40px; margin-bottom: 12px; }
+  .card-bottom { font-size: 11px; gap: 6px; }
 }
 
 /* ---------- Vídeo de apresentação ---------- */
