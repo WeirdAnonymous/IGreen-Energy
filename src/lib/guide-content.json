@@ -35,9 +35,18 @@
     {
       "kind": "table",
       "rows": [
-        ["Consumo médio mensal", "Descontos possíveis"],
-        ["De 100 kWh a 999 kWh", "8% ou 10%"],
-        ["Acima de 1.000 kWh", "8%, 10%, 12% ou 14%"]
+        [
+          "Consumo médio mensal",
+          "Descontos possíveis"
+        ],
+        [
+          "De 100 kWh a 999 kWh",
+          "8% ou 10%"
+        ],
+        [
+          "Acima de 1.000 kWh",
+          "8%, 10%, 12% ou 14%"
+        ]
       ]
     },
     {
@@ -228,8 +237,18 @@
     {
       "kind": "table",
       "rows": [
-        ["", "Mob (carga lenta)", "Mob Fast (carga rápida)", "Mob Ultra Fast"],
-        ["Potência", "1 conector de 7 kW", "2 conectores: 7 kW e 40 kW", "80 kW no total"],
+        [
+          "",
+          "Mob (carga lenta)",
+          "Mob Fast (carga rápida)",
+          "Mob Ultra Fast"
+        ],
+        [
+          "Potência",
+          "1 conector de 7 kW",
+          "2 conectores: 7 kW e 40 kW",
+          "80 kW no total"
+        ],
         [
           "Capacidade (limite do equipamento)",
           "Até 5 carros por dia",
@@ -248,7 +267,12 @@
           "Locais onde a pessoa fica até cerca de 2 horas, como supermercados",
           "Locais de giro rápido, onde a pessoa só carrega e sai"
         ],
-        ["Preço", "R$ 9.997,00", "R$ 89.997,00", "R$ 149.997,00"]
+        [
+          "Preço",
+          "R$ 9.997,00",
+          "R$ 89.997,00",
+          "R$ 149.997,00"
+        ]
       ]
     },
     {
@@ -266,14 +290,26 @@
     {
       "kind": "table",
       "rows": [
-        ["Parte", "Percentual", "Para que serve"],
+        [
+          "Parte",
+          "Percentual",
+          "Para que serve"
+        ],
         [
           "Investidor (dono do eletroposto)",
           "82%",
           "Recebido na hora, na conta iGreen Pay, a cada recarga paga. Com ele o investidor paga os custos do negócio, como energia e impostos."
         ],
-        ["Software", "10%", "Plataforma, aplicativo e monitoramento 24 horas."],
-        ["Comercial", "8%", "Estrutura comercial da rede."]
+        [
+          "Software",
+          "10%",
+          "Plataforma, aplicativo e monitoramento 24 horas."
+        ],
+        [
+          "Comercial",
+          "8%",
+          "Estrutura comercial da rede."
+        ]
       ]
     },
     {
@@ -341,8 +377,14 @@
     {
       "kind": "table",
       "rows": [
-        ["Modelo", "Como pagar"],
-        ["Mob", "R$ 9.997,00 em 1 vez, no ato da compra."],
+        [
+          "Modelo",
+          "Como pagar"
+        ],
+        [
+          "Mob",
+          "R$ 9.997,00 em 1 vez, no ato da compra."
+        ],
         [
           "Mob Fast",
           "Entrada de R$ 9.997,00 + 4 parcelas de R$ 20.000,00, ao longo das etapas (validação técnica, nota fiscal de envio, entrega do equipamento e depois da primeira recarga)."
@@ -456,12 +498,42 @@
     {
       "kind": "table",
       "rows": [
-        ["", "Basic", "Parcial", "Premium"],
-        ["Foco", "Roubo e furto total", "Danos materiais ao veículo", "Cobertura mais completa"],
-        ["Roubo e furto", "Total", "Não cobre", "Total e parcial"],
-        ["Colisão, incêndio e fenômenos da natureza", "Não cobre", "Cobre", "Cobre"],
-        ["Perda total e parcial", "Não cobre", "Cobre danos materiais", "Cobre"],
-        ["Assistência 24h", "Não inclui", "Conforme os opcionais contratados", "Inclui"],
+        [
+          "",
+          "Basic",
+          "Parcial",
+          "Premium"
+        ],
+        [
+          "Foco",
+          "Roubo e furto total",
+          "Danos materiais ao veículo",
+          "Cobertura mais completa"
+        ],
+        [
+          "Roubo e furto",
+          "Total",
+          "Não cobre",
+          "Total e parcial"
+        ],
+        [
+          "Colisão, incêndio e fenômenos da natureza",
+          "Não cobre",
+          "Cobre",
+          "Cobre"
+        ],
+        [
+          "Perda total e parcial",
+          "Não cobre",
+          "Cobre danos materiais",
+          "Cobre"
+        ],
+        [
+          "Assistência 24h",
+          "Não inclui",
+          "Conforme os opcionais contratados",
+          "Inclui"
+        ],
         [
           "Outros",
           "Seguro de Vida (morte natural ou acidental) de R$ 10.000",
@@ -641,16 +713,34 @@
     {
       "kind": "table",
       "rows": [
-        ["Para quê", "Canal"],
+        [
+          "Para quê",
+          "Canal"
+        ],
         [
           "Pagamento, vencimento, 2ª via, alterações de cadastro ou plano",
           "WhatsApp (31) 2157-0403"
         ],
-        ["2ª via de boleto", "bpseguradora.com.br/boletos"],
-        ["Assistência 24h (guincho, pane seca, pneu, chaveiro)", "0800 042 1022, opção 1"],
-        ["Comunicar sinistro", "bpseguradora.com.br/comunicar-sinistro"],
-        ["Oficinas credenciadas", "sinistro.bpseguradora.com.br/oficinas-credencia das"],
-        ["Seu certificado do seguro", "bpseguradora.com.br/certificado"]
+        [
+          "2ª via de boleto",
+          "bpseguradora.com.br/boletos"
+        ],
+        [
+          "Assistência 24h (guincho, pane seca, pneu, chaveiro)",
+          "0800 042 1022, opção 1"
+        ],
+        [
+          "Comunicar sinistro",
+          "bpseguradora.com.br/comunicar-sinistro"
+        ],
+        [
+          "Oficinas credenciadas",
+          "sinistro.bpseguradora.com.br/oficinas-credencia das"
+        ],
+        [
+          "Seu certificado do seguro",
+          "bpseguradora.com.br/certificado"
+        ]
       ]
     },
     {
@@ -733,12 +823,36 @@
     {
       "kind": "table",
       "rows": [
-        ["Plano", "Com portabilidade", "Sem portabilidade (número novo)"],
-        ["Start", "11 GB", "6 GB"],
-        ["Mega", "15 GB", "10 GB"],
-        ["Giga", "20 GB", "15 GB"],
-        ["Ultra", "28 GB", "23 GB"],
-        ["Infinity", "50 GB", "45 GB"]
+        [
+          "Plano",
+          "Com portabilidade",
+          "Sem portabilidade (número novo)"
+        ],
+        [
+          "Start",
+          "11 GB",
+          "6 GB"
+        ],
+        [
+          "Mega",
+          "15 GB",
+          "10 GB"
+        ],
+        [
+          "Giga",
+          "20 GB",
+          "15 GB"
+        ],
+        [
+          "Ultra",
+          "28 GB",
+          "23 GB"
+        ],
+        [
+          "Infinity",
+          "50 GB",
+          "45 GB"
+        ]
       ]
     },
     {
@@ -844,7 +958,12 @@
     {
       "kind": "table",
       "rows": [
-        ["Plano", "Valor", "Cobertura", "Perfil"],
+        [
+          "Plano",
+          "Valor",
+          "Cobertura",
+          "Perfil"
+        ],
         [
           "Start",
           "US$ 44,00",
@@ -948,7 +1067,10 @@
     {
       "kind": "table",
       "rows": [
-        ["Modalidade", "Como funciona"],
+        [
+          "Modalidade",
+          "Como funciona"
+        ],
         [
           "Verde",
           "O valor do kWh é diferente na hora de ponta e fora de ponta, mas a demanda contratada tem valor único."
@@ -1078,7 +1200,10 @@
     {
       "kind": "table",
       "rows": [
-        ["Peça", "Função"],
+        [
+          "Peça",
+          "Função"
+        ],
         [
           "Módulo",
           "Feito de células de silício, capta a luz do sol e a transforma em energia elétrica."
@@ -1087,7 +1212,10 @@
           "Inversor",
           "Converte a corrente contínua dos módulos em corrente alternada, que é a usada nos equipamentos, e monitora o desempenho."
         ],
-        ["String", "Conjunto de módulos ligados em série, que conduz a geração até o inversor."]
+        [
+          "String",
+          "Conjunto de módulos ligados em série, que conduz a geração até o inversor."
+        ]
       ]
     },
     {
@@ -1164,7 +1292,10 @@
     {
       "kind": "table",
       "rows": [
-        ["Forma", "Como funciona"],
+        [
+          "Forma",
+          "Como funciona"
+        ],
         [
           "Financiamento com bancos parceiros",
           "Você envia os documentos para simulação. O retorno da aprovação leva até 5 dias úteis. Há carência de até 90 dias em bancos parceiros, o que coincide com a entrega e instalação, e você começa a pagar quando o projeto já está instalado. A efetivação só ocorre depois da checagem técnica."
@@ -1173,7 +1304,10 @@
           "À vista",
           "Você paga um sinal de R$ 250, que é descontado do total da compra, e depois o saldo conforme as orientações do contrato."
         ],
-        ["Cartão de crédito", "Parcelamento em até 21 vezes, com juros."],
+        [
+          "Cartão de crédito",
+          "Parcelamento em até 21 vezes, com juros."
+        ],
         [
           "Outras condições",
           "Se você quiser algo diferente, o pedido é analisado pelo setor financeiro. Não há garantia de aprovação."
@@ -1243,14 +1377,26 @@
     {
       "kind": "table",
       "rows": [
-        ["Etapa", "Prazo"],
+        [
+          "Etapa",
+          "Prazo"
+        ],
         [
           "Primeiro retorno da engenharia",
           "Até 3 dias úteis, a partir do envio completo das informações"
         ],
-        ["Aprovação da vistoria (casos normais)", "3 a 5 dias úteis"],
-        ["Entrega do kit", "Até 45 dias corridos (Região Norte: até 65 dias)"],
-        ["Instalação", "Até 25 dias depois da entrega"],
+        [
+          "Aprovação da vistoria (casos normais)",
+          "3 a 5 dias úteis"
+        ],
+        [
+          "Entrega do kit",
+          "Até 45 dias corridos (Região Norte: até 65 dias)"
+        ],
+        [
+          "Instalação",
+          "Até 25 dias depois da entrega"
+        ],
         [
           "Total estimado",
           "45 a 70 dias (Região Norte: 65 a 90 dias), contados da assinatura do contrato"
@@ -1268,7 +1414,10 @@
     {
       "kind": "table",
       "rows": [
-        ["Situação", "Como funciona"],
+        [
+          "Situação",
+          "Como funciona"
+        ],
         [
           "Instalação no solo",
           "A proposta inclui a parte solar e a estrutura para solo. Não inclui a parte civil (furação, concretagem, alambrado, brita, cercas e casinha do inversor). Você pode pedir, na vistoria, que a equipe avalie incluir essa parte."
@@ -1334,12 +1483,36 @@
     {
       "kind": "table",
       "rows": [
-        ["Bateria", "Consumo conectado", "Autonomia aproximada"],
-        ["5 kWh", "500 W", "cerca de 10 horas"],
-        ["5 kWh", "1.000 W", "cerca de 5 horas"],
-        ["10 kWh", "500 W", "cerca de 20 horas"],
-        ["10 kWh", "1.000 W", "cerca de 10 horas"],
-        ["10 kWh", "2.000 W", "cerca de 5 horas"]
+        [
+          "Bateria",
+          "Consumo conectado",
+          "Autonomia aproximada"
+        ],
+        [
+          "5 kWh",
+          "500 W",
+          "cerca de 10 horas"
+        ],
+        [
+          "5 kWh",
+          "1.000 W",
+          "cerca de 5 horas"
+        ],
+        [
+          "10 kWh",
+          "500 W",
+          "cerca de 20 horas"
+        ],
+        [
+          "10 kWh",
+          "1.000 W",
+          "cerca de 10 horas"
+        ],
+        [
+          "10 kWh",
+          "2.000 W",
+          "cerca de 5 horas"
+        ]
       ]
     },
     {
@@ -1353,15 +1526,31 @@
     {
       "kind": "table",
       "rows": [
-        ["Item", "Prazo", "Cobertura"],
+        [
+          "Item",
+          "Prazo",
+          "Cobertura"
+        ],
         [
           "Módulos, defeito de fabricação",
           "15 anos",
           "Dependendo da marca, pode ser de até 12 anos"
         ],
-        ["Módulos, desempenho linear", "30 anos", "Mantém no mínimo 87% da capacidade"],
-        ["Inversores e microinversores", "10 anos", "Defeito de fabricação"],
-        ["Seguro de instalação", "12 meses", "Incluso na proposta"]
+        [
+          "Módulos, desempenho linear",
+          "30 anos",
+          "Mantém no mínimo 87% da capacidade"
+        ],
+        [
+          "Inversores e microinversores",
+          "10 anos",
+          "Defeito de fabricação"
+        ],
+        [
+          "Seguro de instalação",
+          "12 meses",
+          "Incluso na proposta"
+        ]
       ]
     },
     {
@@ -1443,7 +1632,10 @@
     {
       "kind": "table",
       "rows": [
-        ["Boleto", "O que traz"],
+        [
+          "Boleto",
+          "O que traz"
+        ],
         [
           "Distribuidora",
           "Taxas obrigatórias, impostos e eventual consumo que passar do que a usina gera."
@@ -1473,20 +1665,38 @@
     {
       "kind": "table",
       "rows": [
-        ["Item", "Regra"],
+        [
+          "Item",
+          "Regra"
+        ],
         [
           "Duração do contrato",
           "6, 8, 10 ou 12 anos. O fundo libera o plano conforme o seu perfil, e o prazo exato vem na proposta."
         ],
-        ["Entrada ou investimento inicial", "Nenhum. Não há pagamento na adesão."],
-        ["Quem financia", "Um fundo de investimento. Não há financiamento bancário."],
-        ["Análise de crédito", "Feita pelo fundo, e não por banco."],
-        ["Reajuste", "Uma vez por ano, pelo IPCA acumulado. Não há percentual fixo."],
+        [
+          "Entrada ou investimento inicial",
+          "Nenhum. Não há pagamento na adesão."
+        ],
+        [
+          "Quem financia",
+          "Um fundo de investimento. Não há financiamento bancário."
+        ],
+        [
+          "Análise de crédito",
+          "Feita pelo fundo, e não por banco."
+        ],
+        [
+          "Reajuste",
+          "Uma vez por ano, pelo IPCA acumulado. Não há percentual fixo."
+        ],
         [
           "Instalação",
           "Até 100 dias depois da assinatura do contrato, incluindo entrega, homologação e instalação."
         ],
-        ["Seguro", "Seguro de instalação por 6 meses."],
+        [
+          "Seguro",
+          "Seguro de instalação por 6 meses."
+        ],
         [
           "No fim do contrato",
           "A usina é 100% sua, sem custo de transferência. A mensalidade acaba, e você segue pagando só a distribuidora."
@@ -1647,9 +1857,18 @@
     {
       "kind": "table",
       "rows": [
-        ["Situação", "Como funciona"],
-        ["Instalação no telhado", "Atendido normalmente."],
-        ["Instalação no solo", "Atendido, mas as condições precisam ser verificadas antes."],
+        [
+          "Situação",
+          "Como funciona"
+        ],
+        [
+          "Instalação no telhado",
+          "Atendido normalmente."
+        ],
+        [
+          "Instalação no solo",
+          "Atendido, mas as condições precisam ser verificadas antes."
+        ],
         [
           "Sobrado de 2 andares",
           "A viabilidade pode ser verificada. Na visita técnica, pode ser exigida uma alteração na parcela para que a obra seja feita."
@@ -1742,6 +1961,185 @@
       "kind": "faq",
       "q": "Posso fazer só com o print da fatura?",
       "a": "Não. Para gerar a simulação é preciso o CPF do cliente."
+    }
+  ],
+  "aqua": [
+    {
+      "kind": "heading",
+      "text": "O que é a Conexão Aqua"
+    },
+    {
+      "kind": "text",
+      "text": "A Conexão Aqua leva para a sua casa ou comércio o iGreen Aqua, um redutor de conta de água com proteção hidráulica. Ele é um bloqueador de ar instalado logo depois do hidrômetro. Em uma frase O hidrômetro pode registrar o ar da tubulação como se fosse água. O iGreen Aqua bloqueia esse ar para que você pague só pela água que realmente usa. A economia pode chegar a até 30% na conta de água, mas não há percentual mínimo garantido: o resultado depende da incidência de ar, das condições da rede, da regulagem e do seu perfil de consumo."
+    },
+    {
+      "kind": "heading",
+      "text": "Como funciona o iGreen Aqua"
+    },
+    {
+      "kind": "text",
+      "text": "Aqui só passa água. A conta de água tem duas partes: a tarifa de água e a tarifa de esgoto. Não existe medidor de esgoto: ele é cobrado com base no que o hidrômetro mede. Só que o hidrômetro não mede apenas água. Quando o ar passa pela tubulação, o relógio também gira. Resultado: você paga pelo ar duas vezes, na tarifa de água e na de esgoto."
+    },
+    {
+      "kind": "step",
+      "q": "1. Entrada da água",
+      "a": "A água chega da rua junto com o ar."
+    },
+    {
+      "kind": "step",
+      "q": "2. iGreen Aqua depois do hidrômetro",
+      "a": "O equipamento bloqueia o ar com um conjunto de molas e uma regulagem de pressão exclusiva."
+    },
+    {
+      "kind": "step",
+      "q": "3. Residência atendida",
+      "a": "Só a água entra na casa, e o hidrômetro registra apenas o que você realmente usa."
+    },
+    {
+      "kind": "heading",
+      "text": "O que você ganha"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Benefício",
+          "Explicação"
+        ],
+        [
+          "Conta de água menor",
+          "Você para de pagar pelo ar na tarifa de água e na de esgoto."
+        ],
+        [
+          "Protege a boia da caixa d'água",
+          "O ar é uma das causas de a boia estourar."
+        ],
+        [
+          "Protege a máquina de lavar",
+          "Preserva a válvula de entrada de água."
+        ],
+        [
+          "Protege filtros e lavadoras de alta pressão",
+          "São aparelhos que não podem trabalhar com ar."
+        ],
+        [
+          "Resistência do chuveiro dura mais",
+          "A câmara do chuveiro passa a trabalhar só com água."
+        ],
+        [
+          "5 anos de durabilidade",
+          "Vida útil estimada do equipamento."
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Além de restringir o ar, o iGreen Aqua também regula a pressão, amortece golpes de aríete e impede o retorno da água."
+    },
+    {
+      "kind": "heading",
+      "text": "Para quem é"
+    },
+    {
+      "kind": "text",
+      "text": "• Casas e comércios com hidrômetro mecânico, como restaurantes, hotéis, lavanderias, lava-rápidos, academias, escolas e pequenas indústrias;"
+    },
+    {
+      "kind": "text",
+      "text": "• Não funciona em apartamento, nem em pontos isolados como chuveiro ou torneira de apartamento. A iGreen está preparando uma solução para condomínios."
+    },
+    {
+      "kind": "heading",
+      "text": "Onde e como instalar"
+    },
+    {
+      "kind": "text",
+      "text": "O local indicado é logo depois do hidrômetro, no sentido da entrada da água para a casa. Assim, a proteção vale para toda a rede interna. Também pode ser instalado na boia da caixa d'água, no chuveiro, na torneira, no filtro ou na máquina de lavar. Nesses pontos, a proteção vale só para aquele ponto."
+    },
+    {
+      "kind": "text",
+      "text": "• Nunca instale antes do hidrômetro nem viole os lacres: esse trecho é da concessionária;"
+    },
+    {
+      "kind": "text",
+      "text": "• Em conexões compatíveis, a instalação é simples, sem obra e leva poucos minutos: basta rosquear. Em instalações diferentes, pode ser preciso um encanador;"
+    },
+    {
+      "kind": "text",
+      "text": "• Serve para canos de 1/2\" e 3/4\": a entrada é de 1/2\", a saída é de 3/4\", e na caixa vêm 1 adaptador e veda-rosca;"
+    },
+    {
+      "kind": "text",
+      "text": "• Depois de instalar, regule com uma chave de fenda comum: no sentido horário, aumenta a economia; no anti-horário, aumenta a vazão. Se a água ficar fraca, gire aos poucos no sentido anti-horário."
+    },
+    {
+      "kind": "heading",
+      "text": "Quando não instalar"
+    },
+    {
+      "kind": "text",
+      "text": "• Hidrômetro digital ou ultrassônico;"
+    },
+    {
+      "kind": "text",
+      "text": "• Água quente, gás ou outros líquidos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Pressão fora de 10 a 50 m.c.a. ou vazão acima de 2.500 L/h."
+    },
+    {
+      "kind": "text",
+      "text": "Em casos fora desses, consulte o suporte técnico antes de instalar."
+    },
+    {
+      "kind": "heading",
+      "text": "Valor, vida útil e garantia"
+    },
+    {
+      "kind": "text",
+      "text": "• Preço sugerido de R$ 150,00 por unidade. O valor final é combinado com o licenciado;"
+    },
+    {
+      "kind": "text",
+      "text": "• Vida útil estimada de 5 anos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Garantia de 1 ano contra defeitos de fabricação;"
+    },
+    {
+      "kind": "text",
+      "text": "• Funcionamento mecânico, sem energia elétrica e sem manutenção preventiva."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "O que é o iGreen Aqua?",
+      "a": "Um redutor de conta de água com proteção hidráulica, instalado preferencialmente depois do hidrômetro. Ele restringe a passagem de ar, que o hidrômetro pode registrar como água, e também regula a pressão, amortece golpes de aríete e impede o retorno da água. A economia pode chegar a 30% na conta de água, sem percentual mínimo garantido."
+    },
+    {
+      "kind": "faq",
+      "q": "Qual a diferença entre bloqueador de ar e eliminador de ar?",
+      "a": "São equipamentos diferentes, instalados em lugares diferentes. O eliminador de ar é instalado antes do hidrômetro, no trecho que é de responsabilidade da concessionária, por isso muitas concessionárias não permitem. O bloqueador de ar, como o iGreen Aqua, é instalado depois do hidrômetro, do lado da propriedade do cliente, sem mexer no hidrômetro nem nos lacres."
+    },
+    {
+      "kind": "faq",
+      "q": "O iGreen Aqua funciona em apartamento?",
+      "a": "Não. Ele não funciona em apartamento, nem em pontos isolados como chuveiro ou torneira de apartamento. Ele é para casas e comércios. A iGreen está preparando uma solução para condomínios."
+    },
+    {
+      "kind": "faq",
+      "q": "Quanto tempo dura o iGreen Aqua? Qual a garantia?",
+      "a": "Vida útil estimada de 5 anos. A garantia é de 1 ano contra defeitos de fabricação."
+    },
+    {
+      "kind": "faq",
+      "q": "Precisa de energia elétrica ou de manutenção?",
+      "a": "Não. O funcionamento é mecânico, sem energia elétrica e sem manutenção preventiva."
     }
   ]
 }

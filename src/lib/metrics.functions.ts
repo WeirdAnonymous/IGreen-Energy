@@ -4,7 +4,7 @@ import { z } from "zod";
 import type { Database } from "@/integrations/supabase/types";
 export const eventSchema = z.object({
   event_type: z.enum(["visit", "connection_view", "interest", "quiz_result"]),
-  connection: z.enum(["green", "solar", "placas", "livre", "mob", "seguros", "telecom"]).nullable(),
+  connection: z.enum(["green", "solar", "placas", "livre", "mob", "seguros", "telecom", "aqua"]).nullable(),
   source: z.enum(["direct", "qr"]),
 });
 export const recordEvent = createServerFn({ method: "POST" })

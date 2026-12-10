@@ -219,8 +219,44 @@ export const connections = [
       "Conclua a portabilidade, se desejar, e acompanhe no iGreen Club.",
     ],
   },
+  {
+    id: "aqua",
+    name: "Aqua",
+    category: "Economia de água",
+    description: "Pague só pela água que usa, com um bloqueador de ar depois do hidrômetro.",
+    tag: "Casas e comércios",
+    intro:
+      "O iGreen Aqua é um bloqueador de ar instalado logo depois do hidrômetro. Ele impede que o ar da tubulação gire o relógio, para você pagar só pela água que realmente usa. A economia pode chegar a até 30% na conta de água, sem percentual mínimo garantido.",
+    facts: [
+      "Bloqueia o ar da tubulação, que o hidrômetro pode registrar como água, na tarifa de água e na de esgoto.",
+      "Economia de até 30% na conta de água. O resultado depende da incidência de ar, das condições da rede, da regulagem e do perfil de consumo. Não há percentual mínimo garantido.",
+      "Também regula a pressão, amortece golpes de aríete e impede o retorno da água.",
+      "Para casas e comércios com hidrômetro mecânico. Não funciona em apartamento; a iGreen está preparando uma solução para condomínios.",
+      "Vida útil estimada de 5 anos e garantia de 1 ano contra defeitos de fabricação. Funcionamento mecânico, sem energia elétrica e sem manutenção preventiva.",
+      "Preço sugerido de R$ 150,00 por unidade. O valor final é combinado com o licenciado.",
+    ],
+    comparison: {
+      audience:
+        "Casas e comércios com hidrômetro mecânico, como restaurantes, hotéis, lavanderias, lava-rápidos, academias, escolas e pequenas indústrias.",
+      installation:
+        "Bloqueador de ar instalado depois do hidrômetro. Em conexões compatíveis, basta rosquear; em outros casos pode ser preciso um encanador.",
+      payment:
+        "Compra do equipamento com o licenciado; preço sugerido de R$ 150,00 por unidade, a confirmar.",
+      ownership: "O equipamento fica com o cliente; vida útil estimada de 5 anos e garantia de 1 ano.",
+      attention:
+        "Não funciona em apartamento nem com hidrômetro digital ou ultrassônico; a economia de até 30% não é garantida.",
+    },
+    steps: [
+      "Confirme com o licenciado se o seu imóvel é uma casa ou comércio com hidrômetro mecânico.",
+      "Instale o iGreen Aqua logo depois do hidrômetro, sem violar os lacres.",
+      "Regule com uma chave de fenda comum e acompanhe a sua conta de água.",
+    ],
+  },
 ] as const;
 export type ConnectionId = (typeof connections)[number]["id"];
+export const connectionVideos: Partial<Record<ConnectionId, string>> = {
+  aqua: "88q9CjmxCOc",
+};
 export const disclaimer =
   "Material informativo baseado nos guias para clientes. Valores, prazos e condições variam por região e perfil. Prevalecem a proposta e o contrato. Economia, retorno e resultados não são garantidos.";
 export const greenRegistrationUrl: string | null =
@@ -239,6 +275,8 @@ export function recommend(goal: string): ConnectionId[] {
       return ["seguros"];
     case "phone":
       return ["telecom"];
+    case "water":
+      return ["aqua"];
     default:
       return [];
   }

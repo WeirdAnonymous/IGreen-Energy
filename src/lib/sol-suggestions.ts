@@ -49,6 +49,14 @@ const topics: Array<{ words: string[]; questions: string[] }> = [
       "Quais cuidados um investidor tem?",
     ],
   },
+  {
+    words: ["aqua", "água", "agua", "hidrômetro", "hidrometro", "bloqueador"],
+    questions: [
+      "Como funciona o iGreen Aqua?",
+      "Onde posso instalar?",
+      "Funciona em apartamento?",
+    ],
+  },
 ];
 
 export function suggestionsFor(message?: UIMessage) {
