@@ -2767,3 +2767,37 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 .ig-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .ig-video__link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--ig-green); font-size: 13px; font-weight: 600; text-decoration: none; }
 .ig-video__link:hover { text-decoration: underline; }
+
+/* ---------- Vídeo institucional na tela inicial ---------- */
+.ig-hero-video { width: min(420px, 100%); margin-top: 28px; }
+.ig-hero-video__btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 1px solid var(--ig-line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #041004 center / cover no-repeat;
+  box-shadow: 0 0 40px rgba(26, 255, 0, 0.12);
+  cursor: pointer;
+}
+.ig-hero-video__btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(2, 4, 1, 0.1), rgba(2, 4, 1, 0.6)); }
+.ig-hero-video__play {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin: auto;
+  border-radius: 50%;
+  background: var(--ig-green);
+  color: #021200;
+  box-shadow: var(--ig-glow);
+}
+.ig-hero-video__btn:hover .ig-hero-video__play { transform: scale(1.06); }
+.ig-hero-video__caption { margin-top: 10px; color: var(--ig-muted); font-size: 13px; }
+@media (max-width: 760px) { .ig-hero-video { margin-inline: auto; } .ig-hero-video__caption { text-align: center; } }
