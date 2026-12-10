@@ -21,8 +21,9 @@ describe("Connection selection and official registration", () => {
   it("offers Livre for medium and high voltage businesses", () => {
     expect(recommend("business")).toEqual(["livre"]);
   });
-  it("presents all seven connections", () => {
+  it("presents all eight connections", () => {
     expect(connections.map((c) => c.id).sort()).toEqual([
+      "aqua",
       "green",
       "livre",
       "mob",
@@ -31,6 +32,9 @@ describe("Connection selection and official registration", () => {
       "solar",
       "telecom",
     ]);
+  });
+  it("offers Aqua for water savings", () => {
+    expect(recommend("water")).toEqual(["aqua"]);
   });
   it("rejects unsupported metric types", () => {
     expect(
