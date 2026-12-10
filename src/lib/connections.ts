@@ -254,9 +254,8 @@ export const connections = [
   },
 ] as const;
 export type ConnectionId = (typeof connections)[number]["id"];
-export const connectionVideos: Partial<Record<ConnectionId, string>> = {
-  aqua: "88q9CjmxCOc",
-};
+// Vídeo institucional da iGreen (aparece na tela inicial)
+export const presentationVideoId = "88q9CjmxCOc";
 export const disclaimer =
   "Material informativo baseado nos guias para clientes. Valores, prazos e condições variam por região e perfil. Prevalecem a proposta e o contrato. Economia, retorno e resultados não são garantidos.";
 export const greenRegistrationUrl: string | null =
