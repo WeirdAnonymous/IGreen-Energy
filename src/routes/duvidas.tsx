@@ -4,7 +4,7 @@ export const Route = createFileRoute("/duvidas")({
   head: () =>
     pageHead(
       "Dúvidas frequentes",
-      "Respostas sobre energia por assinatura, usinas solares e as sete Conexões iGreen.",
+      "Respostas sobre energia por assinatura, usinas solares e as oito Conexões iGreen.",
     ),
   component: FAQ,
 });

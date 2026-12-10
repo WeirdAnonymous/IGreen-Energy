@@ -10,7 +10,7 @@ export const Route = createFileRoute("/comparar")({
   head: () =>
     pageHead(
       "Compare as Conexões",
-      "Compare público, funcionamento, pagamento, propriedade e cuidados das sete Conexões iGreen.",
+      "Compare público, funcionamento, pagamento, propriedade e cuidados das oito Conexões iGreen.",
     ),
   component: Compare,
 });

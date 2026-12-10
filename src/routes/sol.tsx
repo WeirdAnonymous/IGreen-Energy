@@ -6,7 +6,7 @@ export const Route = createFileRoute("/sol")({
   head: () =>
     pageHead(
       "Converse com a Sol",
-      "Crie conversas, retome seu histórico e tire dúvidas sobre as sete Conexões iGreen com a Sol.",
+      "Crie conversas, retome seu histórico e tire dúvidas sobre as oito Conexões iGreen com a Sol.",
     ),
   component: Sol,
 });

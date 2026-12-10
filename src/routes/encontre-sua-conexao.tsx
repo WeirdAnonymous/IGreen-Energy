@@ -1,7 +1,16 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
-import { Leaf, Sun, Building2, PlugZap, ShieldCheck, Smartphone, ArrowLeft } from "lucide-react";
+import {
+  Leaf,
+  Sun,
+  Building2,
+  PlugZap,
+  ShieldCheck,
+  Smartphone,
+  Droplets,
+  ArrowLeft,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ConnectionCards } from "@/components/connections";
 import { recommend } from "@/lib/connections";
@@ -26,6 +35,7 @@ const goals = [
   { id: "car", label: "Recarregar um elétrico ou ter um eletroposto", icon: PlugZap },
   { id: "protect", label: "Proteger meu carro ou minha moto", icon: ShieldCheck },
   { id: "phone", label: "Trocar meu plano de celular", icon: Smartphone },
+  { id: "water", label: "Pagar menos na conta de água", icon: Droplets },
 ];
 function Quiz() {
   const [goal, setGoal] = useState<string | null>(null);
