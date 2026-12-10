@@ -2735,3 +2735,28 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 
 /* Botões flutuantes de apoio */
 .support-dock { background: rgba(6, 13, 6, 0.92); border: 1px solid var(--ig-line); }
+
+/* ---------- 8 Conexões + quiz = 9 cards: grade de 3 colunas ---------- */
+.connection-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .connection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .connection-grid .quiz-promo { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .connection-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Vídeo de apresentação ---------- */
+.ig-video-block { margin-bottom: 40px; }
+.ig-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--ig-line);
+  border-radius: var(--ig-radius);
+  background: #000;
+  box-shadow: 0 0 40px rgba(26, 255, 0, 0.1);
+}
+.ig-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ig-video__link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--ig-green); font-size: 13px; font-weight: 600; text-decoration: none; }
+.ig-video__link:hover { text-decoration: underline; }
