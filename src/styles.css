@@ -2934,3 +2934,20 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 }
 .sol-suggestions button:hover { border-color: rgba(26, 255, 0, 0.5); background: rgba(26, 255, 0, 0.05); }
 .sol-screen .sol-workspace { height: 100%; min-height: 0; max-height: none; }
+
+/* botões do topo da Sol: histórico, nova conversa, excluir */
+.sol-hdr-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.sol-hdr-btn {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--ig-line);
+  border-radius: 12px;
+  background: rgba(26, 255, 0, 0.06);
+  color: var(--ig-green);
+  cursor: pointer;
+}
+.sol-hdr-btn:hover { background: rgba(26, 255, 0, 0.14); }
+.sol-hdr-btn:disabled { opacity: 0.5; cursor: default; }
