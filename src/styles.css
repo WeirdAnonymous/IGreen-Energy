@@ -2891,3 +2891,46 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 .ig-contact-dialog__note { margin-top: 6px; color: var(--ig-muted); font-size: 13px; line-height: 1.65; }
 .ig-contact-dialog__actions { display: grid; gap: 10px; margin-top: 18px; }
 .ig-contact-dialog__actions > * { width: 100%; justify-content: center; }
+
+/* ======================================================================
+   Sol como tela própria de atendimento (estilo da Lia): sem rodapé, sem
+   título grande, chat ocupando a tela, sugestões em pílulas, campo fixo embaixo
+   ====================================================================== */
+:root { --ig-header-h: 72px; }
+@media (min-width: 1000px) { :root { --ig-header-h: 80px; } }
+
+.sol-screen { width: 100%; }
+.sol-screen .sol-shell,
+.sol-screen .sol-shell.single {
+  max-width: 920px;
+  height: calc(100dvh - var(--ig-header-h) - env(safe-area-inset-top, 0px));
+  min-height: 0;
+  max-height: none;
+  margin-inline: auto;
+  border: 0;
+  border-radius: 0;
+  background: var(--ig-bg);
+}
+@media (min-width: 960px) {
+  .sol-screen .sol-shell { border-inline: 1px solid var(--ig-line-soft); }
+}
+.sol-screen .sol-chat-header { padding: 10px 14px; }
+.sol-screen .sol-composer { padding: 10px 12px calc(8px + env(safe-area-inset-bottom, 0px)); }
+.sol-screen .sol-bottom { padding: 6px 16px 10px; font-size: 11px; }
+
+.sol-suggestions { display: grid; gap: 10px; padding: 6px 16px 12px; }
+.sol-suggestions button {
+  height: auto;
+  justify-content: flex-start;
+  padding: 14px 18px;
+  border: 1px solid var(--ig-line-soft);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--ig-text);
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: left;
+  white-space: normal;
+}
+.sol-suggestions button:hover { border-color: rgba(26, 255, 0, 0.5); background: rgba(26, 255, 0, 0.05); }
+.sol-screen .sol-workspace { height: 100%; min-height: 0; max-height: none; }
