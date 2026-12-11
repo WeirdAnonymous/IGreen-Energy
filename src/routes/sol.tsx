@@ -13,15 +13,7 @@ export const Route = createFileRoute("/sol")({
 
 function Sol() {
   return (
-    <main className="page-width sol-page">
-      <div className="sol-intro">
-        <div className="eyebrow text-primary">Um atendimento no seu ritmo</div>
-        <h1>Uma boa decisão começa com uma conversa.</h1>
-        <p>
-          Crie um novo assunto, retome uma conversa anterior e, sempre que quiser, fale com uma
-          pessoa.
-        </p>
-      </div>
+    <main className="sol-screen">
       <ClientOnly fallback={<p className="p-8">Abrindo atendimento…</p>}>
         <SolChat />
       </ClientOnly>

@@ -14,11 +14,7 @@ export const Route = createFileRoute("/sol_/$conversationId")({
 function SolConversation() {
   const { conversationId } = Route.useParams();
   return (
-    <main className="page-width sol-page">
-      <div className="sol-intro compact">
-        <div className="eyebrow text-primary">Conversa privada neste navegador</div>
-        <h1>Continue de onde parou.</h1>
-      </div>
+    <main className="sol-screen">
       <ClientOnly fallback={<p className="p-8">Recuperando conversa…</p>}>
         <SolChat key={conversationId} conversationId={conversationId} />
       </ClientOnly>
