@@ -106,6 +106,8 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   const location = useLocation();
+  // a Sol é uma tela própria de atendimento: sem rodapé do site
+  if (location.pathname.startsWith("/sol")) return null;
   return (
     <footer className="ig-footer">
       <div className="ig-footer__globe" aria-hidden="true" />
