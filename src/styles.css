@@ -2951,3 +2951,16 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 }
 .sol-hdr-btn:hover { background: rgba(26, 255, 0, 0.14); }
 .sol-hdr-btn:disabled { opacity: 0.5; cursor: default; }
+
+/* gaveta de conversas no molde da Letria */
+.sol-history-heading { position: relative; display: block; margin-bottom: 14px; padding: 6px 36px 14px; border-bottom: 1px solid var(--ig-line-soft); text-align: center; }
+.sol-history-heading h2 { color: var(--ig-text); font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+.sol-history-heading p { margin-top: 4px; color: var(--ig-muted); font-size: 13px; }
+.sol-history-heading .sol-history-close { position: absolute; top: 0; right: 0; color: var(--ig-muted); }
+.sol-newchat { width: 100%; height: 48px; margin-bottom: 12px; border-radius: 999px; font-size: 15px; }
+.sol-search { border: 1px solid var(--ig-line-soft); border-radius: 999px; background: rgba(255, 255, 255, 0.03); }
+.sol-thread { border: 1px solid transparent; border-radius: 18px; background: rgba(255, 255, 255, 0.04); }
+.sol-thread.selected { border-color: rgba(26, 255, 0, 0.45); background: rgba(26, 255, 0, 0.07); }
+.sol-thread-link strong { color: var(--ig-text); }
+.sol-thread-link span { color: var(--ig-muted); }
+.sol-history-empty { padding: 18px 8px; color: var(--ig-muted); font-size: 14px; text-align: center; }
