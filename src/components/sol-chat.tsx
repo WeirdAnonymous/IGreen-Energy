@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
-import { Check, MessageCircle, Pencil, Plus, Search, Sun, Trash2, X } from "lucide-react";
+import { Check, History, MessageCircle, Pencil, Plus, Search, Sun, Trash2, X } from "lucide-react";
 import type { UIMessage, ChatStatus } from "ai";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
@@ -17,7 +17,7 @@ import {
   PromptInputSubmit,
 } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
-import { whatsappUrl } from "@/lib/contact";
+import { LicenseeContactDialog, isWhatsAppLink } from "@/components/licensee-contact";
 import { readSolStream } from "@/lib/sol-stream";
 import {
   solConversationResponseSchema,
@@ -50,6 +50,24 @@ function conversationDate(value: string | null) {
 
 export function SolChat({ conversationId }: { conversationId?: string }) {
   const navigate = useNavigate();
+  const [historyOpen, setHistoryOpen] = useState(false);
+  const [contactOpen, setContactOpen] = useState(false);
+  // links do WhatsApp nas respostas da Sol abrem a telinha "Falar com o licenciado"
+  const responseComponents = useMemo(
+    () => ({
+      a: ({ href, children }: { href?: string; children?: ReactNode }) =>
+        isWhatsAppLink(href) ? (
+          <button type="button" className="sol-contact-link" onClick={() => setContactOpen(true)}>
+            {children}
+          </button>
+        ) : (
+          <a href={href} target="_blank" rel="noreferrer">
+            {children}
+          </a>
+        ),
+    }),
+    [],
+  );
   const [messages, setMessages] = useState<UIMessage[]>([]);
   const [conversations, setConversations] = useState<SolConversation[]>([]);
   const [sessionActive, setSessionActive] = useState(false);
@@ -458,22 +476,40 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
   return (
     <div className={sessionActive ? "sol-shell" : "sol-shell single"}>
       {sessionActive && (
-        <aside className="sol-history" aria-label="Conversas com a Sol">
+        <>
+        {historyOpen && (
+          <div className="sol-history-backdrop" onClick={() => setHistoryOpen(false)} aria-hidden="true" />
+        )}
+        <aside className={`sol-history ${historyOpen ? "open" : ""}`} aria-label="Conversas com a Sol">
           <div className="sol-history-heading">
             <div>
               <span className="eyebrow text-primary">Seu histórico</span>
               <h2>Conversas</h2>
             </div>
-            <Button
-              size="icon-sm"
-              variant="outline"
-              onClick={startNewConversation}
-              disabled={loadingSession}
-              aria-label="Nova conversa"
-              title="Nova conversa"
-            >
-              <Plus />
-            </Button>
+            <div className="flex items-center gap-1">
+              <Button
+                size="icon-sm"
+                variant="outline"
+                onClick={() => {
+                  setHistoryOpen(false);
+                  void startNewConversation();
+                }}
+                disabled={loadingSession}
+                aria-label="Nova conversa"
+                title="Nova conversa"
+              >
+                <Plus />
+              </Button>
+              <Button
+                size="icon-sm"
+                variant="ghost"
+                className="sol-history-close"
+                onClick={() => setHistoryOpen(false)}
+                aria-label="Fechar histórico"
+              >
+                <X />
+              </Button>
+            </div>
           </div>
           <label className="sol-search">
             <Search aria-hidden="true" />
@@ -526,6 +562,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
                       to="/sol/$conversationId"
                       params={{ conversationId: conversation.id }}
                       className="sol-thread-link"
+                      onClick={() => setHistoryOpen(false)}
                     >
                       <strong>{conversation.title}</strong>
                       <span>
@@ -572,11 +609,23 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
             </Button>
           )}
         </aside>
+        </>
       )}
 
       <section className="sol-workspace" aria-label="Atendimento da Sol">
         <div className="sol-chat-header">
           <div className="flex min-w-0 items-center gap-3">
+            {sessionActive && (
+              <button
+                type="button"
+                className="sol-hdr-btn sol-history-toggle"
+                aria-label="Abrir histórico de conversas"
+                title="Histórico de conversas"
+                onClick={() => setHistoryOpen(true)}
+              >
+                <History size={20} />
+              </button>
+            )}
             <div className="sol-avatar">
               <Sun />
             </div>
@@ -585,17 +634,31 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
               <p>{online ? "Atendimento iGreen" : "Você está sem conexão"}</p>
             </div>
           </div>
-          {current && (
-            <Button
-              variant="ghost"
-              size="icon"
-              aria-label="Excluir conversa atual"
-              title="Excluir conversa"
-              onClick={() => removeConversation(current.id)}
-            >
-              <Trash2 />
-            </Button>
-          )}
+          <div className="sol-hdr-actions">
+            {sessionActive && (
+              <button
+                type="button"
+                className="sol-hdr-btn"
+                aria-label="Nova conversa"
+                title="Nova conversa"
+                onClick={() => void startNewConversation()}
+                disabled={loadingSession}
+              >
+                <Plus size={20} />
+              </button>
+            )}
+            {current && (
+              <button
+                type="button"
+                className="sol-hdr-btn"
+                aria-label="Excluir conversa atual"
+                title="Excluir conversa"
+                onClick={() => removeConversation(current.id)}
+              >
+                <Trash2 size={18} />
+              </button>
+            )}
+          </div>
         </div>
 
         {loadingSession ? (
@@ -669,7 +732,9 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
                     <MessageContent>
                       {message.parts.map((part, index) =>
                         part.type === "text" ? (
-                          <MessageResponse key={index}>{part.text}</MessageResponse>
+                          <MessageResponse key={index} components={responseComponents}>
+                            {part.text}
+                          </MessageResponse>
                         ) : null,
                       )}
                     </MessageContent>
@@ -779,14 +844,13 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
 
         <div className="sol-bottom">
           <span>Respostas informativas. A proposta e o contrato prevalecem.</span>
-          <Button variant="link" asChild>
-            <a href={whatsappUrl()} target="_blank" rel="noreferrer">
-              <MessageCircle />
-              Falar com uma pessoa
-            </a>
+          <Button variant="link" onClick={() => setContactOpen(true)}>
+            <MessageCircle />
+            Falar com uma pessoa
           </Button>
         </div>
       </section>
+      <LicenseeContactDialog open={contactOpen} onOpenChange={setContactOpen} />
     </div>
   );
 }
