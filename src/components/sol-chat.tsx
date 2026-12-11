@@ -475,7 +475,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
 
   return (
     <div className={sessionActive ? "sol-shell" : "sol-shell single"}>
-      {sessionActive && (
+      {(
         <>
         {historyOpen && (
           <div className="sol-history-backdrop" onClick={() => setHistoryOpen(false)} aria-hidden="true" />
@@ -483,34 +483,31 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
         <aside className={`sol-history ${historyOpen ? "open" : ""}`} aria-label="Conversas com a Sol">
           <div className="sol-history-heading">
             <div>
-              <span className="eyebrow text-primary">Seu histórico</span>
-              <h2>Conversas</h2>
+              <h2>Conversas com a Sol</h2>
+              <p>Salvas só neste navegador.</p>
             </div>
-            <div className="flex items-center gap-1">
-              <Button
-                size="icon-sm"
-                variant="outline"
-                onClick={() => {
-                  setHistoryOpen(false);
-                  void startNewConversation();
-                }}
-                disabled={loadingSession}
-                aria-label="Nova conversa"
-                title="Nova conversa"
-              >
-                <Plus />
-              </Button>
-              <Button
-                size="icon-sm"
-                variant="ghost"
-                className="sol-history-close"
-                onClick={() => setHistoryOpen(false)}
-                aria-label="Fechar histórico"
-              >
-                <X />
-              </Button>
-            </div>
+            <Button
+              size="icon-sm"
+              variant="ghost"
+              className="sol-history-close"
+              onClick={() => setHistoryOpen(false)}
+              aria-label="Fechar histórico"
+            >
+              <X />
+            </Button>
           </div>
+          {sessionActive && (
+            <Button
+              className="sol-newchat"
+              onClick={() => {
+                setHistoryOpen(false);
+                void startNewConversation();
+              }}
+              disabled={loadingSession}
+            >
+              <Plus /> Nova conversa
+            </Button>
+          )}
           <label className="sol-search">
             <Search aria-hidden="true" />
             <span className="sr-only">Pesquisar conversas</span>
@@ -615,7 +612,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
       <section className="sol-workspace" aria-label="Atendimento da Sol">
         <div className="sol-chat-header">
           <div className="flex min-w-0 items-center gap-3">
-            {sessionActive && (
+            {(
               <button
                 type="button"
                 className="sol-hdr-btn sol-history-toggle"
