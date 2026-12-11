@@ -157,14 +157,14 @@ function Index() {
               prefix: "até",
               value: "14",
               suffix: "%",
-              label: "de desconto de referência na Green",
+              label: "de desconto de referência na Conexão Green",
               note: "Acima de 1.000 kWh. Vale o percentual da sua proposta.",
             },
             {
               prefix: "até",
               value: "120",
               suffix: "dias",
-              label: "para os créditos da Green começarem",
+              label: "para os créditos da Conexão Green começarem",
               note: "Conforme a distribuidora.",
             },
             {
@@ -238,7 +238,7 @@ function Index() {
                 {
                   year: "03",
                   title: "Conecte-se: comece pelo canal oficial",
-                  text: "Na Green, o cadastro segue pelo link oficial do licenciado. As outras Conexões têm processos próprios.",
+                  text: "Na Conexão Green, o cadastro segue pelo link oficial do licenciado. As outras Conexões têm processos próprios.",
                 },
               ]}
             />

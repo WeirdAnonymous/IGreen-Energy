@@ -10,7 +10,7 @@ export const Route = createFileRoute("/duvidas")({
 });
 const questions = [
   [
-    "Preciso instalar placas para economizar com a Green?",
+    "Preciso instalar placas para economizar com a Conexão Green?",
     "Não. A Conexão Green destina créditos de fazendas solares à sua unidade consumidora. Você não compra nem instala equipamentos.",
   ],
   [
@@ -22,7 +22,7 @@ const questions = [
     "Não. O percentual depende do consumo, estado, distribuidora e proposta. As referências do guia não substituem a análise do seu caso.",
   ],
   [
-    "Quando começam os créditos da Green?",
+    "Quando começam os créditos da Conexão Green?",
     "Após a validação e a contratação, o prazo de injeção depende da distribuidora. Em algumas regiões, pode chegar a 120 dias.",
   ],
   [
@@ -31,7 +31,7 @@ const questions = [
   ],
   [
     "Posso usar mais de uma Conexão?",
-    "Sim. Você pode combinar serviços como Green na conta de luz, Seguros no veículo e Telecom no celular. Os serviços são acompanhados no iGreen Club.",
+    "Sim. Você pode combinar serviços como Conexão Green na conta de luz, Seguros no veículo e Telecom no celular. Os serviços são acompanhados no iGreen Club.",
   ],
   [
     "O pagamento já ativa o seguro?",

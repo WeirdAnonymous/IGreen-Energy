@@ -42,7 +42,7 @@ function Privacy() {
         </p>
         <h2>Cadastro oficial</h2>
         <p className="article-p">
-          Ao prosseguir com a Green, você sai desta apresentação e acessa o cadastro oficial da
+          Ao prosseguir com a Conexão Green, você sai desta apresentação e acessa o cadastro oficial da
           iGreen vinculado ao licenciado. Os dados fornecidos nesse destino seguem as regras de
           privacidade e os termos apresentados pela iGreen.
         </p>

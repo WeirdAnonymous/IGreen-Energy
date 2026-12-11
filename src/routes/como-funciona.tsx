@@ -49,7 +49,7 @@ function How() {
         <ul className="article-list">
           {[
             "A distribuidora e a rede que levam energia até você.",
-            "As instalações da sua casa ou empresa: nenhuma obra é necessária para a Green.",
+            "As instalações da sua casa ou empresa: nenhuma obra é necessária para a Conexão Green.",
             "O pagamento das taxas obrigatórias, impostos e eventual consumo excedente à distribuidora.",
           ].map((t) => (
             <li key={t}>

@@ -9,7 +9,7 @@ import { whatsappUrl } from "@/lib/contact";
 export const Route = createFileRoute("/simulador")({
   head: () =>
     pageHead(
-      "Simulador ilustrativo Green",
+      "Simulador ilustrativo da Conexão Green",
       "Faça uma conta ilustrativa com seu consumo, tarifa e um percentual de referência da Conexão Green.",
     ),
   component: Simulator,
@@ -59,7 +59,7 @@ function Simulator() {
         <h1>Entenda a conta antes de decidir.</h1>
         <p>
           Use valores hipotéticos ou dados da sua conta. Esta ferramenta apenas demonstra a
-          matemática das referências da Green; ela não consulta sua distribuidora nem gera proposta.
+          matemática das referências da Conexão Green; ela não consulta sua distribuidora nem gera proposta.
         </p>
       </div>
       <div className="simulator-layout">
@@ -167,7 +167,7 @@ function Simulator() {
         <strong>Não é previsão de conta nem promessa de economia.</strong>
         <p>
           Impostos, consumo excedente, regras regionais e outras cobranças não entram neste cálculo.
-          Na Green, normalmente há cobrança da distribuidora e dos créditos. A disponibilidade e as
+          Na Conexão Green, normalmente há cobrança da distribuidora e dos créditos. A disponibilidade e as
           condições precisam ser confirmadas na proposta.
         </p>
       </div>
