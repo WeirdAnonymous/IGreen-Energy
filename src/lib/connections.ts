@@ -105,7 +105,7 @@ export const connections = [
       "Empresas de média e alta tensão podem escolher de quem comprar energia. A distribuidora continua responsável pela rede e pela entrega da energia.",
     facts: [
       "Para clientes Grupo A, com transformador próprio e demanda contratada.",
-      "Baixa tensão não é atendida pelo Mercado Livre nas regras deste guia. Para esse perfil, conheça Green.",
+      "Baixa tensão não é atendida pelo Mercado Livre nas regras deste guia. Para esse perfil, conheça a Conexão Green.",
       "Clientes B Optante precisam avaliar a mudança para Grupo A e a cobrança de demanda antes de migrar.",
       "Não há percentual padrão de economia. A oportunidade depende da análise da fatura e do consumo.",
     ],

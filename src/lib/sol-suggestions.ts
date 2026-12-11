@@ -12,7 +12,7 @@ const topics: Array<{ words: string[]; questions: string[] }> = [
   {
     words: ["green", "crédito", "assinatura"],
     questions: [
-      "Como funciona o cadastro Green?",
+      "Como funciona o cadastro da Conexão Green?",
       "O que fica fora do desconto?",
       "Faça uma simulação ilustrativa",
     ],
@@ -37,7 +37,7 @@ const topics: Array<{ words: string[]; questions: string[] }> = [
     words: ["livre", "grupo a", "empresa"],
     questions: [
       "Para quem é a Conexão Livre?",
-      "Qual a diferença para Green?",
+      "Qual a diferença para a Conexão Green?",
       "Como pedir uma análise?",
     ],
   },
@@ -70,7 +70,7 @@ export function suggestionsFor(message?: UIMessage) {
   return (
     topic?.questions ?? [
       "Qual Conexão combina comigo?",
-      "Compare Green e Solar",
+      "Compare a Conexão Green e a Conexão Solar",
       "Quero falar com uma pessoa",
     ]
   );
