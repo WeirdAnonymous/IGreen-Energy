@@ -1,9 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
-import { Check, History, MessageCircle, Pencil, Plus, Search, Sun, Trash2, X } from "lucide-react";
+import { Check, Menu, MessageCircle, MoreHorizontal, Pencil, Plus, Search, Sun, Trash2, X } from "lucide-react";
 import type { UIMessage, ChatStatus } from "ai";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import {
   Conversation,
   ConversationContent,
@@ -568,27 +574,32 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
                       </span>
                     </Link>
                     <div className="sol-thread-actions">
-                      <Button
-                        variant="ghost"
-                        size="icon-sm"
-                        aria-label={`Renomear ${conversation.title}`}
-                        title="Renomear conversa"
-                        onClick={() => {
-                          setRenamingId(conversation.id);
-                          setRenameText(conversation.title);
-                        }}
-                      >
-                        <Pencil />
-                      </Button>
-                      <Button
-                        variant="ghost"
-                        size="icon-sm"
-                        aria-label={`Excluir ${conversation.title}`}
-                        title="Excluir conversa"
-                        onClick={() => removeConversation(conversation.id)}
-                      >
-                        <Trash2 />
-                      </Button>
+                      <DropdownMenu>
+                        <DropdownMenuTrigger asChild>
+                          <Button
+                            variant="ghost"
+                            size="icon-sm"
+                            aria-label={`Opções de ${conversation.title}`}
+                          >
+                            <MoreHorizontal />
+                          </Button>
+                        </DropdownMenuTrigger>
+                        <DropdownMenuContent align="end">
+                          <DropdownMenuItem
+                            onSelect={() => {
+                              setRenamingId(conversation.id);
+                              setRenameText(conversation.title);
+                            }}
+                          >
+                            <Pencil /> Renomear
+                          </DropdownMenuItem>
+                          <DropdownMenuItem
+                            onSelect={() => removeConversation(conversation.id)}
+                          >
+                            <Trash2 /> Excluir
+                          </DropdownMenuItem>
+                        </DropdownMenuContent>
+                      </DropdownMenu>
                     </div>
                   </>
                 )}
@@ -612,23 +623,18 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
       <section className="sol-workspace" aria-label="Atendimento da Sol">
         <div className="sol-chat-header">
           <div className="flex min-w-0 items-center gap-3">
-            {(
-              <button
-                type="button"
-                className="sol-hdr-btn sol-history-toggle"
-                aria-label="Abrir histórico de conversas"
-                title="Histórico de conversas"
-                onClick={() => setHistoryOpen(true)}
-              >
-                <History size={20} />
-              </button>
-            )}
-            <div className="sol-avatar">
-              <Sun />
-            </div>
+            <button
+              type="button"
+              className="sol-hdr-btn sol-history-toggle"
+              aria-label="Abrir histórico de conversas"
+              title="Histórico de conversas"
+              onClick={() => setHistoryOpen(true)}
+            >
+              <Menu size={22} />
+            </button>
             <div className="min-w-0">
-              <strong>{current?.title ?? "Sol"}</strong>
-              <p>{online ? "Atendimento iGreen" : "Você está sem conexão"}</p>
+              <strong>{current?.title ?? "Nova conversa"}</strong>
+              <p>{online ? "Sol · Atendimento iGreen" : "Você está sem conexão"}</p>
             </div>
           </div>
           <div className="sol-hdr-actions">
@@ -642,17 +648,6 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
                 disabled={loadingSession}
               >
                 <Plus size={20} />
-              </button>
-            )}
-            {current && (
-              <button
-                type="button"
-                className="sol-hdr-btn"
-                aria-label="Excluir conversa atual"
-                title="Excluir conversa"
-                onClick={() => removeConversation(current.id)}
-              >
-                <Trash2 size={18} />
               </button>
             )}
           </div>
