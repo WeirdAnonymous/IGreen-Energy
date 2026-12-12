@@ -2964,3 +2964,12 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 .sol-thread-link strong { color: var(--ig-text); }
 .sol-thread-link span { color: var(--ig-muted); }
 .sol-history-empty { padding: 18px 8px; color: var(--ig-muted); font-size: 14px; text-align: center; }
+
+/* topo do chat da Sol no molde da Letria: menu + título/subtítulo, sem caixas */
+.sol-screen .sol-chat-header { background: transparent; border-bottom: 1px solid var(--ig-line-soft); }
+.sol-chat-header strong { display: block; overflow: hidden; color: var(--ig-text); font-size: 16px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.sol-chat-header p { margin: 2px 0 0; color: var(--ig-muted); font-size: 12.5px; }
+.sol-hdr-btn.sol-history-toggle { width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--ig-text); }
+.sol-hdr-btn.sol-history-toggle:hover { background: rgba(255, 255, 255, 0.06); color: var(--ig-green); }
+.sol-history { width: min(340px, 84%); }
+.sol-thread-actions svg { color: var(--ig-muted); }
