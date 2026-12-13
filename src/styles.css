@@ -2973,3 +2973,58 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 .sol-hdr-btn.sol-history-toggle:hover { background: rgba(255, 255, 255, 0.06); color: var(--ig-green); }
 .sol-history { width: min(340px, 84%); }
 .sol-thread-actions svg { color: var(--ig-muted); }
+
+/* ======================================================================
+   Simulador simples (conta de luz em R$, resultado, 12 meses / 5 anos)
+   ====================================================================== */
+.sim-page { display: grid; gap: 18px; max-width: 640px; padding-block: 28px 56px; }
+.sim-heading { text-align: center; }
+.sim-heading h1 { font-size: clamp(30px, 6vw, 44px); font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; color: var(--ig-text); }
+.sim-heading p { margin: 14px auto 0; max-width: 460px; color: var(--ig-muted); font-size: 14.5px; line-height: 1.65; }
+
+.sim-card,
+.sim-cta {
+  padding: 20px;
+  border: 1px solid var(--ig-line);
+  border-radius: 20px;
+  background: linear-gradient(160deg, var(--ig-card), var(--ig-card-2));
+}
+.sim-label { display: block; margin-bottom: 14px; color: var(--ig-text); font-size: 14px; font-weight: 600; }
+.sim-range-row { display: flex; align-items: center; gap: 10px; color: var(--ig-muted); font-size: 12px; white-space: nowrap; }
+.sim-range { flex: 1; min-width: 0; height: 6px; margin: 0; border-radius: 999px; appearance: none; -webkit-appearance: none; background: linear-gradient(90deg, var(--ig-green) var(--fill, 0%), rgba(255, 255, 255, 0.12) var(--fill, 0%)); outline: none; }
+.sim-range::-webkit-slider-thumb { width: 22px; height: 22px; border: 3px solid #021200; border-radius: 50%; appearance: none; -webkit-appearance: none; background: var(--ig-green); box-shadow: 0 0 14px rgba(26, 255, 0, 0.6); cursor: pointer; }
+.sim-range::-moz-range-thumb { width: 18px; height: 18px; border: 3px solid #021200; border-radius: 50%; background: var(--ig-green); box-shadow: 0 0 14px rgba(26, 255, 0, 0.6); cursor: pointer; }
+.sim-input-row { display: flex; align-items: center; gap: 10px; margin-top: 16px; color: var(--ig-muted); }
+.sim-input { width: 150px; height: 46px; padding: 0 14px; border: 1px solid var(--ig-line-soft); border-radius: 12px; background: rgba(255, 255, 255, 0.05); color: var(--ig-text); font-size: 20px; font-weight: 600; }
+.sim-input:focus { border-color: var(--ig-green); outline: none; box-shadow: 0 0 0 3px rgba(26, 255, 0, 0.15); }
+
+.sim-advanced { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--ig-line-soft); }
+.sim-advanced summary { color: var(--ig-muted); font-size: 13px; cursor: pointer; }
+.sim-advanced label { display: grid; gap: 6px; margin-top: 14px; color: var(--ig-text); font-size: 13px; }
+.sim-advanced input,
+.sim-advanced select { height: 42px; padding: 0 12px; border: 1px solid var(--ig-line-soft); border-radius: 10px; background: rgba(255, 255, 255, 0.05); color: var(--ig-text); }
+.sim-advanced small { color: var(--ig-muted); }
+
+.sim-result { padding: 22px 20px; border: 1px solid rgba(26, 255, 0, 0.35); border-radius: 20px; background: linear-gradient(160deg, rgba(26, 255, 0, 0.1), rgba(26, 255, 0, 0.03)); box-shadow: 0 0 40px rgba(26, 255, 0, 0.08); }
+.sim-eyebrow { color: var(--ig-green); font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+.sim-big { margin-top: 8px; color: var(--ig-green); font-size: clamp(38px, 9vw, 54px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; text-shadow: 0 0 30px rgba(26, 255, 0, 0.35); }
+.sim-big small { color: var(--ig-muted); font-size: 18px; font-weight: 500; text-shadow: none; }
+.sim-lead { margin-top: 10px; color: #cbd5cb; font-size: 14px; line-height: 1.6; }
+.sim-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.sim-boxes div { padding: 14px; border-radius: 14px; background: rgba(0, 0, 0, 0.3); }
+.sim-boxes span { display: block; color: var(--ig-muted); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+.sim-boxes strong { display: block; margin-top: 6px; color: var(--ig-text); font-size: 18px; font-weight: 600; }
+.sim-note { display: flex; gap: 8px; margin-top: 14px; color: var(--ig-muted); font-size: 12px; line-height: 1.6; }
+.sim-note svg { flex: 0 0 auto; margin-top: 3px; }
+.sim-error { margin-top: 10px; color: #ff9b8a; font-size: 14px; }
+
+.sim-checks { display: grid; gap: 10px; margin: 4px 0 0; padding: 0; list-style: none; }
+.sim-checks li { display: flex; align-items: center; gap: 10px; color: #cbd5cb; font-size: 14px; }
+.sim-checks svg { flex: 0 0 auto; color: var(--ig-green); }
+
+.sim-cta h2 { color: var(--ig-text); font-size: 20px; font-weight: 600; }
+.sim-cta p { margin-top: 8px; color: var(--ig-muted); font-size: 14px; line-height: 1.6; }
+.sim-cta__actions { display: grid; gap: 10px; margin-top: 18px; }
+.sim-cta__actions > * { width: 100%; justify-content: center; }
+.sim-disclaimer { color: #6f7b70; font-size: 11.5px; line-height: 1.7; }
+.sim-disclaimer strong { color: var(--ig-muted); }
