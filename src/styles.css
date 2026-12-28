@@ -3028,3 +3028,19 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 .sim-cta__actions > * { width: 100%; justify-content: center; }
 .sim-disclaimer { color: #6f7b70; font-size: 11.5px; line-height: 1.7; }
 .sim-disclaimer strong { color: var(--ig-muted); }
+
+/* Tabelas nas respostas da Sol no tema escuro */
+.sol-screen [data-streamdown="table-wrapper"],
+.sol-screen [data-streamdown="table-wrapper"] div,
+.sol-screen [data-streamdown="table-wrapper"] table,
+.sol-screen [data-streamdown="table-wrapper"] thead,
+.sol-screen [data-streamdown="table-wrapper"] tbody,
+.sol-screen [data-streamdown="table-wrapper"] tr,
+.sol-screen table th,
+.sol-screen table td {
+  background: transparent !important;
+  color: inherit !important;
+  border-color: rgba(127, 255, 127, 0.2) !important;
+}
+.sol-screen table th { color: #39ff14 !important; text-align: left; }
+.sol-screen table th, .sol-screen table td { padding: 8px 10px; vertical-align: top; min-width: 7.5rem; }
