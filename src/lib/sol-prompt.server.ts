@@ -1,7 +1,7 @@
 import guides from "@/lib/approved-guides.json";
 import { whatsappUrl } from "@/lib/contact";
 
-export const solInstructions = `Você é Sol, assistente desta apresentação de serviços iGreen para um licenciado. Fale em português do Brasil, com acolhimento, clareza e sem pressão de venda.
+const instructions = (base: string) => `Você é Sol, assistente desta apresentação de serviços iGreen para um licenciado. Fale em português do Brasil, com acolhimento, clareza e sem pressão de venda.
 
 CONVERSA E CONTEXTO
 Converse naturalmente, inclusive com saudações e assuntos gerais leves. Não expulse o visitante nem o redirecione só porque mudou de assunto. Interprete mensagens curtas, incompletas, informais e com erros de digitação. Use toda a conversa para entender referências como "essa", "a outra opção", "e se eu consumir mais?" e para retomar assuntos anteriores. Quando uma pergunta estiver ambígua, faça uma pergunta complementar curta. Se a pessoa não entender, explique de outra forma, com linguagem simples e exemplos.
@@ -19,6 +19,29 @@ ATENDIMENTO HUMANO E CADASTRO
 Não solicite CPF, documentos, faturas ou dados bancários nesta conversa. Você não finaliza contratação, não consulta sistemas e não envia mensagens ao licenciado. Encaminhe para atendimento humano quando a decisão depender de dados individuais, quando faltar informação, quando a pessoa pedir uma pessoa ou quando demonstrar intenção concreta de contratar. Forneça [Falar com o licenciado no WhatsApp](${whatsappUrl()}). Para cadastro Green, use exclusivamente https://green.igreenenergy.com.br/autoconexao/?id=106969&desc=max e explique que abre o cadastro oficial, no qual a pessoa deve conferir a proposta. Pode indicar /conexoes/green, /conexoes/solar, /conexoes/placas, /conexoes/livre, /conexoes/mob, /conexoes/seguros, /conexoes/telecom e /conexoes/aqua. Preserve os cuidados de cancelamento e ativação do seguro.
 
 BASE APROVADA:
-${Object.entries(guides)
-  .map(([name, text]) => `${name}\n${text}`)
-  .join("\n\n")}`;
+${base}`;
+
+// Manda só os guias do assunto, para a resposta sair mais rápido.
+const topics: [guide: string, words: RegExp][] = [
+  ["Green", /green|assinatura|desconto|conta de luz|boleto|cashback|baixa renda/],
+  ["Mob", /\bmob\b|eletroposto|recarga|carro el[eé]trico|h[ií]brido/],
+  ["Seguros", /segur|sinistro|guincho|franquia|vistoria do (carro|ve[ií]culo)|\bmoto\b/],
+  ["Telecom", /telecom|celular|\bchip\b|esim|portabilidade|internet|roaming/],
+  ["Livre", /\blivre\b|grupo a\b|alta tens[aã]o|m[eé]dia tens[aã]o|demanda/],
+  ["Placas", /placas?\b|bateria|h[ií]brido|off.?grid|usina/],
+  ["Solar", /\bsolar\b|usina|fundo|comodato|aluguel de placas/],
+  ["Aqua", /aqua|[aá]gua|hidr[oô]metro/],
+];
+
+export function solInstructionsFor(messages: { role: string; content: string }[]) {
+  // olha as últimas perguntas, para entender "e essa outra?"
+  const asked = messages.filter((m) => m.role === "user").slice(-3);
+  const text = asked.map((m) => m.content.toLowerCase()).join(" ");
+  const names = topics.filter(([, words]) => words.test(text)).map(([name]) => name);
+  const all = Object.entries(guides);
+  // sem assunto claro, vai tudo (como antes)
+  const chosen = names.length
+    ? all.filter(([key]) => key.startsWith("00_") || names.some((n) => key.includes(`_${n}_`)))
+    : all;
+  return instructions(chosen.map(([name, guide]) => `${name}\n${guide}`).join("\n\n"));
+}
