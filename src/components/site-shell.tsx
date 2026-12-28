@@ -1,8 +1,10 @@
+import { getPageContext, savePendingQuestion } from "@/lib/sol-pending";
+import { connections } from "@/lib/connections";
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X, ArrowUpRight, MessageCircle, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { whatsappUrl } from "@/lib/contact";
+import { whatsappTextUrl, whatsappUrl } from "@/lib/contact";
 import { disclaimer } from "@/lib/connections";
 
 const navItems = [
@@ -106,6 +108,12 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   const location = useLocation();
+  // nas páginas de Conexão, os botões flutuantes já levam o assunto
+  const topic = connections.find(
+    (c) =>
+      location.pathname === `/conexoes/${c.id}` ||
+      (c.id === "green" && location.pathname === "/como-funciona"),
+  );
   // a Sol é uma tela própria de atendimento: sem rodapé do site
   if (location.pathname.startsWith("/sol")) return null;
   return (
@@ -158,7 +166,11 @@ export function SiteFooter() {
         <div className="support-dock">
           <Button variant="outline" asChild>
             <a
-              href={whatsappUrl()}
+              href={whatsappUrl(topic?.name)}
+              onClick={(event) => {
+                const context = getPageContext();
+                if (context) event.currentTarget.href = whatsappTextUrl(context.message);
+              }}
               target="_blank"
               rel="noreferrer"
               aria-label="Falar com o licenciado no WhatsApp"
@@ -168,7 +180,15 @@ export function SiteFooter() {
             </a>
           </Button>
           <Button asChild>
-            <Link to="/sol">
+            <Link
+              to="/sol"
+              onClick={() => {
+                const question =
+                  getPageContext()?.question ??
+                  (topic ? `Como funciona a Conexão ${topic.name}?` : null);
+                if (question) savePendingQuestion(question);
+              }}
+            >
               <Sun />
               <span>Falar com a Sol</span>
             </Link>

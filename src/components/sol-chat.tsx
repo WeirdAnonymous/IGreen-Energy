@@ -1,3 +1,4 @@
+import { peekPendingQuestion, takePendingQuestion } from "@/lib/sol-pending";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { Check, Menu, MessageCircle, MoreHorizontal, Pencil, Plus, Search, Sun, Trash2, X } from "lucide-react";
@@ -366,6 +367,21 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
     await sendAttempt(attempt, crypto.randomUUID(), false);
   }
 
+  // veio de um botão com pergunta pronta: cria a conversa e envia
+  const autoStarted = useRef(false);
+  useEffect(() => {
+    if (loadingSession || !sessionActive || !peekPendingQuestion()) return;
+    if (!conversationId) {
+      if (autoStarted.current) return;
+      autoStarted.current = true;
+      void startNewConversation();
+      return;
+    }
+    if (loadingConversation || !current || current.busy || busy || messages.length > 0) return;
+    const question = takePendingQuestion();
+    if (question) void send(question);
+  });
+
   async function retry() {
     const attempt = lastAttempt.current;
     if (!attempt || busy) return;
@@ -664,6 +680,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
             </div>
             <h2>Oi, eu sou a Sol.</h2>
             <p>Vamos conversar sobre as Conexões ou sobre o que você quiser entender?</p>
+            {peekPendingQuestion() && <p>Sua pergunta: “{peekPendingQuestion()}”</p>}
             <label className="consent-label">
               <input
                 type="checkbox"
