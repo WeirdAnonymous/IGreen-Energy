@@ -1,5 +1,6 @@
+import { savePendingQuestion, setPageContext } from "@/lib/sol-pending";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState, type CSSProperties } from "react";
+import { useMemo, useState, type CSSProperties, useEffect } from "react";
 import { ArrowUpRight, Check, Info, MessageCircle } from "lucide-react";
 import { pageHead } from "@/lib/metadata";
 import { Button } from "@/components/ui/button";
@@ -69,6 +70,15 @@ function Simulator() {
       return { error: cause instanceof Error ? cause.message : "Confira os valores informados." } as const;
     }
   }, [billNumber, tariffNumber, connectionType]);
+
+  const solQuestion = `Simulei uma conta de luz de R$ ${bill} por mês. Como funciona o desconto da Conexão Green e como faço o cadastro?`;
+  useEffect(() => {
+    setPageContext({
+      question: solQuestion,
+      message: `Olá! Simulei no site uma conta de luz de R$ ${bill} por mês e queria saber mais sobre o desconto da Conexão Green.`,
+    });
+    return () => setPageContext(null);
+  }, [solQuestion, bill]);
 
   const sliderValue = Math.min(
     SLIDER_MAX,
@@ -221,7 +231,10 @@ function Simulator() {
             )}
           </Button>
           <Button size="lg" variant="outline" asChild>
-            <Link to="/sol">
+            <Link
+              to="/sol"
+              onClick={() => savePendingQuestion(solQuestion)}
+            >
               <MessageCircle /> Tirar dúvidas com a Sol
             </Link>
           </Button>

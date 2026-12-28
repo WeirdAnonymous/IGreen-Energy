@@ -1,3 +1,4 @@
+import { savePendingQuestion } from "@/lib/sol-pending";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { useServerFn } from "@tanstack/react-start";
@@ -36,6 +37,10 @@ function Connection() {
       data: { event_type: "connection_view", connection: c.id, source: "direct" },
     }).catch(() => {});
   }, [c.id, record]);
+  const askSol = () =>
+    savePendingQuestion(
+      `Como funciona a Conexão ${c.name}? O que preciso saber antes de contratar?`,
+    );
   function track() {
     void record({ data: { event_type: "interest", connection: c.id, source: "direct" } }).catch(
       () => {},
@@ -65,7 +70,13 @@ function Connection() {
                   <ArrowUpRight />
                 </a>
               ) : (
-                <Link to="/sol" onClick={track}>
+                <Link
+                  to="/sol"
+                  onClick={() => {
+                    askSol();
+                    track();
+                  }}
+                >
                   Falar com a Sol
                   <ArrowUpRight />
                 </Link>
@@ -87,7 +98,9 @@ function Connection() {
           <h2>Entenda cada detalhe.</h2>
           <p>Confira quem pode contratar, como funciona a cobrança e quais cuidados tomar.</p>
           <Button variant="outline" asChild>
-            <Link to="/sol">Conversar com a Sol</Link>
+            <Link to="/sol" onClick={askSol}>
+              Conversar com a Sol
+            </Link>
           </Button>
         </aside>
         <article className="guide-article">

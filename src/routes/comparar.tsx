@@ -1,9 +1,10 @@
+import { savePendingQuestion, setPageContext } from "@/lib/sol-pending";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { ArrowUpRight, GitCompareArrows, MessageCircle } from "lucide-react";
 import { connections, type ConnectionId } from "@/lib/connections";
 import { pageHead } from "@/lib/metadata";
-import { whatsappUrl } from "@/lib/contact";
+import { whatsappTextUrl } from "@/lib/contact";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/comparar")({
@@ -28,6 +29,19 @@ function Compare() {
   const [second, setSecond] = useState<ConnectionId>("solar");
   const a = connections.find((item) => item.id === first) ?? connections[0];
   const b = connections.find((item) => item.id === second) ?? connections[1];
+
+  const same = a.id === b.id;
+  const solQuestion = same
+    ? `Como funciona a Conexão ${a.name}?`
+    : `Compare a Conexão ${a.name} e a Conexão ${b.name}. Quais são as diferenças e qual pode ser mais vantajosa para o meu caso?`;
+  const licenseeMessage = same
+    ? `Olá! Vi no site a Conexão ${a.name} e queria entender melhor como funciona.`
+    : `Olá! Comparei no site a Conexão ${a.name} com a Conexão ${b.name} e queria ajuda para saber qual é mais vantajosa para mim.`;
+
+  useEffect(() => {
+    setPageContext({ question: solQuestion, message: licenseeMessage });
+    return () => setPageContext(null);
+  }, [solQuestion, licenseeMessage]);
 
   function ConnectionSelect({
     id,
@@ -105,12 +119,12 @@ function Compare() {
       </div>
       <div className="feature-actions">
         <Button size="lg" asChild>
-          <Link to="/sol">
+          <Link to="/sol" onClick={() => savePendingQuestion(solQuestion)}>
             Perguntar à Sol <ArrowUpRight />
           </Link>
         </Button>
         <Button size="lg" variant="outline" asChild>
-          <a href={whatsappUrl(`${a.name} ou ${b.name}`)} target="_blank" rel="noreferrer">
+          <a href={whatsappTextUrl(licenseeMessage)} target="_blank" rel="noreferrer">
             <MessageCircle /> Conversar com o licenciado
           </a>
         </Button>

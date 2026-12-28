@@ -1,3 +1,4 @@
+import { savePendingQuestion } from "@/lib/sol-pending";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowUpRight, BookOpen, Search } from "lucide-react";
@@ -65,7 +66,14 @@ function Knowledge() {
               <h2>Nenhum trecho encontrado.</h2>
               <p>Tente uma palavra mais curta ou pergunte à Sol de outro jeito.</p>
               <Button asChild>
-                <Link to="/sol">Perguntar à Sol</Link>
+                <Link
+                  to="/sol"
+                  onClick={() => {
+                    if (query.trim()) savePendingQuestion(`Quero saber sobre: ${query.trim()}`);
+                  }}
+                >
+                  Perguntar à Sol
+                </Link>
               </Button>
             </div>
           )}
