@@ -3055,3 +3055,16 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 }
 .sol-screen [data-streamdown="table-wrapper"] > div:has(table) { overflow-x: auto; }
 .sol-screen [data-streamdown="table-wrapper"] table { border: 0 !important; }
+
+/* A tabela cresce com o texto: quem rola é a tela, não a tabela */
+.sol-screen [data-streamdown="table-wrapper"],
+.sol-screen [data-streamdown="table-wrapper"] * {
+  max-height: none !important;
+}
+.sol-screen [data-streamdown="table-wrapper"],
+.sol-screen [data-streamdown="table-wrapper"] div {
+  height: auto !important;
+  overflow-y: visible !important;
+}
+.sol-screen [data-streamdown="table-wrapper"] div:has(> table) { overflow-x: auto !important; }
+.sol-screen [data-streamdown="table-wrapper"] thead { position: static !important; }
