@@ -21,7 +21,13 @@ const SLIDER_MIN = 120;
 const SLIDER_MAX = 3000;
 
 function parseNumber(value: string) {
-  return Number(value.replace(/\./g, "").replace(",", "."));
+  const text = value.trim();
+  if (!text) return NaN;
+  // com vírgula: ponto é milhar (1.234,50)
+  if (text.includes(",")) return Number(text.replace(/\./g, "").replace(",", "."));
+  // sem vírgula: "1.500" é milhar; "0.90" e "300.50" são decimais
+  if (/^[1-9]\d{0,2}(\.\d{3})+$/.test(text)) return Number(text.replace(/\./g, ""));
+  return Number(text);
 }
 
 function Simulator() {

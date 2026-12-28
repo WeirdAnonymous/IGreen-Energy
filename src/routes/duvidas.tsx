@@ -42,6 +42,30 @@ const questions = [
     "Sim, por portabilidade. Confira a cobertura, o plano e a compatibilidade do aparelho nos canais oficiais antes de contratar.",
   ],
   [
+    "O que o iGreen Aqua faz?",
+    "É um bloqueador de ar instalado depois do hidrômetro, para o ar da tubulação não ser registrado como água. A economia pode chegar a até 30%, sem percentual mínimo garantido.",
+  ],
+  [
+    "O Aqua funciona em apartamento?",
+    "Não. Ele é para casas e comércios com hidrômetro mecânico. Também não deve ser usado com hidrômetro digital ou ultrassônico.",
+  ],
+  [
+    "Quem pode ter um eletroposto pela Conexão Mob?",
+    "Empresas com CNPJ. Todo local passa por análise e vistoria técnica, e o retorno não é garantido.",
+  ],
+  [
+    "Como recarrego meu carro elétrico na rede iGreen?",
+    "Pelo aplicativo iGreen Club, pagando por kWh. A velocidade da recarga depende do carro, do cabo, da temperatura e do nível da bateria.",
+  ],
+  [
+    "Quem pode entrar na Conexão Livre?",
+    "Empresas do Grupo A (média ou alta tensão), com transformador próprio e demanda contratada. Para baixa tensão, veja a Conexão Green.",
+  ],
+  [
+    "Quanto se economiza na Conexão Livre?",
+    "Não há percentual padrão. Depende da análise da fatura e do perfil de consumo da empresa.",
+  ],
+  [
     "Como começo meu cadastro?",
     "A Conexão Green usa o link oficial do licenciado. Para as outras Conexões, a contratação pode envolver simulação, cotação ou proposta específica.",
   ],

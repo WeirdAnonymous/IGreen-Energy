@@ -15,11 +15,7 @@ function How() {
     <main className="content-page page-width">
       <div className="prose-width">
         <div className="eyebrow text-primary">Energia por assinatura</div>
-        <h1 className="mt-4">
-          A mesma energia.
-          <br />
-          Uma nova forma de economizar.
-        </h1>
+        <h1 className="mt-4">Como funciona a Conexão Green</h1>
         <p className="article-p">
           Na Conexão Green, você não precisa colocar placas no seu imóvel. A iGreen administra
           fazendas solares e os créditos de energia produzidos são destinados à sua unidade

@@ -60,13 +60,13 @@ function Index() {
           <h1>
             iGreen Energy.
             <br />
-            Uma conexão com
+            Economia na luz,
             <br />
-            um <em>futuro melhor.</em>
+            energia solar <em>e mais.</em>
           </h1>
           <p className="hero-description">
-            Entenda sua conta, descubra novas possibilidades e escolha com tranquilidade. Cada
-            detalhe explicado, com atendimento sempre por perto.
+            Desconto na conta de luz, usina solar, economia de água, carro elétrico, seguro e plano
+            de celular. Entenda cada opção e escolha com tranquilidade.
           </p>
           <div className="hero-actions">
             <Button variant="hero" size="lg" asChild>

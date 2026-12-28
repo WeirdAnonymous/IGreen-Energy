@@ -14,7 +14,7 @@ function Privacy() {
       <div className="prose-width">
         <h1>Privacidade</h1>
         <p className="article-p">
-          Esta primeira etapa não solicita nome, telefone, CPF, endereço nem fatura de energia. Não
+          Este site não solicita nome, telefone, CPF, endereço nem fatura de energia. Não
           há formulário de dados pessoais neste site.
         </p>
         <h2>Registros de navegação</h2>
@@ -46,16 +46,16 @@ function Privacy() {
           iGreen vinculado ao licenciado. Os dados fornecidos nesse destino seguem as regras de
           privacidade e os termos apresentados pela iGreen.
         </p>
-        <h2>Antes de coletar dados pessoais</h2>
+        <h2>Dúvidas sobre os seus dados</h2>
         <p className="article-p">
-          Uma futura etapa de captação própria deverá informar o responsável pelo tratamento, o
-          canal para exercer seus direitos, a finalidade, o prazo de armazenamento e o consentimento
-          necessário. Essa coleta ainda não está ativa.
+          Para perguntar sobre os seus dados ou pedir a exclusão deles, fale pelo WhatsApp (51)
+          98439-4480.
         </p>
         <h2>Serviços externos</h2>
         <p className="article-p">
           A hospedagem e os serviços de entrega de arquivos podem processar informações técnicas
-          para segurança e funcionamento. A tipografia é carregada pelo Google Fonts. Os conteúdos
+          para segurança e funcionamento. A tipografia é carregada pelo Google Fonts, e a
+          capa e o vídeo institucional vêm do YouTube. Os conteúdos
           dos materiais são apresentados no próprio site.
         </p>
       </div>
