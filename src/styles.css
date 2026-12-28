@@ -3044,3 +3044,14 @@ button[class*="border-hero-ink"] { border-radius: 999px; border-color: rgba(255,
 }
 .sol-screen table th { color: #39ff14 !important; text-align: left; }
 .sol-screen table th, .sol-screen table td { padding: 8px 10px; vertical-align: top; min-width: 7.5rem; }
+
+/* Tabela solta na resposta, sem a caixa em volta */
+.sol-screen [data-streamdown="table-wrapper"],
+.sol-screen [data-streamdown="table-wrapper"] > div {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.sol-screen [data-streamdown="table-wrapper"] > div:has(table) { overflow-x: auto; }
+.sol-screen [data-streamdown="table-wrapper"] table { border: 0 !important; }
