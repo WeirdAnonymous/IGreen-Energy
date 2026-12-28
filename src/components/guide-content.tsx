@@ -17,7 +17,7 @@ export function GuideContent({ connection }: { connection: ConnectionId }) {
             <p>{b.a}</p>
           </details>
         ) : b.kind === "heading" ? (
-          <h3 key={i}>{b.text}</h3>
+          <h3 key={i} id={`parte-${i}`}>{b.text}</h3>
         ) : b.kind === "table" ? (
           <div key={i} className="guide-table-wrap">
             <table>
@@ -45,5 +45,20 @@ export function GuideContent({ connection }: { connection: ConnectionId }) {
         ),
       )}
     </div>
+  );
+}
+
+export function GuideMenu({ connection }: { connection: ConnectionId }) {
+  const blocks: Block[] = content[connection];
+  return (
+    <nav className="guide-menu" aria-label="Partes do guia">
+      {blocks.map((b, i) =>
+        b.kind === "heading" ? (
+          <a key={i} href={`#parte-${i}`}>
+            {b.text}
+          </a>
+        ) : null,
+      )}
+    </nav>
   );
 }

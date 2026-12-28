@@ -108,6 +108,21 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   const location = useLocation();
+  // encolhe os botões flutuantes enquanto a pessoa rola a tela
+  const [scrolling, setScrolling] = useState(false);
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout>;
+    const onScroll = () => {
+      setScrolling(true);
+      clearTimeout(timer);
+      timer = setTimeout(() => setScrolling(false), 900);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
   // nas páginas de Conexão, os botões flutuantes já levam o assunto
   const topic = connections.find(
     (c) =>
@@ -163,7 +178,7 @@ export function SiteFooter() {
       </div>
 
       {!location.pathname.startsWith("/sol") && (
-        <div className="support-dock">
+        <div className={scrolling ? "support-dock is-scrolling" : "support-dock"}>
           <Button variant="outline" asChild>
             <a
               href={whatsappUrl(topic?.name)}

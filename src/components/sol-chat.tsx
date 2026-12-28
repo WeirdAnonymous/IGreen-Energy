@@ -245,7 +245,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
 
   const armSlowWarning = useCallback(() => {
     clearSlowTimer();
-    slowTimer.current = setTimeout(() => setSlow(true), 45000);
+    slowTimer.current = setTimeout(() => setSlow(true), 12000);
   }, [clearSlowTimer]);
 
   async function sendAttempt(attempt: Attempt, generationId: string, isRetry: boolean) {
@@ -757,8 +757,11 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
             {slow && busy && (
               <div className="sol-slow" role="status">
                 <span>
-                  A resposta está demorando mais que o esperado. Você não precisa ficar preso aqui.
+                  Está demorando um pouco, mas a Sol ainda está respondendo. Se preferir, fale com uma pessoa.
                 </span>
+                <Button size="sm" onClick={() => setContactOpen(true)}>
+                  Falar no WhatsApp
+                </Button>
                 <Button
                   variant="outline"
                   size="sm"
