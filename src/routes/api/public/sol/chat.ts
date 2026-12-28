@@ -52,7 +52,7 @@ export const Route = createFileRoute("/api/public/sol/chat")({
             { status: 404, headers },
           );
 
-        const { solInstructions } = await import("@/lib/sol-prompt.server");
+        const { solInstructionsFor } = await import("@/lib/sol-prompt.server");
         const { getSolAIConfig, streamSolCompletion, SolAIError } = await import("@/lib/sol-ai-provider.server");
         if (!getSolAIConfig().configured) {
           return Response.json(
@@ -194,7 +194,7 @@ export const Route = createFileRoute("/api/public/sol/chat")({
             }, 30000);
             try {
               for await (const delta of streamSolCompletion({
-                instructions: solInstructions,
+                instructions: solInstructionsFor(messages),
                 messages,
                 signal: request.signal,
               })) {
