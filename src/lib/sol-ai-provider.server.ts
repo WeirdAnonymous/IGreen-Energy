@@ -53,7 +53,8 @@ export async function* streamSolCompletion(args: {
         model: config.model,
         stream: true,
         temperature: 0.4,
-        max_tokens: 2500,
+        // modelos que "pensam" gastam parte deste limite antes de escrever
+        max_tokens: 6000,
         messages: [
           { role: "system", content: args.instructions },
           ...args.messages,
@@ -111,7 +112,7 @@ export async function* streamSolCompletion(args: {
             throw new SolAIError("O provedor retornou um erro durante a resposta.", 502, "AI_STREAM_ERROR");
           }
           const choices = "choices" in parsed
-            ? (parsed as { choices?: Array<{ delta?: { content?: unknown } }> }).choices
+            ? (parsed as { choices?: Array<{ delta?: { content?: unknown }; finish_reason?: string | null }> }).choices
             : undefined;
           const content = choices?.[0]?.delta?.content;
           if (typeof content === "string" && content) yield content;
@@ -121,6 +122,9 @@ export async function* streamSolCompletion(args: {
                 yield part.text;
               }
             }
+          }
+          if (choices?.[0]?.finish_reason === "length") {
+            yield "\n\n_A resposta ficou longa e foi cortada. Escreva \"continua\" para ver o resto._";
           }
         }
       }
