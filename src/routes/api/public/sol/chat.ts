@@ -74,6 +74,28 @@ export const Route = createFileRoute("/api/public/sol/chat")({
           if (error) console.error("Sol lock cleanup failed");
         };
 
+        // Limite de perguntas, para ninguém gastar a cota da IA.
+        const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
+        const recent = () =>
+          supabaseAdmin
+            .from("sol_messages")
+            .select("id,sol_conversations!inner(token_hash)", { count: "exact", head: true })
+            .eq("role", "user")
+            .gte("created_at", since);
+        const [mine, everyone] = await Promise.all([
+          recent().eq("sol_conversations.token_hash", (await getSessionHash())!),
+          recent(),
+        ]);
+        if ((mine.count ?? 0) >= 10 || (everyone.count ?? 0) >= 60)
+          return Response.json(
+            {
+              error:
+                "Muitas perguntas em pouco tempo. Aguarde alguns minutos ou fale no WhatsApp.",
+              code: "RATE_LIMIT",
+            },
+            { status: 429, headers },
+          );
+
         const lock = await supabaseAdmin
           .from("sol_conversations")
           .update({
