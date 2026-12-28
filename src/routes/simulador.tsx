@@ -5,7 +5,7 @@ import { ArrowUpRight, Check, Info, MessageCircle } from "lucide-react";
 import { pageHead } from "@/lib/metadata";
 import { Button } from "@/components/ui/button";
 import { allowedDiscounts, simulateGreen, type ConnectionType } from "@/lib/simulator";
-import { whatsappUrl } from "@/lib/contact";
+import { whatsappTextUrl, whatsappUrl } from "@/lib/contact";
 import { greenRegistrationUrl } from "@/lib/connections";
 
 export const Route = createFileRoute("/simulador")({
@@ -184,6 +184,17 @@ function Simulator() {
                 <strong>{money.format(estimate.base.discountValue * 60)}</strong>
               </div>
             </div>
+            <Button size="lg" asChild className="w-full">
+              <a
+                href={whatsappTextUrl(
+                  `Olá! Simulei no site: conta de R$ ${bill} por mês, economia estimada de ${money.format(estimate.base.discountValue)}/mês. Queria saber mais sobre a Conexão Green.`,
+                )}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <MessageCircle /> Enviar meu resultado pelo WhatsApp
+              </a>
+            </Button>
             <p className="sim-note">
               <Info size={14} />
               <span>

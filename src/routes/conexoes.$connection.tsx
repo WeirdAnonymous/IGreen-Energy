@@ -13,7 +13,7 @@ import { recordEvent } from "@/lib/metrics.functions";
 import { whatsappUrl } from "@/lib/contact";
 import { Button } from "@/components/ui/button";
 import { icons } from "@/components/connections";
-import { GuideContent } from "@/components/guide-content";
+import { GuideContent, GuideMenu } from "@/components/guide-content";
 import { ShareButton } from "@/components/share-button";
 export const Route = createFileRoute("/conexoes/$connection")({
   loader: ({ params }) => {
@@ -116,6 +116,7 @@ function Connection() {
             </ul>
           </div>
           <h2 className="guide-main-title">Tudo o que você precisa saber</h2>
+          <GuideMenu connection={c.id} />
           <GuideContent connection={c.id} />
           <div className="human-band">
             <h3>Ainda ficou alguma dúvida?</h3>
