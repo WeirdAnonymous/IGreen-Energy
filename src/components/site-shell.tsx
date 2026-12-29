@@ -141,7 +141,7 @@ export function SiteFooter() {
           </Link>
           <p className="ig-footer__lead">Conectando você a novas possibilidades.</p>
           <p className="ig-footer__text">
-            Fale com um <span className="ig-hl">licenciado autorizado</span> e tire suas dúvidas
+            Fale com a <span className="ig-hl">equipe de atendimento</span> e tire suas dúvidas
             sobre cada Conexão.
           </p>
         </div>
@@ -161,7 +161,7 @@ export function SiteFooter() {
             <li>
               <a href={whatsappUrl()} target="_blank" rel="noreferrer">
                 <span className="ig-links__n">{String(footerLinks.length + 1).padStart(3, "0")}.</span>
-                <span className="ig-links__t">WhatsApp do licenciado</span>
+                <span className="ig-links__t">WhatsApp de atendimento</span>
                 <ArrowUpRight size={15} />
               </a>
             </li>
@@ -173,7 +173,7 @@ export function SiteFooter() {
         <p>
           {disclaimer}
           <br />
-          Apresentação independente para atendimento por licenciado.
+          Apresentação informativa independente para clientes iGreen.
         </p>
       </div>
 
@@ -188,7 +188,7 @@ export function SiteFooter() {
               }}
               target="_blank"
               rel="noreferrer"
-              aria-label="Falar com o licenciado no WhatsApp"
+              aria-label="Falar com a equipe iGreen no WhatsApp"
             >
               <MessageCircle />
               <span>WhatsApp</span>

@@ -30,9 +30,9 @@ export function LicenseeContactDialog({
           <div className="ig-contact-dialog__icon">
             <UserRound size={22} />
           </div>
-          <DialogTitle>Falar com o licenciado</DialogTitle>
+          <DialogTitle>Falar com a equipe iGreen</DialogTitle>
           <DialogDescription>
-            O licenciado conversa com você sobre o seu caso, tira as dúvidas que a Sol não
+            Nossa equipe conversa com você, esclarece as dúvidas que a Sol não
             consegue resolver e explica os próximos passos, sem pressão.
           </DialogDescription>
         </DialogHeader>

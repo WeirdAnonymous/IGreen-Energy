@@ -59,7 +59,7 @@ export function SolChat({ conversationId }: { conversationId?: string }) {
   const navigate = useNavigate();
   const [historyOpen, setHistoryOpen] = useState(false);
   const [contactOpen, setContactOpen] = useState(false);
-  // links do WhatsApp nas respostas da Sol abrem a telinha "Falar com o licenciado"
+  // links do WhatsApp nas respostas da Sol abrem a telinha "Falar com a equipe iGreen"
   const responseComponents = useMemo(
     () => ({
       a: ({ href, children }: { href?: string; children?: ReactNode }) =>
