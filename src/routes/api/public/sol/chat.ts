@@ -245,7 +245,7 @@ export const Route = createFileRoute("/api/public/sol/chat")({
                     ? "A Sol está recebendo muitas perguntas. Aguarde um pouco antes de tentar novamente."
                     : error instanceof SolAIError && error.code === "AI_NOT_CONFIGURED"
                       ? "A Sol ainda não foi configurada pelo administrador."
-                      : "A Sol não conseguiu concluir esta resposta. Sua pergunta foi salva; tente novamente ou fale com o licenciado no WhatsApp.",
+                      : "A Sol não conseguiu concluir esta resposta. Sua pergunta foi salva; tente novamente ou fale com a equipe iGreen pelo WhatsApp.",
               });
             } finally {
               clearInterval(progressHeartbeat);
