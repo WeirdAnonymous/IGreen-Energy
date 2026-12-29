@@ -4,7 +4,7 @@ export const Route = createFileRoute("/duvidas")({
   head: () =>
     pageHead(
       "Dúvidas frequentes",
-      "Respostas sobre energia por assinatura, usinas solares e as oito Conexões iGreen.",
+      "Respostas sobre energia por assinatura, usinas solares e as Conexões iGreen e o iGreen Club.",
     ),
   component: FAQ,
 });
@@ -50,10 +50,6 @@ const questions = [
     "Não. Ele é para casas e comércios com hidrômetro mecânico. Também não deve ser usado com hidrômetro digital ou ultrassônico.",
   ],
   [
-    "Quem pode ter um eletroposto pela Conexão Mob?",
-    "Empresas com CNPJ. Todo local passa por análise e vistoria técnica, e o retorno não é garantido.",
-  ],
-  [
     "Como recarrego meu carro elétrico na rede iGreen?",
     "Pelo aplicativo iGreen Club, pagando por kWh. A velocidade da recarga depende do carro, do cabo, da temperatura e do nível da bateria.",
   ],
@@ -67,7 +63,7 @@ const questions = [
   ],
   [
     "Como começo meu cadastro?",
-    "A Conexão Green usa o link oficial do licenciado. Para as outras Conexões, a contratação pode envolver simulação, cotação ou proposta específica.",
+    "Na Conexão Green, você pode iniciar pelo cadastro oficial. Para as outras soluções, o processo pode envolver simulação, cotação ou proposta específica.",
   ],
 ];
 function FAQ() {

@@ -37,13 +37,14 @@ function Privacy() {
         </p>
         <h2>Atendimento humano</h2>
         <p className="article-p">
-          Ao clicar em WhatsApp, você abre uma conversa com o licenciado no número (51) 98439-4480.
-          Só você decide quais informações enviar; a Sol não encaminha o histórico automaticamente.
+          Ao clicar em WhatsApp, você abre uma conversa com a equipe de atendimento iGreen no
+          número (51) 98439-4480. Só você decide quais informações enviar; a Sol não encaminha o
+          histórico automaticamente.
         </p>
         <h2>Cadastro oficial</h2>
         <p className="article-p">
           Ao prosseguir com a Conexão Green, você sai desta apresentação e acessa o cadastro oficial da
-          iGreen vinculado ao licenciado. Os dados fornecidos nesse destino seguem as regras de
+          iGreen. Os dados fornecidos nesse destino seguem as regras de
           privacidade e os termos apresentados pela iGreen.
         </p>
         <h2>Dúvidas sobre os seus dados</h2>

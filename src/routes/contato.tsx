@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/contato")({
   head: () =>
     pageHead(
-      "Fale com a Sol ou com o licenciado",
-      "Escolha entre conversar com a Sol ou falar diretamente com o licenciado iGreen pelo WhatsApp.",
+      "Fale com a Sol ou com a equipe iGreen",
+      "Escolha entre conversar com a Sol ou falar com a equipe de atendimento iGreen pelo WhatsApp.",
     ),
   component: Contact,
 });
@@ -20,7 +20,7 @@ function Contact() {
         <div className="eyebrow text-primary">Atendimento sem pressão</div>
         <h1>Converse do jeito que for melhor para você.</h1>
         <p>
-          Tire dúvidas com a Sol a qualquer hora ou fale diretamente com o licenciado. Nenhuma
+          Tire dúvidas com a Sol ou fale com a equipe de atendimento iGreen. Nenhuma
           conversa é enviada ao WhatsApp automaticamente.
         </p>
       </div>
@@ -46,7 +46,7 @@ function Contact() {
           </div>
           <h2>Falar com uma pessoa</h2>
           <p>
-            Converse diretamente com o licenciado pelo WhatsApp <strong>(51) 98439-4480</strong>.
+            Converse com a equipe de atendimento pelo WhatsApp <strong>(51) 98439-4480</strong>.
             Você decide quais informações compartilhar no aplicativo.
           </p>
           <Button size="lg" variant="outline" asChild>

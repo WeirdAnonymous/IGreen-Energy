@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "Conexões para o seu dia a dia",
-      "Conheça as oito Conexões iGreen: energia solar, água, mobilidade, seguros e telecom. Encontre a solução para você.",
+      "Conheça as Conexões iGreen e o aplicativo iGreen Club, com benefícios e Telemedicina opcional. Encontre a solução para você.",
     ),
   component: Index,
 });
@@ -111,7 +111,7 @@ function Index() {
           <div className="trust-item">
             <Zap />
             <div>
-              <strong>8 Conexões, muitas possibilidades</strong>
+              <strong>8 Conexões + iGreen Club</strong>
               <small>Soluções para você e seu negócio</small>
             </div>
           </div>
@@ -197,7 +197,7 @@ function Index() {
             <div className="eyebrow text-primary">Conte com a gente</div>
             <h2>Você não precisa decidir sozinho.</h2>
             <p>
-              A Sol explica os detalhes. O licenciado conversa com você e ajuda nos próximos passos.
+              A Sol explica os detalhes. Nossa equipe de atendimento pode ajudar com os próximos passos.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
@@ -238,7 +238,7 @@ function Index() {
                 {
                   year: "03",
                   title: "Conecte-se: comece pelo canal oficial",
-                  text: "Na Conexão Green, o cadastro segue pelo link oficial do licenciado. As outras Conexões têm processos próprios.",
+                  text: "Na Conexão Green, você pode iniciar pelo cadastro oficial. As outras soluções têm processos próprios, explicados em cada página.",
                 },
               ]}
             />

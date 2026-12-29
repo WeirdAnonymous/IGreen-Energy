@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Smartphone,
   Droplets,
+  HeartPulse,
   ArrowLeft,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -36,6 +37,7 @@ const goals = [
   { id: "protect", label: "Proteger meu carro ou minha moto", icon: ShieldCheck },
   { id: "phone", label: "Trocar meu plano de celular", icon: Smartphone },
   { id: "water", label: "Pagar menos na conta de água", icon: Droplets },
+  { id: "benefits", label: "Ter descontos e conhecer a Telemedicina", icon: HeartPulse },
 ];
 function Quiz() {
   const [goal, setGoal] = useState<string | null>(null);

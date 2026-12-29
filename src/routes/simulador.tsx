@@ -237,7 +237,7 @@ function Simulator() {
               </a>
             ) : (
               <a href={whatsappUrl("Green")} target="_blank" rel="noreferrer">
-                Falar com o licenciado <ArrowUpRight />
+                Falar com a equipe iGreen <ArrowUpRight />
               </a>
             )}
           </Button>

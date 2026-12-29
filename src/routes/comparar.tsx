@@ -11,7 +11,7 @@ export const Route = createFileRoute("/comparar")({
   head: () =>
     pageHead(
       "Compare as Conexões",
-      "Compare público, funcionamento, pagamento, propriedade e cuidados das oito Conexões iGreen.",
+      "Compare público, funcionamento, pagamento, propriedade e cuidados das soluções iGreen.",
     ),
   component: Compare,
 });
@@ -32,11 +32,11 @@ function Compare() {
 
   const same = a.id === b.id;
   const solQuestion = same
-    ? `Como funciona a Conexão ${a.name}?`
-    : `Compare a Conexão ${a.name} e a Conexão ${b.name}. Quais são as diferenças e qual pode ser mais vantajosa para o meu caso?`;
+    ? a.id === "club" ? "Como funciona o iGreen Club e o Club+?" : `Como funciona a Conexão ${a.name}?`
+    : `Compare ${a.id === "club" ? "o iGreen Club" : `a Conexão ${a.name}`} e ${b.id === "club" ? "o iGreen Club" : `a Conexão ${b.name}`}. Quais são as diferenças e o que preciso saber?`;
   const licenseeMessage = same
-    ? `Olá! Vi no site a Conexão ${a.name} e queria entender melhor como funciona.`
-    : `Olá! Comparei no site a Conexão ${a.name} com a Conexão ${b.name} e queria ajuda para saber qual é mais vantajosa para mim.`;
+    ? `Olá! Vi no site ${a.id === "club" ? "o iGreen Club" : `a Conexão ${a.name}`} e queria entender melhor como funciona.`
+    : `Olá! Comparei no site ${a.id === "club" ? "o iGreen Club" : `a Conexão ${a.name}`} com ${b.id === "club" ? "o iGreen Club" : `a Conexão ${b.name}`} e queria ajuda para entender as diferenças.`;
 
   useEffect(() => {
     setPageContext({ question: solQuestion, message: licenseeMessage });
@@ -65,7 +65,7 @@ function Compare() {
         >
           {connections.map((connection) => (
             <option key={connection.id} value={connection.id}>
-              Conexão {connection.name}
+              {connection.id === "club" ? "iGreen Club" : `Conexão ${connection.name}`}
             </option>
           ))}
         </select>
@@ -92,13 +92,13 @@ function Compare() {
       <div className="comparison-table-wrap">
         <table className="comparison-table">
           <caption className="sr-only">
-            Comparação entre Conexão {a.name} e Conexão {b.name}
+            Comparação entre {a.id === "club" ? "iGreen Club" : `Conexão ${a.name}`} e {b.id === "club" ? "iGreen Club" : `Conexão ${b.name}`}
           </caption>
           <thead>
             <tr>
               <th scope="col">Critério</th>
-              <th scope="col">Conexão {a.name}</th>
-              <th scope="col">Conexão {b.name}</th>
+              <th scope="col">{a.id === "club" ? "iGreen Club" : `Conexão ${a.name}`}</th>
+              <th scope="col">{b.id === "club" ? "iGreen Club" : `Conexão ${b.name}`}</th>
             </tr>
           </thead>
           <tbody>
@@ -125,7 +125,7 @@ function Compare() {
         </Button>
         <Button size="lg" variant="outline" asChild>
           <a href={whatsappTextUrl(licenseeMessage)} target="_blank" rel="noreferrer">
-            <MessageCircle /> Conversar com o licenciado
+            <MessageCircle /> Tirar dúvidas sobre as opções
           </a>
         </Button>
       </div>

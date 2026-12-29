@@ -23,7 +23,7 @@ export const Route = createFileRoute("/conexoes/$connection")({
   },
   head: ({ loaderData }) =>
     pageHead(
-      loaderData ? `Conexão ${loaderData.name}` : "Conexão indisponível",
+      loaderData ? (loaderData.id === "club" ? "iGreen Club" : `Conexão ${loaderData.name}`) : "Página indisponível",
       loaderData?.description ?? "Encontre uma Conexão iGreen.",
     ),
   component: Connection,
@@ -39,7 +39,7 @@ function Connection() {
   }, [c.id, record]);
   const askSol = () =>
     savePendingQuestion(
-      `Como funciona a Conexão ${c.name}? O que preciso saber antes de contratar?`,
+      c.id === "club" ? "Como funciona o iGreen Club e o Club+ com Telemedicina?" : `Como funciona a Conexão ${c.name}? O que preciso saber antes de contratar?`,
     );
   function track() {
     void record({ data: { event_type: "interest", connection: c.id, source: "direct" } }).catch(
@@ -60,7 +60,7 @@ function Connection() {
             <Icon />
           </div>
           <div className="eyebrow text-primary">{c.category}</div>
-          <h1>Conexão {c.name}</h1>
+          <h1>{c.id === "club" ? "iGreen Club" : `Conexão ${c.name}`}</h1>
           <p>{c.intro}</p>
           <div className="flex flex-wrap gap-3 mt-7">
             <Button size="lg" asChild>
@@ -85,10 +85,10 @@ function Connection() {
             <Button variant="outline" size="lg" asChild>
               <a href={whatsappUrl(c.name)} target="_blank" rel="noreferrer">
                 <MessageCircle />
-                Tirar dúvidas com o licenciado
+                Tirar dúvidas sobre o serviço
               </a>
             </Button>
-            <ShareButton title={`Conexão ${c.name} | iGreen Energy`} />
+            <ShareButton title={`${c.id === "club" ? "iGreen Club" : `Conexão ${c.name}`} | iGreen Energy`} />
           </div>
         </div>
       </section>
@@ -120,7 +120,7 @@ function Connection() {
           <GuideContent connection={c.id} />
           <div className="human-band">
             <h3>Ainda ficou alguma dúvida?</h3>
-            <p>Converse diretamente com o licenciado antes de contratar.</p>
+            <p>Converse com a equipe de atendimento para esclarecer qualquer dúvida antes de contratar.</p>
             <Button asChild>
               <a href={whatsappUrl(c.name)} target="_blank" rel="noreferrer">
                 <MessageCircle />
