@@ -130,32 +130,30 @@ export const connections = [
     id: "mob",
     name: "Mob",
     category: "Mobilidade elétrica",
-    description: "Recarregue seu elétrico ou tenha um eletroposto no seu negócio.",
+    description: "Encontre pontos de recarga para seu carro elétrico ou híbrido plug-in compatível.",
     tag: "Mobilidade elétrica",
     intro:
-      "A rede iGreen MOB atende motoristas de carros elétricos e híbridos plug-in compatíveis, além de empresas interessadas em operar um eletroposto próprio.",
+      "A rede iGreen MOB atende motoristas de carros elétricos e híbridos plug-in compatíveis. Pelo aplicativo iGreen Club, você consulta os pontos disponíveis e utiliza a recarga pagando por kWh.",
     facts: [
       "Motoristas usam o iGreen Club e pagam por kWh, com preço padronizado por cidade.",
       "A potência real de recarga depende do veículo, cabo, temperatura e nível da bateria.",
-      "A Licença Mob é exclusiva para CNPJ. Todo local passa por análise e vistoria técnica.",
-      "O investidor recebe 82% do faturamento bruto, com os quais paga energia, impostos e demais custos. Isso não é lucro líquido.",
-      "Movimento, retorno e resultados não são garantidos. A instalação exige responsável técnico com ART.",
+      "Antes de iniciar, confira no aplicativo a disponibilidade do ponto, a compatibilidade do conector e o preço por kWh.",
     ],
     comparison: {
       audience:
-        "Motoristas de elétricos ou híbridos plug-in compatíveis e empresas interessadas em eletropostos.",
+        "Motoristas de carros elétricos e híbridos plug-in compatíveis.",
       installation:
-        "Motoristas usam a rede; investidores CNPJ passam por análise, vistoria, ART e instalação.",
-      payment: "Motorista paga por kWh; o investidor segue o modelo e a proposta do eletroposto.",
+        "O motorista localiza um ponto no aplicativo iGreen Club, confere a compatibilidade e segue as instruções para recarregar.",
+      payment: "Cobrança por kWh utilizado, com preço padronizado por cidade e consultável no aplicativo.",
       ownership:
-        "A Licença Mob permite ao negócio operar um eletroposto conforme contrato e modelo escolhido.",
+        "Não é necessário comprar um carregador para utilizar a rede pública de recarga.",
       attention:
-        "Os 82% do faturamento bruto não são lucro líquido; movimento e retorno não são garantidos.",
+        "A compatibilidade do conector e a potência efetiva dependem do veículo e do equipamento. Consulte o aplicativo antes de iniciar.",
     },
     steps: [
-      "Motorista: encontre a recarga no aplicativo iGreen Club.",
-      "Investidor: escolha o modelo e simule uma proposta.",
-      "Aguarde a análise do local, o contrato e a instalação antes de operar.",
+      "Abra o aplicativo iGreen Club e consulte os pontos de recarga disponíveis.",
+      "Confira o conector, a disponibilidade e o preço por kWh informado para a cidade.",
+      "Siga as orientações do aplicativo e do equipamento para iniciar a recarga.",
     ],
   },
   {
@@ -226,14 +224,14 @@ export const connections = [
     description: "Pague só pela água que usa, com um bloqueador de ar depois do hidrômetro.",
     tag: "Casas e comércios",
     intro:
-      "O iGreen Aqua é um bloqueador de ar instalado logo depois do hidrômetro. Ele impede que o ar da tubulação gire o relógio, para você pagar só pela água que realmente usa. A economia pode chegar a até 30% na conta de água, sem percentual mínimo garantido.",
+      "O iGreen Aqua é um bloqueador de ar instalado depois do hidrômetro. Ele restringe a passagem do ar que pode fazer o hidrômetro registrar um volume maior. A economia pode chegar a até 30% na conta de água, mas varia conforme a rede, a regulagem e o consumo; não há percentual mínimo garantido.",
     facts: [
-      "Bloqueia o ar da tubulação, que o hidrômetro pode registrar como água, na tarifa de água e na de esgoto.",
+      "Restringe a passagem de ar que pode influenciar a medição de água e, consequentemente, a cobrança de esgoto.",
       "Economia de até 30% na conta de água. O resultado depende da incidência de ar, das condições da rede, da regulagem e do perfil de consumo. Não há percentual mínimo garantido.",
       "Também regula a pressão, amortece golpes de aríete e impede o retorno da água.",
       "Para casas e comércios com hidrômetro mecânico. Não funciona em apartamento; a iGreen está preparando uma solução para condomínios.",
       "Vida útil estimada de 5 anos e garantia de 1 ano contra defeitos de fabricação. Funcionamento mecânico, sem energia elétrica e sem manutenção preventiva.",
-      "Preço sugerido de R$ 150,00 por unidade. O valor final é combinado com o licenciado.",
+      "Valor de venda: R$ 150,00 por unidade.",
     ],
     comparison: {
       audience:
@@ -241,15 +239,44 @@ export const connections = [
       installation:
         "Bloqueador de ar instalado depois do hidrômetro. Em conexões compatíveis, basta rosquear; em outros casos pode ser preciso um encanador.",
       payment:
-        "Compra do equipamento com o licenciado; preço sugerido de R$ 150,00 por unidade, a confirmar.",
+        "Compra do equipamento por R$ 150,00 por unidade.",
       ownership: "O equipamento fica com o cliente; vida útil estimada de 5 anos e garantia de 1 ano.",
       attention:
         "Não funciona em apartamento nem com hidrômetro digital ou ultrassônico; a economia de até 30% não é garantida.",
     },
     steps: [
-      "Confirme com o licenciado se o seu imóvel é uma casa ou comércio com hidrômetro mecânico.",
+      "Confirme com o atendimento se o seu imóvel é uma casa ou comércio com hidrômetro mecânico.",
       "Instale o iGreen Aqua logo depois do hidrômetro, sem violar os lacres.",
       "Regule com uma chave de fenda comum e acompanhe a sua conta de água.",
+    ],
+  },
+
+  {
+    id: "club",
+    name: "iGreen Club",
+    category: "Aplicativo e benefícios",
+    description: "Acompanhe seus serviços iGreen e aproveite descontos; conheça também o Club+ com Telemedicina.",
+    tag: "App gratuito e upgrade opcional",
+    intro:
+      "O iGreen Club é o aplicativo do cliente iGreen. A versão gratuita reúne descontos em milhares de marcas e permite acompanhar serviços contratados, boletos e suporte, conforme cada Conexão. Quem quiser atendimento de saúde online pode conhecer o Club+, uma modalidade paga que acrescenta a Telemedicina.",
+    facts: [
+      "iGreen Club é gratuito e oferece acesso a descontos em mais de 30 mil marcas, incluindo opções de saúde, farmácias e laboratórios.",
+      "No aplicativo, o cliente também pode acompanhar serviços, boletos e suporte, conforme a Conexão contratada.",
+      "Club+ inclui os benefícios do Club e acrescenta Telemedicina, com pronto atendimento 24 horas e consultas com agendamento.",
+      "Planos informados no guia: Club+ individual por R$ 19,90/mês; Duo para 2 pessoas por R$ 29,90/mês; Total para titular, cônjuge e filhos menores de 18 anos por R$ 49,90/mês.",
+      "A Telemedicina não é plano de saúde, não cobre exames, internações nem consultas presenciais e não substitui atendimento de emergência.",
+    ],
+    comparison: {
+      audience: "Clientes que querem reunir os serviços iGreen e aproveitar descontos; o Club+ é para quem também deseja Telemedicina.",
+      installation: "Basta acessar o aplicativo iGreen Club. A disponibilidade de recursos depende do plano contratado.",
+      payment: "O aplicativo Club é gratuito. Club+ é opcional e tem mensalidade conforme a modalidade escolhida.",
+      ownership: "É um aplicativo e serviço de benefícios, não a compra de um equipamento.",
+      attention: "Descontos dependem do parceiro, produto e região. Telemedicina não é plano de saúde nem serviço de emergência.",
+    },
+    steps: [
+      "Acesse o aplicativo iGreen Club e consulte os benefícios disponíveis.",
+      "Use a área do aplicativo para acompanhar os serviços iGreen contratados, boletos e suporte, conforme a sua Conexão.",
+      "Se desejar Telemedicina, confira as modalidades Club+ e as condições antes de contratar.",
     ],
   },
 ] as const;
@@ -276,6 +303,8 @@ export function recommend(goal: string): ConnectionId[] {
       return ["telecom"];
     case "water":
       return ["aqua"];
+    case "benefits":
+      return ["club"];
     default:
       return [];
   }

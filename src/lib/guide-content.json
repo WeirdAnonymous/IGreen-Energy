@@ -200,252 +200,70 @@
     },
     {
       "kind": "text",
-      "text": "A Conexão Mob é a rede de eletropostos da iGreen (iGreen MOB). Ela atende dois públicos: motoristas que querem recarregar o carro elétrico e empresários e investidores que querem ter um eletroposto próprio."
+      "text": "A Conexão Mob é a rede de recarga de veículos elétricos e híbridos plug-in compatíveis da iGreen. Pelo aplicativo iGreen Club, o motorista pode localizar e utilizar os pontos de recarga disponíveis."
     },
     {
       "kind": "heading",
-      "text": "Para quem tem carro elétrico"
-    },
-    {
-      "kind": "text",
-      "text": "• Você recarrega e paga pelo kWh usando o aplicativo iGreen Club;"
-    },
-    {
-      "kind": "text",
-      "text": "• O preço do kWh é padronizado por cidade;"
-    },
-    {
-      "kind": "text",
-      "text": "• Carros híbridos plug-in compatíveis também são atendidos. A Conexão Mob não recomenda adaptadores sem homologação;"
-    },
-    {
-      "kind": "text",
-      "text": "• A potência da recarga depende do carro, e não só do carregador. O veículo, o cabo, a temperatura e o nível da bateria podem limitar a velocidade. Bom saber Um carregador de 40 kW não carrega todo carro a 40 kW. A potência indicada é o máximo do equipamento, e o carro pode receber menos."
-    },
-    {
-      "kind": "heading",
-      "text": "Para quem quer ter um eletroposto"
-    },
-    {
-      "kind": "text",
-      "text": "Quem compra a Licença Mob recebe um negócio de recarga pronto para operar: equipamento, instalação, pintura, sistema, monitoramento e a Licença iGreen. O carregador está dentro da licença, e não o contrário. Quem compra é sempre pessoa jurídica (CNPJ) e fica com 100% de participação no eletroposto."
-    },
-    {
-      "kind": "heading",
-      "text": "Os três modelos"
-    },
-    {
-      "kind": "table",
-      "rows": [
-        [
-          "",
-          "Mob (carga lenta)",
-          "Mob Fast (carga rápida)",
-          "Mob Ultra Fast"
-        ],
-        [
-          "Potência",
-          "1 conector de 7 kW",
-          "2 conectores: 7 kW e 40 kW",
-          "80 kW no total"
-        ],
-        [
-          "Capacidade (limite do equipamento)",
-          "Até 5 carros por dia",
-          "Até 30 carros por dia",
-          "Até 43 carros por dia"
-        ],
-        [
-          "Rede elétrica",
-          "Monofásico (funciona em rede mono, bi ou trifásica)",
-          "Trifásico, em geral mínimo de 120 A",
-          "Trifásico, em geral mínimo de 120 A"
-        ],
-        [
-          "Onde faz sentido",
-          "Hotéis, pousadas, condomínios, clubes, locais de trabalho, frente de comércios",
-          "Locais onde a pessoa fica até cerca de 2 horas, como supermercados",
-          "Locais de giro rápido, onde a pessoa só carrega e sai"
-        ],
-        [
-          "Preço",
-          "R$ 9.997,00",
-          "R$ 89.997,00",
-          "R$ 149.997,00"
-        ]
-      ]
-    },
-    {
-      "kind": "text",
-      "text": "A capacidade considera 24 horas por dia, 80% da potência e 10 minutos entre um carro e outro. Ela é o limite do equipamento, não a procura esperada. Quantos carros vão realmente recarregar depende do local. Todo eletroposto sai com um chip de internet da iGreen, para não depender do Wi-Fi do local."
-    },
-    {
-      "kind": "heading",
-      "text": "Como o dinheiro das recargas é dividido"
-    },
-    {
-      "kind": "text",
-      "text": "Do faturamento bruto das recargas:"
-    },
-    {
-      "kind": "table",
-      "rows": [
-        [
-          "Parte",
-          "Percentual",
-          "Para que serve"
-        ],
-        [
-          "Investidor (dono do eletroposto)",
-          "82%",
-          "Recebido na hora, na conta iGreen Pay, a cada recarga paga. Com ele o investidor paga os custos do negócio, como energia e impostos."
-        ],
-        [
-          "Software",
-          "10%",
-          "Plataforma, aplicativo e monitoramento 24 horas."
-        ],
-        [
-          "Comercial",
-          "8%",
-          "Estrutura comercial da rede."
-        ]
-      ]
-    },
-    {
-      "kind": "text",
-      "text": "Importante O retorno não é garantido. O simulador mostra uma projeção, e o resultado depende do movimento e dos custos do local. Simule em igreenmob.com.br/investir antes de decidir. Além das recargas, os motoristas cadastrados no eletroposto podem contratar outras soluções iGreen, como energia, seguros e telecom, o que pode gerar outras fontes de receita."
-    },
-    {
-      "kind": "heading",
-      "text": "Passo a passo para ter um eletroposto"
+      "text": "Como funciona para o motorista"
     },
     {
       "kind": "step",
-      "q": "Pré-cadastro e simulação",
-      "a": "Você faz o pré-cadastro como investidor, escolhe o modelo, simula o retorno e gera a proposta."
+      "q": "1. Acesse o iGreen Club",
+      "a": "Abra o aplicativo iGreen Club e consulte os pontos de recarga disponíveis na rede."
     },
     {
       "kind": "step",
-      "q": "Escolha e análise do local",
-      "a": "Todo local passa por análise. Nenhum ponto é aprovado de antemão."
+      "q": "2. Confira o ponto de recarga",
+      "a": "Antes de iniciar, confira a localização, a disponibilidade do ponto, o tipo de conector e as informações apresentadas no aplicativo."
     },
     {
       "kind": "step",
-      "q": "Pagamento e contrato",
-      "a": "A entrada exige contrato assinado, reserva a unidade e libera a vistoria técnica."
-    },
-    {
-      "kind": "step",
-      "q": "Vistoria técnica",
-      "a": "A equipe avalia o local. Locais abandonados ou isolados costumam ser recusados, pelo risco de furto."
-    },
-    {
-      "kind": "step",
-      "q": "Instalação, testes e ativação",
-      "a": "A instalação precisa de responsável técnico habilitado (ART)."
-    },
-    {
-      "kind": "step",
-      "q": "Operação",
-      "a": "O eletroposto passa a operar com monitoramento da iGreen."
+      "q": "3. Faça a recarga",
+      "a": "Conecte o veículo conforme as orientações do equipamento e do aplicativo. A cobrança é feita pela energia utilizada, em kWh."
     },
     {
       "kind": "heading",
-      "text": "O que a análise do local verifica"
+      "text": "Preço e pagamento"
     },
     {
       "kind": "text",
-      "text": "• Elétrica: há potência e espaço no quadro?"
-    },
-    {
-      "kind": "text",
-      "text": "• Civil: há caminho para o cabo, piso e proteção contra batidas?"
-    },
-    {
-      "kind": "text",
-      "text": "• Comercial: há fluxo de carros, tempo de permanência e visibilidade?"
-    },
-    {
-      "kind": "text",
-      "text": "• Operacional: há acesso, segurança e um responsável no local?"
+      "text": "O motorista paga por kWh utilizado. O preço é padronizado por cidade e deve ser consultado no aplicativo antes de iniciar a recarga. Assim, você consegue verificar o valor aplicável ao ponto escolhido."
     },
     {
       "kind": "heading",
-      "text": "Pagamento"
-    },
-    {
-      "kind": "table",
-      "rows": [
-        [
-          "Modelo",
-          "Como pagar"
-        ],
-        [
-          "Mob",
-          "R$ 9.997,00 em 1 vez, no ato da compra."
-        ],
-        [
-          "Mob Fast",
-          "Entrada de R$ 9.997,00 + 4 parcelas de R$ 20.000,00, ao longo das etapas (validação técnica, nota fiscal de envio, entrega do equipamento e depois da primeira recarga)."
-        ],
-        [
-          "Mob Ultra Fast",
-          "Entrada de R$ 9.997,00 + 4 parcelas de R$ 35.000,00, nas mesmas etapas."
-        ]
-      ]
+      "text": "Quais veículos podem utilizar"
     },
     {
       "kind": "text",
-      "text": "• Meios de pagamento: Pix, cartão de crédito ou financiamento;"
-    },
-    {
-      "kind": "text",
-      "text": "• Você não precisa ter o local definido para pagar a entrada, só para a vistoria;"
-    },
-    {
-      "kind": "text",
-      "text": "• A última parcela só é paga com o eletroposto funcionando;"
-    },
-    {
-      "kind": "text",
-      "text": "• A licença tem renovação anual de R$ 1.997,00;"
-    },
-    {
-      "kind": "text",
-      "text": "• Não há limite de licenças: cada empresa pode ter quantas quiser."
+      "text": "A rede atende carros elétricos e veículos híbridos plug-in compatíveis. A compatibilidade depende do conector e das características do veículo; confira essas informações antes de se deslocar até o ponto."
     },
     {
       "kind": "heading",
-      "text": "O que você precisa saber antes de assinar"
+      "text": "Quanto tempo demora para carregar"
     },
     {
       "kind": "text",
-      "text": "• Confira CNPJ e representante, endereço do ponto, modelo, escopo da instalação, quem paga cada adequação, preço, garantia, suporte e regras de rescisão;"
-    },
-    {
-      "kind": "text",
-      "text": "• O valor de cada modelo inclui material de instalação até um limite definido. Se precisar de mais material (por exemplo, mais cabo), a diferença é cobrada como custo adicional;"
-    },
-    {
-      "kind": "text",
-      "text": "• Não existe cancelamento automático sem custo. Depende da fase do projeto e das cláusulas do contrato;"
-    },
-    {
-      "kind": "text",
-      "text": "• A iGreen não cobre furto de cabos. Por isso a vistoria recusa locais de risco;"
-    },
-    {
-      "kind": "text",
-      "text": "• Em caso de problema, o suporte faz a triagem, abre garantia, agenda visita técnica e acompanha a disponibilidade do carregador. Não mexa no quadro elétrico: qualquer manobra deve ser feita por profissional habilitado."
+      "text": "O tempo de recarga varia de acordo com o veículo, o cabo, a temperatura, o nível de carga da bateria e a potência que o carro consegue receber. A potência máxima indicada no carregador não significa que todos os veículos vão carregar nessa mesma potência."
     },
     {
       "kind": "heading",
-      "text": "Já tem um eletroposto de outra marca?"
+      "text": "Antes de iniciar uma recarga"
     },
     {
       "kind": "text",
-      "text": "Existe a troca de bandeira: o dono troca a identidade visual seguindo o manual da iGreen e passa a operar no aplicativo iGreen Club, ganhando a estrutura e a rede da iGreen."
+      "text": "• Confira no aplicativo o endereço e as informações do ponto;"
+    },
+    {
+      "kind": "text",
+      "text": "• Verifique se o conector é compatível com o seu veículo;"
+    },
+    {
+      "kind": "text",
+      "text": "• Consulte o preço por kWh informado para a cidade;"
+    },
+    {
+      "kind": "text",
+      "text": "• Siga as instruções exibidas no aplicativo e no equipamento."
     },
     {
       "kind": "heading",
@@ -454,32 +272,27 @@
     {
       "kind": "faq",
       "q": "Qual aplicativo o motorista usa?",
-      "a": "O iGreen Club, o aplicativo do cliente iGreen."
+      "a": "O iGreen Club, aplicativo do cliente iGreen."
     },
     {
       "kind": "faq",
-      "q": "Quem define o preço da recarga?",
-      "a": "A iGreen padroniza o preço do kWh por cidade."
+      "q": "Como é feita a cobrança?",
+      "a": "A cobrança é feita por kWh utilizado. Consulte no aplicativo o preço válido para a cidade e o ponto escolhido."
     },
     {
       "kind": "faq",
-      "q": "Qualquer local serve?",
-      "a": "Não. Todo local passa por análise e vistoria."
+      "q": "O preço é igual em todas as cidades?",
+      "a": "O preço do kWh é padronizado por cidade, portanto pode variar de uma cidade para outra."
     },
     {
       "kind": "faq",
-      "q": "Pessoa física pode comprar?",
-      "a": "Não. A Licença Mob é sempre para pessoa jurídica (CNPJ)."
+      "q": "Carros híbridos podem utilizar a rede?",
+      "a": "Carros híbridos plug-in compatíveis também são atendidos. Confira o tipo de conector e a compatibilidade do veículo."
     },
     {
       "kind": "faq",
-      "q": "Quem paga a energia do eletroposto?",
-      "a": "O investidor, com a parte dele (os 82%), como custo do próprio negócio."
-    },
-    {
-      "kind": "faq",
-      "q": "Preciso de responsável técnico na instalação?",
-      "a": "Sim. A instalação precisa de ART, com responsável técnico habilitado."
+      "q": "Todo carro carrega na potência máxima do equipamento?",
+      "a": "Não. A potência efetiva depende do veículo, do cabo, da temperatura e do nível da bateria. O carro pode receber uma potência menor que a máxima indicada no carregador."
     }
   ],
   "seguros": [
@@ -1978,7 +1791,7 @@
     },
     {
       "kind": "text",
-      "text": "Aqui só passa água. A conta de água tem duas partes: a tarifa de água e a tarifa de esgoto. Não existe medidor de esgoto: ele é cobrado com base no que o hidrômetro mede. Só que o hidrômetro não mede apenas água. Quando o ar passa pela tubulação, o relógio também gira. Resultado: você paga pelo ar duas vezes, na tarifa de água e na de esgoto."
+      "text": "O iGreen Aqua foi desenvolvido para restringir a passagem de ar pela tubulação. Como o hidrômetro mede o volume que passa por ele e a cobrança de esgoto costuma considerar esse volume, a presença de ar pode influenciar a conta. O resultado depende das condições da rede e não representa uma economia garantida para todos os imóveis."
     },
     {
       "kind": "step",
@@ -2098,7 +1911,7 @@
     },
     {
       "kind": "text",
-      "text": "• Preço sugerido de R$ 150,00 por unidade. O valor final é combinado com o licenciado;"
+      "text": "• Valor de venda: R$ 150,00 por unidade;"
     },
     {
       "kind": "text",
@@ -2119,7 +1932,7 @@
     {
       "kind": "faq",
       "q": "O que é o iGreen Aqua?",
-      "a": "Um redutor de conta de água com proteção hidráulica, instalado preferencialmente depois do hidrômetro. Ele restringe a passagem de ar, que o hidrômetro pode registrar como água, e também regula a pressão, amortece golpes de aríete e impede o retorno da água. A economia pode chegar a 30% na conta de água, sem percentual mínimo garantido."
+      "a": "Um bloqueador de ar com proteção hidráulica, instalado preferencialmente depois do hidrômetro. Ele restringe a passagem de ar que pode ser registrada pelo hidrômetro. A economia pode chegar a 30%, mas não é garantida e varia conforme as condições de cada imóvel."
     },
     {
       "kind": "faq",
@@ -2140,6 +1953,256 @@
       "kind": "faq",
       "q": "Precisa de energia elétrica ou de manutenção?",
       "a": "Não. O funcionamento é mecânico, sem energia elétrica e sem manutenção preventiva."
+    }
+  ],
+  "club": [
+    {
+      "kind": "heading",
+      "text": "O que é o iGreen Club"
+    },
+    {
+      "kind": "text",
+      "text": "O iGreen Club é o aplicativo gratuito para clientes iGreen. Ele funciona como um espaço para consultar benefícios e acompanhar os serviços que você contratou. Conforme a Conexão utilizada, o aplicativo também pode reunir informações de atendimento, boletos, recargas, renovações e suporte."
+    },
+    {
+      "kind": "heading",
+      "text": "Benefícios do aplicativo gratuito"
+    },
+    {
+      "kind": "text",
+      "text": "O Club oferece acesso a descontos em mais de 30 mil marcas, incluindo estabelecimentos e serviços de saúde, farmácias e laboratórios. As ofertas não são iguais em todos os lugares: o desconto disponível pode variar conforme o parceiro, o produto e a região. Antes de comprar, confira as condições apresentadas para aquela oferta."
+    },
+    {
+      "kind": "text",
+      "text": "• O aplicativo iGreen Club é gratuito;"
+    },
+    {
+      "kind": "text",
+      "text": "• Você pode consultar os descontos e benefícios disponíveis;"
+    },
+    {
+      "kind": "text",
+      "text": "• Também pode acompanhar serviços iGreen, boletos e suporte, conforme a Conexão contratada;"
+    },
+    {
+      "kind": "heading",
+      "text": "O que é o Club+"
+    },
+    {
+      "kind": "text",
+      "text": "O Club+ é uma modalidade paga que mantém os benefícios do iGreen Club e acrescenta acesso à Telemedicina. Assim, além de consultar os descontos e os serviços iGreen no aplicativo, quem assina o Club+ pode utilizar atendimentos de saúde online previstos no seu plano."
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Modalidade",
+          "Quem pode utilizar",
+          "Valor mensal"
+        ],
+        [
+          "Club+",
+          "1 pessoa",
+          "R$ 19,90"
+        ],
+        [
+          "Club+ Duo",
+          "2 pessoas, com dois CPFs",
+          "R$ 29,90"
+        ],
+        [
+          "Club+ Total",
+          "Titular, cônjuge e filhos menores de 18 anos",
+          "R$ 49,90"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Os valores acima são os informados no guia de clientes. Confira a oferta e as condições vigentes no momento da contratação."
+    },
+    {
+      "kind": "heading",
+      "text": "Cashback no Club+ Total"
+    },
+    {
+      "kind": "text",
+      "text": "O guia informa um benefício para o Club+ Total: em compras de medicamentos acima de R$ 50,00, feitas com receita emitida pela Telemedicina, o cliente recebe R$ 50,00 de cashback por Pix, conforme as regras e condições do plano. O material não especifica a frequência nem a quantidade de vezes em que o benefício pode ser utilizado; confirme esses detalhes antes da contratação."
+    },
+    {
+      "kind": "heading",
+      "text": "Como funciona a Telemedicina"
+    },
+    {
+      "kind": "text",
+      "text": "A Telemedicina permite conversar com profissionais de saúde a distância, pelo aplicativo. O serviço inclui pronto atendimento com clínico geral e consultas de algumas especialidades com agendamento. O formato, a duração e a frequência dependem da especialidade e das regras do plano."
+    },
+    {
+      "kind": "heading",
+      "text": "Pronto atendimento 24 horas"
+    },
+    {
+      "kind": "text",
+      "text": "O pronto atendimento com clínico geral está disponível para adultos e crianças, todos os dias, inclusive feriados, sem agendamento e sem limite de consultas, conforme as condições do serviço. Das 07h às 00h, o atendimento pode ocorrer por chat, voz ou vídeo. Das 00h às 07h, fica disponível somente por chat."
+    },
+    {
+      "kind": "step",
+      "q": "Como iniciar um atendimento",
+      "a": "No aplicativo, acesse Mais Serviços, entre em Club e toque em Iniciar atendimento. Escolha um médico online e envie uma mensagem explicando o motivo do contato. O tempo de espera informado é de até 15 minutos. Enquanto aguarda, não inicie solicitações simultâneas com outros profissionais. Para chamadas de voz ou vídeo, permita o acesso ao microfone e à câmera quando o aplicativo solicitar."
+    },
+    {
+      "kind": "heading",
+      "text": "Consultas com agendamento"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Especialidade",
+          "Disponibilidade informada",
+          "Formato e duração",
+          "Frequência"
+        ],
+        [
+          "Dermatologia",
+          "Segunda, 19h–21h; terça, 18h–21h; quarta e quinta, 18h–20h",
+          "Chat, 20 min",
+          "A cada 15 dias"
+        ],
+        [
+          "Ginecologia",
+          "Segunda, 08h–12h e 13h–15h; quinta, 13h30–17h30 e 20h–22h",
+          "Chat, 20 min",
+          "A cada 30 dias"
+        ],
+        [
+          "Nutrição",
+          "Dias úteis, 07h–22h",
+          "Chat, voz ou vídeo, 30 min",
+          "1 vez por mês"
+        ],
+        [
+          "Psicologia",
+          "Dias úteis, 07h–22h; sábado, 09h–21h",
+          "Voz ou vídeo, 30 min",
+          "A cada 15 dias"
+        ],
+        [
+          "Treinador físico",
+          "Dias úteis, 13h–22h; sábado, 09h–12h",
+          "Chat, voz ou vídeo, 15 min",
+          "1 vez por mês"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "A disponibilidade e a frequência seguem a grade informada para cada especialidade e podem estar sujeitas às condições vigentes do serviço."
+    },
+    {
+      "kind": "heading",
+      "text": "Como agendar uma consulta"
+    },
+    {
+      "kind": "step",
+      "q": "1. Escolha a consulta",
+      "a": "No aplicativo, selecione a especialidade, o profissional e um horário disponível."
+    },
+    {
+      "kind": "step",
+      "q": "2. Confirme o agendamento",
+      "a": "Confira o SMS de confirmação. Se a mensagem não chegar, entre em contato com o suporte."
+    },
+    {
+      "kind": "step",
+      "q": "3. Inicie o contato no horário",
+      "a": "Depois de agendar, envie uma mensagem ao profissional pelo aplicativo. No horário marcado, envie outra mensagem para iniciar a consulta; sem essa mensagem, o atendimento não começa."
+    },
+    {
+      "kind": "heading",
+      "text": "Atrasos e cancelamentos de consultas"
+    },
+    {
+      "kind": "text",
+      "text": "A tolerância informada para atraso é de até 4 minutos. Para que o horário não seja contabilizado como falta, o cancelamento deve ser feito com pelo menos 2 horas de antecedência. O intervalo entre consultas é aplicado à especialidade, mesmo que você escolha outro profissional."
+    },
+    {
+      "kind": "heading",
+      "text": "O que acontece depois de alguns atendimentos"
+    },
+    {
+      "kind": "text",
+      "text": "• Nutrição: o plano alimentar é enviado em PDF por e-mail em até 3 dias úteis;"
+    },
+    {
+      "kind": "text",
+      "text": "• Psicologia: o serviço é de psicoterapia breve e não inclui avaliação psicológica nem emissão de laudos;"
+    },
+    {
+      "kind": "text",
+      "text": "• Treinador físico: o treino fica disponível no aplicativo MFit Personal em até 3 dias úteis."
+    },
+    {
+      "kind": "heading",
+      "text": "Receitas digitais"
+    },
+    {
+      "kind": "text",
+      "text": "Quando houver indicação clínica, o médico poderá emitir uma receita digital. A decisão de prescrever é sempre do profissional. Para continuidade de tratamento, o guia prevê renovação de receituário branco por chat, em dias úteis, das 08h às 20h, sem agendamento. Receitas amarelas e azuis, de controle especial, não são emitidas pelo serviço."
+    },
+    {
+      "kind": "heading",
+      "text": "Orientação veterinária"
+    },
+    {
+      "kind": "text",
+      "text": "O serviço também oferece orientação a distância para cães e gatos da casa, de segunda a sexta-feira, das 19h às 22h, por chat, voz ou vídeo, sem agendamento. Em situações urgentes, procure atendimento veterinário presencial."
+    },
+    {
+      "kind": "heading",
+      "text": "Privacidade e informações importantes"
+    },
+    {
+      "kind": "text",
+      "text": "O material informa que os dados são tratados conforme a LGPD e que há sigilo médico. O profissional pode consultar o histórico médico do paciente para apoiar a avaliação."
+    },
+    {
+      "kind": "text",
+      "text": "A Telemedicina não é plano de saúde. Ela não cobre exames, internações nem consultas presenciais e não substitui serviços de emergência. Em uma emergência ou situação de risco à vida, ligue 192 (SAMU) ou procure um pronto-socorro."
+    },
+    {
+      "kind": "faq",
+      "q": "Como funciona o cashback do Club+ Total?",
+      "a": "O guia informa R$ 50,00 de cashback por Pix em compras de medicamentos acima de R$ 50,00, com receita da Telemedicina, conforme as regras do plano. A frequência e a quantidade de utilizações não estão especificadas no material; confirme essas condições antes de contratar."
+    },
+    {
+      "kind": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "kind": "faq",
+      "q": "O iGreen Club tem mensalidade?",
+      "a": "Não. O iGreen Club é gratuito. O Club+ é uma modalidade paga e opcional, que acrescenta Telemedicina."
+    },
+    {
+      "kind": "faq",
+      "q": "Preciso assinar o Club+ para usar os descontos?",
+      "a": "Não. Os descontos fazem parte do iGreen Club gratuito. O Club+ acrescenta os atendimentos de Telemedicina."
+    },
+    {
+      "kind": "faq",
+      "q": "A Telemedicina é um plano de saúde?",
+      "a": "Não. O serviço oferece atendimentos online previstos no plano, mas não cobre exames, internações nem consultas presenciais e não substitui atendimento de emergência."
+    },
+    {
+      "kind": "faq",
+      "q": "O Club+ Total inclui quem da família?",
+      "a": "Conforme o guia, inclui o titular, o cônjuge e filhos menores de 18 anos."
+    },
+    {
+      "kind": "faq",
+      "q": "A Telemedicina atende de madrugada?",
+      "a": "Sim. O pronto atendimento com clínico geral funciona 24 horas. Das 00h às 07h, o formato disponível é somente chat."
     }
   ]
 }

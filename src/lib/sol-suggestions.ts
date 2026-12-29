@@ -46,7 +46,15 @@ const topics: Array<{ words: string[]; questions: string[] }> = [
     questions: [
       "Como funciona a recarga?",
       "O que influencia a potência?",
-      "Quais cuidados um investidor tem?",
+      "Como encontro um ponto de recarga?",
+    ],
+  },
+  {
+    words: ["club", "telemedicina", "consulta online", "desconto"],
+    questions: [
+      "Qual é a diferença entre iGreen Club e Club+?",
+      "Como funciona a Telemedicina?",
+      "Quais são os valores e modalidades?",
     ],
   },
   {
